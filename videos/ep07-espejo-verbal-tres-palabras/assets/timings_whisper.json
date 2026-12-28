@@ -1,0 +1,709 @@
+{
+  "titulo": "Espejo verbal: el arte de repetir 3 palabras",
+  "motor": "gemini",
+  "sample_rate": 24000,
+  "audio_file": "voz_puro.wav",
+  "total_duration": 47.72,
+  "jumps_gt_15000": 664,
+  "max_jump": 41552,
+  "escenas": [
+    {
+      "id": "e01",
+      "personaje": "narrador",
+      "acto": "s01",
+      "locucion": "Cuando alguien se cierra en una conversación, casi todos hablamos más para convencerlo. Los negociadores hacen lo opuesto: repiten solo las últimas tres palabras.",
+      "start": 0.0,
+      "end": 9.4,
+      "duration": 9.4,
+      "pausa_despues": 0.3,
+      "palabras_clave": [
+        "tres",
+        "palabras",
+        "espejo"
+      ],
+      "words": [
+        {
+          "text": "Cuando",
+          "start": 0.03,
+          "end": 0.36
+        },
+        {
+          "text": "alguien",
+          "start": 0.36,
+          "end": 0.78
+        },
+        {
+          "text": "se",
+          "start": 0.78,
+          "end": 0.9
+        },
+        {
+          "text": "cierra",
+          "start": 0.9,
+          "end": 1.26
+        },
+        {
+          "text": "en",
+          "start": 1.26,
+          "end": 1.41
+        },
+        {
+          "text": "una",
+          "start": 1.41,
+          "end": 1.56
+        },
+        {
+          "text": "conversación,",
+          "start": 1.56,
+          "end": 2.42
+        },
+        {
+          "text": "casi",
+          "start": 2.42,
+          "end": 2.67
+        },
+        {
+          "text": "todos",
+          "start": 2.67,
+          "end": 2.92
+        },
+        {
+          "text": "hablamos",
+          "start": 2.92,
+          "end": 3.31
+        },
+        {
+          "text": "más",
+          "start": 3.31,
+          "end": 3.64
+        },
+        {
+          "text": "para",
+          "start": 3.64,
+          "end": 4.0
+        },
+        {
+          "text": "convencerlo.",
+          "start": 4.0,
+          "end": 5.0
+        },
+        {
+          "text": "Los",
+          "start": 5.0,
+          "end": 5.18
+        },
+        {
+          "text": "negociadores",
+          "start": 5.18,
+          "end": 5.9
+        },
+        {
+          "text": "hacen",
+          "start": 5.9,
+          "end": 6.2
+        },
+        {
+          "text": "lo",
+          "start": 6.2,
+          "end": 6.32
+        },
+        {
+          "text": "opuesto:",
+          "start": 6.32,
+          "end": 6.9
+        },
+        {
+          "text": "repiten",
+          "start": 6.9,
+          "end": 7.43
+        },
+        {
+          "text": "solo",
+          "start": 7.43,
+          "end": 7.73
+        },
+        {
+          "text": "las",
+          "start": 7.73,
+          "end": 7.96
+        },
+        {
+          "text": "últimas",
+          "start": 7.96,
+          "end": 8.49
+        },
+        {
+          "text": "tres",
+          "start": 8.49,
+          "end": 8.79
+        },
+        {
+          "text": "palabras.",
+          "start": 8.79,
+          "end": 9.5
+        }
+      ],
+      "whisper_sim": 0.857
+    },
+    {
+      "id": "e02",
+      "personaje": "narrador",
+      "acto": "s01",
+      "locucion": "En el método de Chris Voss esto se llama espejo verbal. No es repetir como loro: es devolver las palabras clave en tono suave y con curiosidad genuina.",
+      "start": 9.7,
+      "end": 18.75,
+      "duration": 9.05,
+      "pausa_despues": 0.3,
+      "palabras_clave": [
+        "curiosidad",
+        "espejo"
+      ],
+      "words": [
+        {
+          "text": "En",
+          "start": 9.7,
+          "end": 9.79
+        },
+        {
+          "text": "el",
+          "start": 9.79,
+          "end": 9.92
+        },
+        {
+          "text": "método",
+          "start": 9.92,
+          "end": 10.3
+        },
+        {
+          "text": "de",
+          "start": 10.3,
+          "end": 10.43
+        },
+        {
+          "text": "Chris",
+          "start": 10.43,
+          "end": 10.75
+        },
+        {
+          "text": "Voss",
+          "start": 10.75,
+          "end": 11.17
+        },
+        {
+          "text": "esto",
+          "start": 11.17,
+          "end": 11.43
+        },
+        {
+          "text": "se",
+          "start": 11.43,
+          "end": 11.56
+        },
+        {
+          "text": "llama",
+          "start": 11.56,
+          "end": 11.77
+        },
+        {
+          "text": "espejo",
+          "start": 11.77,
+          "end": 12.33
+        },
+        {
+          "text": "verbal.",
+          "start": 12.33,
+          "end": 13.0
+        },
+        {
+          "text": "No",
+          "start": 13.0,
+          "end": 13.15
+        },
+        {
+          "text": "es",
+          "start": 13.15,
+          "end": 13.3
+        },
+        {
+          "text": "repetir",
+          "start": 13.3,
+          "end": 13.83
+        },
+        {
+          "text": "como",
+          "start": 13.83,
+          "end": 14.13
+        },
+        {
+          "text": "loro:",
+          "start": 14.13,
+          "end": 14.7
+        },
+        {
+          "text": "es",
+          "start": 14.7,
+          "end": 14.83
+        },
+        {
+          "text": "devolver",
+          "start": 14.83,
+          "end": 15.33
+        },
+        {
+          "text": "las",
+          "start": 15.33,
+          "end": 15.52
+        },
+        {
+          "text": "palabras",
+          "start": 15.52,
+          "end": 16.03
+        },
+        {
+          "text": "clave",
+          "start": 16.03,
+          "end": 16.35
+        },
+        {
+          "text": "en",
+          "start": 16.35,
+          "end": 16.47
+        },
+        {
+          "text": "tono",
+          "start": 16.47,
+          "end": 16.86
+        },
+        {
+          "text": "suave",
+          "start": 16.86,
+          "end": 17.1
+        },
+        {
+          "text": "y",
+          "start": 17.1,
+          "end": 17.17
+        },
+        {
+          "text": "con",
+          "start": 17.17,
+          "end": 17.4
+        },
+        {
+          "text": "curiosidad",
+          "start": 17.4,
+          "end": 18.18
+        },
+        {
+          "text": "genuina.",
+          "start": 18.18,
+          "end": 18.85
+        }
+      ],
+      "whisper_sim": 0.964
+    },
+    {
+      "id": "e03",
+      "personaje": "diego",
+      "acto": "s02",
+      "locucion": "No, estás exagerando, deberías dormir mejor y dejar de tomarte el trabajo tan en serio siempre.",
+      "start": 19.05,
+      "end": 25.69,
+      "duration": 6.64,
+      "pausa_despues": 0.26,
+      "palabras_clave": [
+        "exagerando",
+        "siempre"
+      ],
+      "words": [
+        {
+          "text": "No,",
+          "start": 19.05,
+          "end": 19.44
+        },
+        {
+          "text": "estás",
+          "start": 19.44,
+          "end": 20.01
+        },
+        {
+          "text": "exagerando,",
+          "start": 20.01,
+          "end": 21.5
+        },
+        {
+          "text": "deberías",
+          "start": 21.5,
+          "end": 22.11
+        },
+        {
+          "text": "dormir",
+          "start": 22.11,
+          "end": 22.52
+        },
+        {
+          "text": "mejor",
+          "start": 22.52,
+          "end": 22.91
+        },
+        {
+          "text": "y",
+          "start": 22.91,
+          "end": 22.96
+        },
+        {
+          "text": "dejar",
+          "start": 22.96,
+          "end": 23.32
+        },
+        {
+          "text": "de",
+          "start": 23.32,
+          "end": 23.43
+        },
+        {
+          "text": "tomarte",
+          "start": 23.43,
+          "end": 23.9
+        },
+        {
+          "text": "el",
+          "start": 23.9,
+          "end": 24.04
+        },
+        {
+          "text": "trabajo",
+          "start": 24.04,
+          "end": 24.5
+        },
+        {
+          "text": "tan",
+          "start": 24.5,
+          "end": 24.7
+        },
+        {
+          "text": "en",
+          "start": 24.7,
+          "end": 24.83
+        },
+        {
+          "text": "serio",
+          "start": 24.83,
+          "end": 25.24
+        },
+        {
+          "text": "siempre.",
+          "start": 25.24,
+          "end": 25.79
+        }
+      ],
+      "whisper_sim": 1.0
+    },
+    {
+      "id": "e04",
+      "personaje": "sofia",
+      "acto": "s02",
+      "locucion": "Sí, da igual… mejor olvídalo.",
+      "start": 25.95,
+      "end": 28.36,
+      "duration": 2.41,
+      "pausa_despues": 0.26,
+      "palabras_clave": [
+        "igual",
+        "olvídalo"
+      ],
+      "words": [
+        {
+          "text": "Sí,",
+          "start": 25.95,
+          "end": 26.32
+        },
+        {
+          "text": "da",
+          "start": 26.32,
+          "end": 26.53
+        },
+        {
+          "text": "igual…",
+          "start": 26.53,
+          "end": 27.42
+        },
+        {
+          "text": "mejor",
+          "start": 27.42,
+          "end": 27.79
+        },
+        {
+          "text": "olvídalo.",
+          "start": 27.79,
+          "end": 28.36
+        }
+      ],
+      "whisper_sim": 0.545
+    },
+    {
+      "id": "e05",
+      "personaje": "mateo",
+      "acto": "s02",
+      "locucion": "¿Algo saturada esta semana…?",
+      "start": 28.62,
+      "end": 30.45,
+      "duration": 1.83,
+      "pausa_despues": 0.26,
+      "palabras_clave": [
+        "saturada",
+        "semana"
+      ],
+      "words": [
+        {
+          "text": "¿Algo",
+          "start": 28.65,
+          "end": 28.94
+        },
+        {
+          "text": "saturada",
+          "start": 28.94,
+          "end": 29.63
+        },
+        {
+          "text": "esta",
+          "start": 29.63,
+          "end": 29.94
+        },
+        {
+          "text": "semana…?",
+          "start": 29.94,
+          "end": 30.55
+        }
+      ],
+      "whisper_sim": 0.889
+    },
+    {
+      "id": "e06",
+      "personaje": "sofia",
+      "acto": "s02",
+      "locucion": "La verdad sí… me cambiaron todo el proyecto ayer y siento que nadie me escuchó.",
+      "start": 30.71,
+      "end": 36.1,
+      "duration": 5.39,
+      "pausa_despues": 0.26,
+      "palabras_clave": [
+        "verdad",
+        "cambiaron"
+      ],
+      "words": [
+        {
+          "text": "La",
+          "start": 30.72,
+          "end": 30.9
+        },
+        {
+          "text": "verdad",
+          "start": 30.9,
+          "end": 31.45
+        },
+        {
+          "text": "sí…",
+          "start": 31.45,
+          "end": 31.92
+        },
+        {
+          "text": "me",
+          "start": 31.92,
+          "end": 32.07
+        },
+        {
+          "text": "cambiaron",
+          "start": 32.07,
+          "end": 32.75
+        },
+        {
+          "text": "todo",
+          "start": 32.75,
+          "end": 33.04
+        },
+        {
+          "text": "el",
+          "start": 33.04,
+          "end": 33.2
+        },
+        {
+          "text": "proyecto",
+          "start": 33.2,
+          "end": 33.81
+        },
+        {
+          "text": "ayer",
+          "start": 33.81,
+          "end": 34.24
+        },
+        {
+          "text": "y",
+          "start": 34.24,
+          "end": 34.32
+        },
+        {
+          "text": "siento",
+          "start": 34.32,
+          "end": 34.78
+        },
+        {
+          "text": "que",
+          "start": 34.78,
+          "end": 35.03
+        },
+        {
+          "text": "nadie",
+          "start": 35.03,
+          "end": 35.47
+        },
+        {
+          "text": "me",
+          "start": 35.47,
+          "end": 35.66
+        },
+        {
+          "text": "escuchó.",
+          "start": 35.66,
+          "end": 36.2
+        }
+      ],
+      "whisper_sim": 1.0
+    },
+    {
+      "id": "e07",
+      "personaje": "narrador",
+      "acto": "s03",
+      "locucion": "Tres pasos sin sonar robótico: devuelve sus últimas palabras, calla dos segundos… y escucha lo que realmente estaba detrás. Misma persona, puerta distinta.",
+      "start": 36.36,
+      "end": 47.12,
+      "duration": 10.76,
+      "pausa_despues": 0.6,
+      "palabras_clave": [
+        "espejo",
+        "silencio",
+        "escucha"
+      ],
+      "words": [
+        {
+          "text": "Tres",
+          "start": 36.36,
+          "end": 36.66
+        },
+        {
+          "text": "pasos",
+          "start": 36.66,
+          "end": 37.09
+        },
+        {
+          "text": "sin",
+          "start": 37.09,
+          "end": 37.35
+        },
+        {
+          "text": "sonar",
+          "start": 37.35,
+          "end": 37.73
+        },
+        {
+          "text": "robótico:",
+          "start": 37.73,
+          "end": 38.72
+        },
+        {
+          "text": "devuelve",
+          "start": 38.72,
+          "end": 39.25
+        },
+        {
+          "text": "sus",
+          "start": 39.25,
+          "end": 39.45
+        },
+        {
+          "text": "últimas",
+          "start": 39.45,
+          "end": 39.92
+        },
+        {
+          "text": "palabras,",
+          "start": 39.92,
+          "end": 40.72
+        },
+        {
+          "text": "calla",
+          "start": 40.72,
+          "end": 41.065
+        },
+        {
+          "text": "dos",
+          "start": 41.065,
+          "end": 41.41
+        },
+        {
+          "text": "segundos…",
+          "start": 41.41,
+          "end": 42.22
+        },
+        {
+          "text": "y",
+          "start": 42.22,
+          "end": 42.28
+        },
+        {
+          "text": "escucha",
+          "start": 42.28,
+          "end": 42.83
+        },
+        {
+          "text": "lo",
+          "start": 42.83,
+          "end": 43.12
+        },
+        {
+          "text": "que",
+          "start": 43.12,
+          "end": 43.21
+        },
+        {
+          "text": "realmente",
+          "start": 43.21,
+          "end": 43.91
+        },
+        {
+          "text": "estaba",
+          "start": 43.91,
+          "end": 44.46
+        },
+        {
+          "text": "detrás.",
+          "start": 44.46,
+          "end": 45.12
+        },
+        {
+          "text": "Misma",
+          "start": 45.12,
+          "end": 45.43
+        },
+        {
+          "text": "persona,",
+          "start": 45.43,
+          "end": 46.0
+        },
+        {
+          "text": "puerta",
+          "start": 46.0,
+          "end": 46.38
+        },
+        {
+          "text": "distinta.",
+          "start": 46.38,
+          "end": 47.12
+        }
+      ],
+      "whisper_sim": 0.826
+    }
+  ],
+  "whisper_engine": "whisper.cpp b5907 ggml-base.bin",
+  "avg_sim": 0.869
+}

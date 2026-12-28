@@ -1,0 +1,56 @@
+{
+  "titulo": "La química cerebral de una buena historia",
+  "formato": "9:16",
+  "fps": 24,
+  "escenas": [
+    {
+      "id": "e01",
+      "personaje": "narrador",
+      "acto": "s01",
+      "palabras_clave": ["teléfono", "historia"],
+      "locucion": "¿Por qué alguien suelta el teléfono en diez segundos cuando le cuentas una escena real… pero se desconecta al instante si le narras tu currículum?"
+    },
+    {
+      "id": "e02",
+      "personaje": "narrador",
+      "acto": "s01",
+      "palabras_clave": ["Zak", "cortisol", "oxitocina"],
+      "locucion": "El neuroeconomista Paul Zak midió sangre mientras la gente escuchaba relatos. Descubrió dos señales: cortisol para enfocar la atención y oxitocina para sentir empatía."
+    },
+    {
+      "id": "e03",
+      "personaje": "narrador",
+      "acto": "s02",
+      "palabras_clave": ["oxitocina", "cifras", "riesgo"],
+      "locucion": "En sus pruebas, ¿qué disparó más oxitocina y ganas de acercarse? ¿A, un resumen con datos limpios sin drama, o B, un personaje con un riesgo real que se transforma?"
+    },
+    {
+      "id": "e04",
+      "personaje": "narrador",
+      "acto": "s02",
+      "palabras_clave": ["tensión", "arco"],
+      "locucion": "Fue la B. El dato plano apenas enciende el oído; una historia con inicio, obstáculo y giro sincroniza tu pulso con el de quien te escucha."
+    },
+    {
+      "id": "e05",
+      "personaje": "diego",
+      "acto": "s03",
+      "palabras_clave": ["2019", "2021", "después"],
+      "locucion": "Estudié cinco años, en 2019 entré a una empresa, en 2021 cambié de área y después me mudé."
+    },
+    {
+      "id": "e06",
+      "personaje": "mateo",
+      "acto": "s03",
+      "palabras_clave": ["maleta", "aeropuerto"],
+      "locucion": "Tenía la maleta rota, veinte minutos para el vuelo… y ese retraso me obligó a hablar con quien hoy es mi mejor amigo."
+    },
+    {
+      "id": "e07",
+      "personaje": "narrador",
+      "acto": "s03",
+      "palabras_clave": ["cortisol", "oxitocina"],
+      "locucion": "No resumas tu vida como lista de datos. Cuenta el momento en que casi algo salió mal: ahí nace la conexión."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+<template><style>
+      #root{position:absolute;inset:0;overflow:hidden;background:#0b1120;font-family:"Outfit",sans-serif;color:#f8fafc;}
+      #dots{position:absolute;left:50%;top:82px;transform:translateX(-50%);display:flex;gap:14px;z-index:9;}
+      .dot{width:14px;height:14px;border-radius:999px;background:rgba(255,255,255,0.2);}
+      .st{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;padding-top:200px;gap:22px;}
+      #s2,#s3{opacity:0;visibility:hidden;}
+      .num{font-family:"JetBrains Mono",monospace;font-size:24px;font-weight:900;letter-spacing:0.14em;}
+      .hero{width:540px;padding:44px 28px;border-radius:30px;text-align:center;box-shadow:0 28px 60px rgba(0,0,0,0.58);}
+      .big{font-size:52px;font-weight:900;line-height:1.08;}
+      .sub{font-size:24px;font-weight:700;margin-top:12px;opacity:0.9;}
+      #vig{position:absolute;inset:0;box-shadow:inset 0 0 140px rgba(0,0,0,0.65);pointer-events:none;z-index:9;}
+    </style><div id="root" data-composition-id="v06" data-width="720" data-height="1280">
+      <div id="dots" data-layout-ignore><span id="d1" class="dot" style="background:#38bdf8;"></span><span id="d2" class="dot"></span><span id="d3" class="dot"></span></div>
+      <div id="s1" class="st" data-layout-ignore><div class="num" style="color:#7dd3fc;">AJUSTE 1 DE 3</div><div class="hero" style="background:linear-gradient(145deg,#0c4a6e,#0284c7);border:3px solid #38bdf8;"><div class="big">Ritmo lento</div><div class="sub">Quita la prisa de la voz</div></div></div>
+      <div id="s2" class="st" data-layout-ignore><div class="num" style="color:#fde68a;">AJUSTE 2 DE 3</div><div class="hero" style="background:linear-gradient(145deg,#78350f,#d97706);border:3px solid #fbbf24;"><div class="big">Final en bajada ↓</div><div class="sub">Nunca preguntes nervioso</div></div></div>
+      <div id="s3" class="st" data-layout-ignore><div class="num" style="color:#6ee7b7;">AJUSTE 3 DE 3</div><div class="hero" style="background:linear-gradient(145deg,#064e3b,#059669);border:3px solid #34d399;"><div class="big">Pausa de 2 s</div><div class="sub">Deja que el silencio trabaje</div></div></div>
+      <div id="vig" data-layout-ignore></div>
+    </div><script>
+      const tl=gsap.timeline({paused:true});
+      tl.fromTo("#s1 .hero",{scale:0.84,opacity:0},{scale:1,opacity:1,duration:0.5,ease:"back.out(1.4)"},0.2);
+      tl.set("#s1",{opacity:0,visibility:"hidden"},3.2);
+      tl.set("#s2",{opacity:1,visibility:"visible"},3.2);
+      tl.set("#d2",{background:"#fbbf24"},3.2);
+      tl.fromTo("#s2 .hero",{scale:0.84,opacity:0},{scale:1,opacity:1,duration:0.5,ease:"back.out(1.4)",immediateRender:false},3.25);
+      tl.set("#s2",{opacity:0,visibility:"hidden"},6.6);
+      tl.set("#s3",{opacity:1,visibility:"visible"},6.6);
+      tl.set("#d3",{background:"#34d399"},6.6);
+      tl.fromTo("#s3 .hero",{scale:0.84,opacity:0},{scale:1,opacity:1,duration:0.5,ease:"back.out(1.4)",immediateRender:false},6.65);
+      window.__timelines["v06"]=tl;tl.seek(0);
+    </script></template>

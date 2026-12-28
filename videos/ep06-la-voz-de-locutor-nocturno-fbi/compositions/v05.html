@@ -1,0 +1,33 @@
+<template><style>
+      #root{position:absolute;inset:0;overflow:hidden;background:#0e1420;font-family:"Outfit",sans-serif;color:#fef3c7;}
+      #tag{position:absolute;left:50%;top:76px;transform:translateX(-50%);padding:10px 26px;border-radius:999px;background:rgba(120,53,15,0.94);border:2.5px solid #fbbf24;font-family:"JetBrains Mono",monospace;font-size:22px;font-weight:900;color:#fef3c7;white-space:nowrap;z-index:9;}
+      #curve{position:absolute;left:50%;top:154px;transform:translateX(-50%);font-family:"JetBrains Mono",monospace;font-size:24px;font-weight:900;color:#fde68a;z-index:8;white-space:nowrap;}
+      #vig{position:absolute;inset:0;box-shadow:inset 0 0 140px rgba(0,0,0,0.62);pointer-events:none;z-index:9;}
+    </style><div id="root" data-composition-id="v05" data-width="720" data-height="1280">
+      <div id="tag" data-layout-ignore>✓ LOCUTOR NOCTURNO · 118 PPM</div>
+      <div id="curve" data-layout-ignore>FINAL EN BAJADA ↘</div>
+      <svg viewBox="0 0 720 1280" width="720" height="1280" style="position:absolute;inset:0;z-index:2;" data-layout-ignore>
+        <defs><radialGradient id="v5-g" cx="44%" cy="46%" r="54%"><stop offset="0%" stop-color="#fbbf24" stop-opacity="0.30"/><stop offset="100%" stop-color="#0e1420" stop-opacity="0"/></radialGradient></defs>
+        <rect width="720" height="925" fill="#121826"/>
+        <rect width="720" height="925" fill="url(#v5-g)"/>
+        <rect x="0" y="925" width="720" height="355" fill="#0c111b"/>
+        <line x1="0" y1="925" x2="720" y2="925" stroke="#785130" stroke-width="4"/>
+        <!-- Micrófono cálido + curva de entonación descendente -->
+        <line x1="720" y1="300" x2="498" y2="515" stroke="#92400e" stroke-width="10"/>
+        <rect x="468" y="485" width="38" height="72" rx="18" fill="#1f2937" stroke="#fbbf24" stroke-width="4"/>
+        <path id="down" d="M350,250 Q450,250 560,335" fill="none" stroke="#fbbf24" stroke-width="8" stroke-linecap="round" pathLength="100" stroke-dashoffset="100"/>
+        <ellipse cx="290" cy="929" rx="90" ry="15" fill="rgba(0,0,0,0.62)"/>
+      </svg>
+      <svg id="v5s" viewBox="0 0 720 1280" width="720" height="1280" style="position:absolute;inset:0;z-index:5;"></svg>
+      <div id="vig" data-layout-ignore></div>
+    </div><script>
+      const R=window.Rig;
+      document.getElementById("v5s").innerHTML=R.svgCharacter("v5m","mateo",{x:290,y:825,facing:1,scale:1.12,costume:"radio"});
+      const tl=gsap.timeline({paused:true});
+      R.setMood(tl,"v5m",0.05,"calm");
+      R.addBreath(tl,"v5m",0,5.0,3.2,0.015);
+      R.addBlinks(tl,"v5m",[1.4,3.4]);
+      R.addLipSync(tl,"v5m",[{"text": "Hola…", "start": 33.81, "end": 34.2}, {"text": "qué", "start": 34.2, "end": 34.51}, {"text": "gusto", "start": 34.51, "end": 34.92}, {"text": "verte", "start": 34.92, "end": 35.32}, {"text": "esta", "start": 35.32, "end": 35.64}, {"text": "noche.", "start": 35.64, "end": 36.18}],33.810,"smile");
+      tl.to("#down",{strokeDashoffset:0,duration:2.2,ease:"power2.out"},0.5);
+      window.__timelines["v05"]=tl;tl.seek(0);
+    </script></template>

@@ -1,0 +1,43 @@
+<template><style>
+      #root{position:absolute;inset:0;overflow:hidden;background:#0e1118;font-family:"Outfit",sans-serif;color:#cbd5e1;}
+      #slide{position:absolute;right:48px;top:178px;width:308px;padding:22px;border-radius:18px;background:linear-gradient(160deg,#1e293b,#0f172a);border:3px solid #475569;font-family:"JetBrains Mono",monospace;font-size:19px;font-weight:800;line-height:1.58;z-index:6;box-shadow:0 9px 0 #090d14,0 24px 44px rgba(0,0,0,0.58);}
+      #slide .sh{font-size:15px;color:#94a3b8;border-bottom:2px solid #334155;padding-bottom:6px;margin-bottom:8px;letter-spacing:0.08em;}
+      #tagw{position:absolute;left:0;right:0;top:72px;display:flex;justify-content:center;z-index:9;}
+      #tag{padding:10px 26px;border-radius:999px;background:rgba(51,65,85,0.94);border:2.5px solid #94a3b8;font-family:"JetBrains Mono",monospace;font-size:20px;font-weight:900;box-shadow:0 6px 0 #1e293b;}
+      #vig{position:absolute;inset:0;box-shadow:inset 0 0 150px rgba(0,0,0,0.74);pointer-events:none;z-index:9;}
+    </style><div id="root" data-composition-id="c05" data-width="720" data-height="1280">
+      <div id="tagw" data-layout-ignore><div id="tag">MODO CURRÍCULUM · ✕ PLANO</div></div>
+      <div id="slide" data-layout-ignore>
+        <div class="sh">SLIDE 01 · BIO.PPT</div>
+        <div id="l1">• 2019: Empresa</div>
+        <div id="l2">• 2021: Cambio área</div>
+        <div id="l3">• 2023: Mudanza</div>
+        <div id="l4" style="color:#64748b;">• Sin emoción.</div>
+      </div>
+      <!-- Oficina fría gris con persianas, reloj y pizarra vacía -->
+      <svg viewBox="0 0 720 1280" width="720" height="1280" style="position:absolute;inset:0;z-index:2;" data-layout-ignore>
+        <rect width="720" height="925" fill="#131822"/>
+        <!-- Ventana con persianas frías -->
+        <rect x="44" y="185" width="230" height="310" rx="8" fill="#1e293b" stroke="#334155" stroke-width="5"/>
+        <g stroke="#0f172a" stroke-width="4"><line x1="48" y1="225" x2="270" y2="225"/><line x1="48" y1="265" x2="270" y2="265"/><line x1="48" y1="305" x2="270" y2="305"/><line x1="48" y1="345" x2="270" y2="345"/><line x1="48" y1="385" x2="270" y2="385"/><line x1="48" y1="425" x2="270" y2="425"/></g>
+        <!-- Archivador lateral gris -->
+        <rect x="498" y="655" width="166" height="270" rx="8" fill="#1a2230" stroke="#334155" stroke-width="3"/>
+        <rect x="520" y="695" width="122" height="10" rx="4" fill="#475569"/><rect x="520" y="775" width="122" height="10" rx="4" fill="#475569"/><rect x="520" y="855" width="122" height="10" rx="4" fill="#475569"/>
+        <rect x="0" y="925" width="720" height="355" fill="#0a0d13"/>
+        <line x1="0" y1="925" x2="720" y2="925" stroke="#475569" stroke-width="4"/>
+        <ellipse cx="220" cy="929" rx="90" ry="15" fill="rgba(0,0,0,0.62)"/>
+      </svg>
+      <svg id="c5s" viewBox="0 0 720 1280" width="720" height="1280" style="position:absolute;inset:0;z-index:5;"></svg>
+      <div id="vig" data-layout-ignore></div>
+    </div><script>
+      const R=window.Rig;
+      document.getElementById("c5s").innerHTML=`<g style="filter:saturate(0.12) brightness(0.95);">`+
+        R.svgCharacter("c5d","diego",{x:220,y:825,facing:1,scale:1.12,costume:"corp"})+`</g>`;
+      const tl=gsap.timeline({paused:true});
+      R.setMood(tl,"c5d",0.05,"neutral");
+      R.addBreath(tl,"c5d",0,7.0,2.2,0.018);
+      R.addBlinks(tl,"c5d",[1.2,3.4,5.6]);
+      R.addLipSync(tl,"c5d",[{"text": "Estudié", "start": 41.37, "end": 41.62}, {"text": "cinco", "start": 41.62, "end": 41.87}, {"text": "años,", "start": 41.87, "end": 42.68}, {"text": "en", "start": 42.68, "end": 42.91}, {"text": "2019", "start": 42.91, "end": 43.98}, {"text": "entré", "start": 43.98, "end": 44.39}, {"text": "a", "start": 44.39, "end": 44.47}, {"text": "una", "start": 44.47, "end": 44.74}, {"text": "empresa,", "start": 44.74, "end": 45.56}, {"text": "en", "start": 45.56, "end": 45.79}, {"text": "2021", "start": 45.79, "end": 46.95}, {"text": "cambié", "start": 46.95, "end": 47.47}, {"text": "de", "start": 47.47, "end": 47.64}, {"text": "área", "start": 47.64, "end": 47.99}, {"text": "y", "start": 47.99, "end": 48.07}, {"text": "después", "start": 48.07, "end": 48.68}, {"text": "me", "start": 48.68, "end": 48.85}, {"text": "mudé.", "start": 48.85, "end": 49.23}],40.620,"neutral");
+      [["#l1",2.1],["#l2",5.0],["#l3",7.2],["#l4",8.0]].forEach(([s,t])=>tl.fromTo(s,{x:24,opacity:0.2},{x:0,opacity:1,duration:0.35,ease:"power2.out",immediateRender:false},t));
+      window.__timelines["c05"]=tl;tl.seek(0);
+    </script></template>

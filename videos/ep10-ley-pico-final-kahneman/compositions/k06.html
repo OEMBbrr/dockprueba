@@ -1,0 +1,51 @@
+<template><style>
+      #root{position:absolute;inset:0;overflow:hidden;background:#081224;font-family:"Outfit",sans-serif;color:#f7f1e6;}
+      #hdr{position:absolute;left:42px;right:42px;top:74px;text-align:center;font-size:36px;font-weight:900;line-height:1.1;z-index:8;}
+      #hdr em{font-family:"Playfair Display",serif;font-style:italic;color:#fbbf24;}
+      #memw{position:absolute;left:0;right:0;top:150px;display:flex;justify-content:center;z-index:8;}
+      #mem{padding:8px 22px;border-radius:999px;background:rgba(15,23,42,0.92);border:2.5px solid #38bdf8;font-family:"JetBrains Mono",monospace;font-size:19px;font-weight:900;color:#7dd3fc;}
+      .mp{position:absolute;width:78px;height:96px;padding:6px 6px 20px;border-radius:6px;background:#f4efe6;box-shadow:0 12px 24px rgba(0,0,0,0.52);display:flex;flex-direction:column;align-items:center;justify-content:center;z-index:6;}
+      .mp .in{width:66px;height:66px;border-radius:4px;background:#334155;display:flex;align-items:center;justify-content:center;font-family:"JetBrains Mono",monospace;font-size:18px;font-weight:900;color:#cbd5e1;}
+      .mp.gold{border:3px solid #fbbf24;box-shadow:0 0 36px rgba(251,191,36,0.72),0 14px 28px rgba(0,0,0,0.5);}
+      .mp.gold .in{background:linear-gradient(150deg,#b45309,#f59e0b);color:#fff;}
+      .mp.blue{border:3px solid #38bdf8;box-shadow:0 0 36px rgba(56,189,248,0.72),0 14px 28px rgba(0,0,0,0.5);}
+      .mp.blue .in{background:linear-gradient(150deg,#0369a1,#38bdf8);color:#fff;}
+      #chipw{position:absolute;left:0;right:0;top:586px;display:flex;justify-content:center;z-index:8;}
+      #chip{padding:12px 28px;border-radius:999px;background:linear-gradient(180deg,#b45309,#78350f);border:2.5px solid #fde68a;font-family:"JetBrains Mono",monospace;font-size:20px;font-weight:900;color:#fef3c7;box-shadow:0 6px 0 #451a03;opacity:0;}
+      #vig{position:absolute;inset:0;box-shadow:inset 0 0 150px rgba(0,0,0,0.68);pointer-events:none;z-index:9;}
+    </style><div id="root" data-composition-id="k06" data-width="720" data-height="1280">
+      <div id="hdr" data-layout-ignore>Lo que tu memoria <em>borra</em></div>
+      <div id="memw" data-layout-ignore><div id="mem">RECUERDO ACTIVO: <span id="mpct">100%</span></div></div>
+      <!-- Rejilla blueprint + línea de tiempo -->
+      <svg viewBox="0 0 720 1280" width="720" height="1280" style="position:absolute;inset:0;z-index:1;" data-layout-ignore>
+        <defs>
+          <pattern id="k6-gr" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="rgba(56,189,248,0.1)" stroke-width="1.5"/></pattern>
+        </defs>
+        <rect width="720" height="1280" fill="url(#k6-gr)"/>
+        <path id="mid" d="M72,445 Q165,495 245,280 Q340,480 480,440 Q560,415 636,340" fill="none" stroke="#64748b" stroke-width="8" stroke-linecap="round"/>
+      </svg>
+      <!-- 7 mini-Polaroids sobre la curva: se borran 5, quedan PICO (#3) y ÚLTIMOS 2 MIN (#7) -->
+      <div id="p1" class="mp" style="left:38px;top:400px;" data-layout-ignore><div class="in">05m</div></div>
+      <div id="p2" class="mp" style="left:126px;top:430px;" data-layout-ignore><div class="in">15m</div></div>
+      <div id="p3" class="mp gold" style="left:212px;top:218px;" data-layout-ignore><div class="in">★</div></div>
+      <div id="p4" class="mp" style="left:308px;top:418px;" data-layout-ignore><div class="in">40m</div></div>
+      <div id="p5" class="mp" style="left:402px;top:425px;" data-layout-ignore><div class="in">55m</div></div>
+      <div id="p6" class="mp" style="left:498px;top:398px;" data-layout-ignore><div class="in">75m</div></div>
+      <div id="p7" class="mp blue" style="left:596px;top:284px;" data-layout-ignore><div class="in">✓</div></div>
+      <div id="chipw" data-layout-ignore><div id="chip">SOLO INVIERTE EN 2 PUNTOS</div></div>
+      <div id="vig" data-layout-ignore></div>
+    </div><script>
+      const tl=gsap.timeline({paused:true});
+      const o={v:100},mp=document.getElementById("mpct");
+      tl.to("#mid",{opacity:0.18,duration:2.6,ease:"power2.inOut"},0.8);
+      [["#p1",0.8],["#p2",1.3],["#p4",1.8],["#p5",2.3],["#p6",2.8]].forEach(([id,t])=>{
+        tl.to(id,{opacity:0.16,scale:0.78,y:28,duration:0.45,ease:"power2.in"},t);
+      });
+      tl.to(o,{v:28,duration:2.6,ease:"power2.inOut",onUpdate:()=>mp.textContent=Math.round(o.v)+"%"},0.8);
+      // Pulso pico en "momento vivo" (~4.8s)
+      tl.fromTo("#p3",{scale:1},{scale:1.22,duration:0.45,yoyo:true,repeat:1,ease:"back.out(1.7)",immediateRender:false},3.8);
+      // Pulso final en "últimos dos minutos" (~5.6s)
+      tl.fromTo("#p7",{scale:1},{scale:1.22,duration:0.45,yoyo:true,repeat:1,ease:"back.out(1.7)",immediateRender:false},5.6);
+      tl.fromTo("#chip",{scale:0.75,opacity:0},{scale:1,opacity:1,duration:0.45,ease:"back.out(1.7)",immediateRender:false},4.2);
+      window.__timelines["k06"]=tl;tl.seek(0);
+    </script></template>

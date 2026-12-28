@@ -1,0 +1,77 @@
+<template><style>
+      #root{position:absolute;inset:0;overflow:hidden;background:#12080e;font-family:"Outfit",sans-serif;color:#f6efe4;}
+      #ttl{position:absolute;left:38px;right:38px;top:68px;text-align:center;font-size:36px;font-weight:900;line-height:1.1;z-index:9;text-shadow:0 8px 24px rgba(0,0,0,0.75);}
+      #ttl em{font-family:"Playfair Display",serif;font-style:italic;color:#fbbf24;}
+      #attw{position:absolute;left:0;right:0;top:174px;display:flex;justify-content:center;z-index:9;}
+      #att{display:flex;align-items:center;gap:14px;padding:10px 26px;border-radius:999px;background:rgba(15,23,42,0.92);border:2.5px solid #fbbf24;font-family:"JetBrains Mono",monospace;font-size:21px;font-weight:900;color:#fde68a;box-shadow:0 6px 0 #451a03;}
+      /* Contenido animado dentro de la pantalla de cine */
+      #scr{position:absolute;left:134px;top:292px;width:452px;height:262px;border-radius:12px;overflow:hidden;z-index:5;background:#0f172a;}
+      #m-story{position:absolute;inset:0;background:radial-gradient(circle at 50% 42%,#7c2d12,#1c0b13 78%);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;}
+      #m-story .st-tag{padding:5px 14px;border-radius:999px;background:rgba(251,191,36,0.2);border:2px solid #fbbf24;font-family:"JetBrains Mono",monospace;font-size:15px;font-weight:900;color:#fde68a;}
+      #m-story .st-txt{font-family:"Playfair Display",serif;font-style:italic;font-size:28px;font-weight:700;color:#fef3c7;text-align:center;}
+      #m-cv{position:absolute;inset:0;background:#1e293b;padding:24px 28px;font-family:"JetBrains Mono",monospace;color:#94a3b8;display:flex;flex-direction:column;gap:12px;opacity:0;}
+      #m-cv .cv-h{font-size:18px;font-weight:900;color:#cbd5e1;border-bottom:2px solid #475569;padding-bottom:6px;}
+      #m-cv .cv-l{font-size:16px;font-weight:700;}
+      #m-cv .zzz{position:absolute;right:22px;top:18px;font-size:26px;font-weight:900;color:#f87171;}
+      /* Teléfono que se apaga / enciende abajo de la pantalla */
+      #ph-card{position:absolute;left:50%;margin-left:-140px;top:582px;width:280px;padding:10px 18px;border-radius:16px;background:rgba(15,23,42,0.92);border:2.5px solid #34d399;display:flex;align-items:center;justify-content:center;gap:12px;font-family:"JetBrains Mono",monospace;font-size:17px;font-weight:900;color:#6ee7b7;box-shadow:0 12px 26px rgba(0,0,0,0.5);z-index:8;}
+      #vig{position:absolute;inset:0;box-shadow:inset 0 0 160px rgba(0,0,0,0.74);pointer-events:none;z-index:9;}
+    </style><div id="root" data-composition-id="c01" data-width="720" data-height="1280">
+      <div id="ttl" data-layout-ignore>10 segundos para<br/>apagar el <em>teléfono</em></div>
+      <div id="attw" data-layout-ignore><div id="att">ATENCIÓN <span id="av">20%</span></div></div>
+      <!-- Pantalla de cine viva: primero escena real + oxitocina, luego CV aburrido -->
+      <div id="scr" data-layout-ignore>
+        <div id="m-story">
+          <img id="flm" src="assets/stickers/fire.png" width="92" height="92" alt="" style="filter:drop-shadow(0 0 22px rgba(251,191,36,0.65));"/>
+          <div class="st-txt">“Casi pierdo el vuelo…”</div>
+          <div class="st-tag">● ESCENA REAL · ENGANCHA</div>
+        </div>
+        <div id="m-cv">
+          <div class="cv-h">CURRÍCULUM.PDF</div>
+          <div class="cv-l">• 2019: Empresa A</div>
+          <div class="cv-l">• 2021: Cambio de área</div>
+          <div class="cv-l">• 2023: Mudanza</div>
+          <div class="cv-l" style="color:#64748b;">• Sin conflicto.</div>
+          <div class="zzz">Zzz…</div>
+        </div>
+      </div>
+      <div id="ph-card" data-layout-ignore><img src="assets/stickers/phone.png" width="32" height="32" alt=""/><span id="ph-txt">TELÉFONO: APAGADO</span></div>
+      <!-- Sala de cine retro con cortinas con pliegues, haz vivo y butacas -->
+      <svg viewBox="0 0 720 1280" width="720" height="1280" style="position:absolute;inset:0;z-index:2;" data-layout-ignore>
+        <defs>
+          <linearGradient id="proj" x1="0%" y1="0%" x2="100%" y2="80%"><stop offset="0%" stop-color="#fef3c7" stop-opacity="0.48"/><stop offset="100%" stop-color="#fbbf24" stop-opacity="0.06"/></linearGradient>
+        </defs>
+        <rect width="720" height="1280" fill="#180a12"/>
+        <!-- Cortinas terciopelo con pliegues -->
+        <rect x="0" y="0" width="82" height="1280" fill="#3a0d1c"/><rect x="20" y="0" width="12" height="1280" fill="#280813"/><rect x="52" y="0" width="10" height="1280" fill="#4f1428"/>
+        <rect x="638" y="0" width="82" height="1280" fill="#3a0d1c"/><rect x="658" y="0" width="10" height="1280" fill="#4f1428"/><rect x="688" y="0" width="12" height="1280" fill="#280813"/>
+        <g fill="#090407">
+          <rect x="24" y="88" width="28" height="44" rx="5"/><rect x="24" y="218" width="28" height="44" rx="5"/><rect x="24" y="348" width="28" height="44" rx="5"/><rect x="24" y="478" width="28" height="44" rx="5"/><rect x="24" y="608" width="28" height="44" rx="5"/><rect x="24" y="738" width="28" height="44" rx="5"/><rect x="24" y="868" width="28" height="44" rx="5"/>
+          <rect x="668" y="88" width="28" height="44" rx="5"/><rect x="668" y="218" width="28" height="44" rx="5"/><rect x="668" y="348" width="28" height="44" rx="5"/><rect x="668" y="478" width="28" height="44" rx="5"/><rect x="668" y="608" width="28" height="44" rx="5"/><rect x="668" y="738" width="28" height="44" rx="5"/><rect x="668" y="868" width="28" height="44" rx="5"/>
+        </g>
+        <polygon points="82,250 594,290 594,556 82,340" fill="url(#proj)"/>
+        <!-- Marco pantalla dorado -->
+        <rect x="128" y="286" width="464" height="274" rx="16" fill="none" stroke="#fbbf24" stroke-width="7"/>
+        <!-- Partículas doradas en el haz -->
+        <g id="dust" fill="#fde68a">
+          <circle cx="195" cy="300" r="3.5" opacity="0.7"/><circle cx="290" cy="340" r="3" opacity="0.6"/><circle cx="420" cy="380" r="4" opacity="0.55"/><circle cx="510" cy="330" r="3" opacity="0.65"/>
+        </g>
+        <!-- Butacas terciopelo 2 filas -->
+        <rect x="0" y="960" width="720" height="320" fill="#0d060b"/>
+        <g opacity="0.6"><rect x="92" y="895" width="110" height="90" rx="22" fill="#3a0d1c"/><rect x="232" y="895" width="110" height="90" rx="22" fill="#3a0d1c"/><rect x="378" y="895" width="110" height="90" rx="22" fill="#3a0d1c"/><rect x="518" y="895" width="110" height="90" rx="22" fill="#3a0d1c"/></g>
+        <rect x="115" y="965" width="136" height="118" rx="26" fill="#5c132b"/><rect x="292" y="955" width="136" height="128" rx="26" fill="#6b1833"/><rect x="469" y="965" width="136" height="118" rx="26" fill="#5c132b"/>
+      </svg>
+      <div id="vig" data-layout-ignore></div>
+    </div><script>
+      const tl=gsap.timeline({paused:true});
+      const o={v:20},av=document.getElementById("av"),pt=document.getElementById("ph-txt"),pc=document.getElementById("ph-card");
+      tl.fromTo("#flm",{scale:0.9},{scale:1.12,duration:0.85,yoyo:true,repeat:4,ease:"sine.inOut"},0.1);
+      tl.to(o,{v:96,duration:3.6,ease:"power2.out",onUpdate:()=>av.textContent=Math.round(o.v)+"%"},0.3);
+      tl.fromTo("#dust",{x:-20,y:10},{x:40,y:-16,duration:8.0,ease:"none"},0);
+      // Al decir "pero se desconecta al instante si le narras tu currículum" (~4.8s)
+      tl.to("#m-cv",{opacity:1,duration:0.35,ease:"power2.out"},4.75);
+      tl.to(o,{v:12,duration:1.4,ease:"power2.in",onUpdate:()=>av.textContent=Math.round(o.v)+"%"},4.85);
+      tl.set(pt,{textContent:"SCROLL: DESCONECTADO"},4.85);
+      tl.to(pc,{borderColor:"#f87171",color:"#fecaca",duration:0.3},4.85);
+      window.__timelines["c01"]=tl;tl.seek(0);
+    </script></template>

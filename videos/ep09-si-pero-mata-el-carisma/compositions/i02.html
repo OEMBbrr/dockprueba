@@ -1,0 +1,38 @@
+<template><style>
+      #root{position:absolute;inset:0;overflow:hidden;background:radial-gradient(circle at 50% 24%,#fffaf0,#efe3ca 72%,#e3d0af 100%);font-family:"Outfit",sans-serif;color:#1b1224;}
+      #yrw{position:absolute;left:0;right:0;top:64px;display:flex;justify-content:center;z-index:8;}
+      #yr{padding:10px 26px;border-radius:999px;background:linear-gradient(180deg,#7f1d1d,#450a0a);border:3px solid #fbbf24;font-family:"JetBrains Mono",monospace;font-size:18px;font-weight:900;color:#fef3c7;letter-spacing:0.1em;box-shadow:0 6px 0 #2d0505,0 16px 32px rgba(69,10,10,0.28);}
+      #ttl{position:absolute;left:38px;right:38px;top:138px;text-align:center;font-size:40px;font-weight:900;line-height:1.06;color:#1e1326;text-shadow:0 2px 0 #fff;z-index:8;}
+      #ttl em{font-family:"Playfair Display",serif;font-style:italic;color:#991b1b;}
+      /* 3 bloques 3D en escalera ascendente */
+      .blk{position:absolute;border-radius:24px;padding:20px 24px;display:flex;align-items:center;gap:18px;opacity:0;z-index:6;}
+      #b1{left:44px;right:114px;top:248px;background:linear-gradient(155deg,#f8fafc,#e2e8f0);border:3.5px solid #475569;box-shadow:0 10px 0 #334155,0 22px 38px rgba(15,23,42,0.18);}
+      #b2{left:78px;right:78px;top:388px;background:linear-gradient(155deg,#f5f3ff,#ddd6fe);border:3.5px solid #7c3aed;box-shadow:0 10px 0 #4c1d95,0 22px 38px rgba(76,29,149,0.22);}
+      #b3{left:114px;right:44px;top:528px;background:linear-gradient(155deg,#fffbeb,#fde68a);border:3.5px solid #d97706;box-shadow:0 10px 0 #92400e,0 22px 38px rgba(146,64,14,0.26);}
+      .nm{flex:0 0 58px;height:58px;border-radius:16px;display:flex;align-items:center;justify-content:center;font-family:"JetBrains Mono",monospace;font-size:26px;font-weight:900;color:#fff;}
+      #b1 .nm{background:#475569;}
+      #b2 .nm{background:#7c3aed;}
+      #b3 .nm{background:#d97706;}
+      .ct{font-size:27px;font-weight:900;line-height:1.1;color:#111827;}
+      .cs{font-size:16px;font-weight:800;margin-top:3px;color:#475569;}
+      .ic{margin-left:auto;filter:drop-shadow(0 6px 10px rgba(0,0,0,0.18));}
+    </style><div id="root" data-composition-id="i02" data-width="720" data-height="1280">
+      <svg viewBox="0 0 720 1280" width="720" height="1280" style="position:absolute;inset:0;z-index:1;" data-layout-ignore>
+        <defs><pattern id="i2-dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="14" cy="14" r="1.8" fill="#7f1d1d" opacity="0.12"/></pattern></defs>
+        <rect width="720" height="1280" fill="url(#i2-dots)"/>
+        <!-- Silueta sutil de cortinas y tablas abajo -->
+        <rect x="0" y="960" width="720" height="320" fill="rgba(69,10,10,0.08)"/>
+        <path d="M-20,960 Q360,1020 740,960" fill="none" stroke="rgba(153,27,27,0.28)" stroke-width="4" stroke-dasharray="10 8"/>
+      </svg>
+      <div id="yrw" data-layout-ignore><div id="yr">KEITH JOHNSTONE · IMPRO</div></div>
+      <div id="ttl" data-layout-ignore>La regla de toda <em>buena escena</em></div>
+      <div id="b1" class="blk" data-layout-ignore><div class="nm">1</div><div><div class="ct">Ofrecer una idea</div><div class="cs">La primera chispa</div></div><img class="ic" src="assets/stickers/bulb.png" width="52" height="52" alt=""/></div>
+      <div id="b2" class="blk" data-layout-ignore><div class="nm">2</div><div><div class="ct">Aceptarla sin frenar</div><div class="cs">Decir “SÍ” de verdad</div></div><img class="ic" src="assets/stickers/check.png" width="52" height="52" alt=""/></div>
+      <div id="b3" class="blk" data-layout-ignore><div class="nm">3</div><div><div class="ct">Construir encima</div><div class="cs">Sumar con “Y ADEMÁS”</div></div><img class="ic" src="assets/stickers/spark.png" width="52" height="52" alt=""/></div>
+    </div><script>
+      const tl=gsap.timeline({paused:true});
+      tl.fromTo("#b1",{x:-64,opacity:0},{x:0,opacity:1,duration:0.48,ease:"back.out(1.5)",immediateRender:false},1.6);
+      tl.fromTo("#b2",{x:64,opacity:0},{x:0,opacity:1,duration:0.48,ease:"back.out(1.5)",immediateRender:false},5.4);
+      tl.fromTo("#b3",{x:-64,opacity:0},{x:0,opacity:1,duration:0.48,ease:"back.out(1.5)",immediateRender:false},7.8);
+      window.__timelines["i02"]=tl;tl.seek(0);
+    </script></template>

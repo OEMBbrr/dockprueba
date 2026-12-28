@@ -1,0 +1,867 @@
+{
+  "titulo": "La ley que decide cómo recuerdan una cita",
+  "motor": "gemini",
+  "sample_rate": 24000,
+  "audio_file": "voz_puro.wav",
+  "total_duration": 53.26,
+  "jumps_gt_15000": 435,
+  "max_jump": 28551,
+  "reparto": {
+    "diego": {
+      "voz": "Algenib",
+      "modelo": "gemini-3.1-flash-tts-preview"
+    },
+    "mateo": {
+      "voz": "Achird",
+      "modelo": "gemini-2.5-flash-preview-tts"
+    },
+    "narrador": {
+      "voz": "Charon",
+      "modelo": "gemini-3.1-flash-tts-preview"
+    }
+  },
+  "escenas": [
+    {
+      "id": "e01",
+      "personaje": "narrador",
+      "acto": "s01",
+      "voz": "Charon",
+      "modelo": "gemini-3.1-flash-tts-preview",
+      "locucion": "Tu cerebro no guarda una cita de noventa minutos como un video completo. Al día siguiente borra casi todo… y solo conserva dos fotos.",
+      "start": 0.0,
+      "end": 8.63,
+      "duration": 8.63,
+      "pausa_despues": 0.3,
+      "palabras_clave": [
+        "video",
+        "fotos"
+      ],
+      "words": [
+        {
+          "text": "Tu",
+          "start": 0.04,
+          "end": 0.17
+        },
+        {
+          "text": "cerebro",
+          "start": 0.17,
+          "end": 0.63
+        },
+        {
+          "text": "no",
+          "start": 0.63,
+          "end": 0.8
+        },
+        {
+          "text": "guarda",
+          "start": 0.8,
+          "end": 1.19
+        },
+        {
+          "text": "una",
+          "start": 1.19,
+          "end": 1.39
+        },
+        {
+          "text": "cita",
+          "start": 1.39,
+          "end": 1.68
+        },
+        {
+          "text": "de",
+          "start": 1.68,
+          "end": 1.82
+        },
+        {
+          "text": "noventa",
+          "start": 1.82,
+          "end": 2.25
+        },
+        {
+          "text": "minutos",
+          "start": 2.25,
+          "end": 2.85
+        },
+        {
+          "text": "como",
+          "start": 2.85,
+          "end": 3.11
+        },
+        {
+          "text": "un",
+          "start": 3.11,
+          "end": 3.26
+        },
+        {
+          "text": "video",
+          "start": 3.26,
+          "end": 3.63
+        },
+        {
+          "text": "completo.",
+          "start": 3.63,
+          "end": 4.28
+        },
+        {
+          "text": "Al",
+          "start": 4.28,
+          "end": 4.48
+        },
+        {
+          "text": "día",
+          "start": 4.48,
+          "end": 4.75
+        },
+        {
+          "text": "siguiente",
+          "start": 4.75,
+          "end": 5.6
+        },
+        {
+          "text": "borra",
+          "start": 5.6,
+          "end": 6.06
+        },
+        {
+          "text": "casi",
+          "start": 6.06,
+          "end": 6.47
+        },
+        {
+          "text": "todo…",
+          "start": 6.47,
+          "end": 6.91
+        },
+        {
+          "text": "y",
+          "start": 6.91,
+          "end": 6.95
+        },
+        {
+          "text": "solo",
+          "start": 6.95,
+          "end": 7.3
+        },
+        {
+          "text": "conserva",
+          "start": 7.3,
+          "end": 8.04
+        },
+        {
+          "text": "dos",
+          "start": 8.04,
+          "end": 8.73
+        },
+        {
+          "text": "fotos.",
+          "start": 8.8,
+          "end": 8.84
+        }
+      ],
+      "whisper_sim": 0.939
+    },
+    {
+      "id": "e02",
+      "personaje": "narrador",
+      "acto": "s01",
+      "voz": "Charon",
+      "modelo": "gemini-3.1-flash-tts-preview",
+      "locucion": "El premio Nobel Daniel Kahneman lo llamó la regla pico-final: calificamos una experiencia por su momento más intenso y por cómo terminó.",
+      "start": 8.93,
+      "end": 17.55,
+      "duration": 8.62,
+      "pausa_despues": 0.3,
+      "palabras_clave": [
+        "Kahneman",
+        "pico",
+        "final"
+      ],
+      "words": [
+        {
+          "text": "El",
+          "start": 8.93,
+          "end": 8.97
+        },
+        {
+          "text": "premio",
+          "start": 8.97,
+          "end": 9.4
+        },
+        {
+          "text": "Nobel",
+          "start": 9.4,
+          "end": 9.78
+        },
+        {
+          "text": "Daniel",
+          "start": 9.78,
+          "end": 10.24
+        },
+        {
+          "text": "Kahneman",
+          "start": 10.24,
+          "end": 10.8
+        },
+        {
+          "text": "lo",
+          "start": 10.8,
+          "end": 10.99
+        },
+        {
+          "text": "llamó",
+          "start": 10.99,
+          "end": 11.42
+        },
+        {
+          "text": "la",
+          "start": 11.42,
+          "end": 11.65
+        },
+        {
+          "text": "regla",
+          "start": 11.65,
+          "end": 12.06
+        },
+        {
+          "text": "pico-final:",
+          "start": 12.06,
+          "end": 13.2
+        },
+        {
+          "text": "calificamos",
+          "start": 13.2,
+          "end": 14.0
+        },
+        {
+          "text": "una",
+          "start": 14.0,
+          "end": 14.18
+        },
+        {
+          "text": "experiencia",
+          "start": 14.18,
+          "end": 14.96
+        },
+        {
+          "text": "por",
+          "start": 14.96,
+          "end": 15.18
+        },
+        {
+          "text": "su",
+          "start": 15.18,
+          "end": 15.31
+        },
+        {
+          "text": "momento",
+          "start": 15.31,
+          "end": 15.82
+        },
+        {
+          "text": "más",
+          "start": 15.82,
+          "end": 16.05
+        },
+        {
+          "text": "intenso",
+          "start": 16.05,
+          "end": 16.56
+        },
+        {
+          "text": "y",
+          "start": 16.56,
+          "end": 16.64
+        },
+        {
+          "text": "por",
+          "start": 16.64,
+          "end": 16.92
+        },
+        {
+          "text": "cómo",
+          "start": 16.92,
+          "end": 17.2
+        },
+        {
+          "text": "terminó.",
+          "start": 17.2,
+          "end": 17.65
+        }
+      ],
+      "whisper_sim": 0.826
+    },
+    {
+      "id": "e03",
+      "personaje": "narrador",
+      "acto": "s02",
+      "voz": "Charon",
+      "modelo": "gemini-3.1-flash-tts-preview",
+      "locucion": "Por eso una salida tibia de dos horas pierde siempre contra cuarenta y cinco minutos breves con una risa inolvidable y un adiós cálido.",
+      "start": 17.85,
+      "end": 25.79,
+      "duration": 7.94,
+      "pausa_despues": 0.3,
+      "palabras_clave": [
+        "noventa",
+        "cuarenta"
+      ],
+      "words": [
+        {
+          "text": "Por",
+          "start": 17.85,
+          "end": 18.01
+        },
+        {
+          "text": "eso",
+          "start": 18.01,
+          "end": 18.22
+        },
+        {
+          "text": "una",
+          "start": 18.22,
+          "end": 18.43
+        },
+        {
+          "text": "salida",
+          "start": 18.43,
+          "end": 18.86
+        },
+        {
+          "text": "tibia",
+          "start": 18.86,
+          "end": 19.2
+        },
+        {
+          "text": "de",
+          "start": 19.2,
+          "end": 19.34
+        },
+        {
+          "text": "dos",
+          "start": 19.34,
+          "end": 19.55
+        },
+        {
+          "text": "horas",
+          "start": 19.55,
+          "end": 19.92
+        },
+        {
+          "text": "pierde",
+          "start": 19.92,
+          "end": 20.43
+        },
+        {
+          "text": "siempre",
+          "start": 20.43,
+          "end": 20.88
+        },
+        {
+          "text": "contra",
+          "start": 20.88,
+          "end": 21.42
+        },
+        {
+          "text": "cuarenta",
+          "start": 21.42,
+          "end": 21.747
+        },
+        {
+          "text": "y",
+          "start": 21.747,
+          "end": 22.073
+        },
+        {
+          "text": "cinco",
+          "start": 22.073,
+          "end": 22.4
+        },
+        {
+          "text": "minutos",
+          "start": 22.4,
+          "end": 22.59
+        },
+        {
+          "text": "breves",
+          "start": 22.59,
+          "end": 23.16
+        },
+        {
+          "text": "con",
+          "start": 23.16,
+          "end": 23.32
+        },
+        {
+          "text": "una",
+          "start": 23.32,
+          "end": 23.47
+        },
+        {
+          "text": "risa",
+          "start": 23.47,
+          "end": 24.0
+        },
+        {
+          "text": "inolvidable",
+          "start": 24.0,
+          "end": 24.8
+        },
+        {
+          "text": "y",
+          "start": 24.8,
+          "end": 24.86
+        },
+        {
+          "text": "un",
+          "start": 24.86,
+          "end": 25.17
+        },
+        {
+          "text": "adiós",
+          "start": 25.17,
+          "end": 25.48
+        },
+        {
+          "text": "cálido.",
+          "start": 25.48,
+          "end": 25.79
+        }
+      ],
+      "whisper_sim": 0.723
+    },
+    {
+      "id": "e04",
+      "personaje": "diego",
+      "acto": "s02",
+      "voz": "Algenib",
+      "modelo": "gemini-3.1-flash-tts-preview",
+      "locucion": "La pasamos increíble… pero nos quedamos hasta tan tarde que nos despedimos cansados y en silencio incómodo.",
+      "start": 26.09,
+      "end": 33.46,
+      "duration": 7.37,
+      "pausa_despues": 0.26,
+      "palabras_clave": [
+        "tarde",
+        "incómodo"
+      ],
+      "words": [
+        {
+          "text": "La",
+          "start": 26.09,
+          "end": 26.32
+        },
+        {
+          "text": "pasamos",
+          "start": 26.32,
+          "end": 27.15
+        },
+        {
+          "text": "increíble…",
+          "start": 27.15,
+          "end": 28.24
+        },
+        {
+          "text": "pero",
+          "start": 28.28,
+          "end": 28.52
+        },
+        {
+          "text": "nos",
+          "start": 28.52,
+          "end": 28.73
+        },
+        {
+          "text": "quedamos",
+          "start": 28.73,
+          "end": 29.3
+        },
+        {
+          "text": "hasta",
+          "start": 29.3,
+          "end": 29.63
+        },
+        {
+          "text": "tan",
+          "start": 29.63,
+          "end": 29.86
+        },
+        {
+          "text": "tarde",
+          "start": 29.86,
+          "end": 30.24
+        },
+        {
+          "text": "que",
+          "start": 30.24,
+          "end": 30.47
+        },
+        {
+          "text": "nos",
+          "start": 30.47,
+          "end": 30.7
+        },
+        {
+          "text": "despedimos",
+          "start": 30.7,
+          "end": 31.45
+        },
+        {
+          "text": "cansados",
+          "start": 31.45,
+          "end": 32.08
+        },
+        {
+          "text": "y",
+          "start": 32.08,
+          "end": 32.16
+        },
+        {
+          "text": "en",
+          "start": 32.16,
+          "end": 32.32
+        },
+        {
+          "text": "silencio",
+          "start": 32.32,
+          "end": 32.88
+        },
+        {
+          "text": "incómodo.",
+          "start": 32.88,
+          "end": 33.56
+        }
+      ],
+      "whisper_sim": 1.0
+    },
+    {
+      "id": "e05",
+      "personaje": "mateo",
+      "acto": "s02",
+      "voz": "Achird",
+      "modelo": "gemini-2.5-flash-preview-tts",
+      "locucion": "Vamos por un helado antes de irnos y cerramos la noche con la mejor vista.",
+      "start": 33.72,
+      "end": 38.47,
+      "duration": 4.75,
+      "pausa_despues": 0.26,
+      "palabras_clave": [
+        "helado",
+        "noche"
+      ],
+      "words": [
+        {
+          "text": "Vamos",
+          "start": 33.72,
+          "end": 34.13
+        },
+        {
+          "text": "por",
+          "start": 34.13,
+          "end": 34.36
+        },
+        {
+          "text": "un",
+          "start": 34.36,
+          "end": 34.52
+        },
+        {
+          "text": "helado",
+          "start": 34.52,
+          "end": 35.0
+        },
+        {
+          "text": "antes",
+          "start": 35.0,
+          "end": 35.4
+        },
+        {
+          "text": "de",
+          "start": 35.4,
+          "end": 35.56
+        },
+        {
+          "text": "irnos",
+          "start": 35.56,
+          "end": 36.0
+        },
+        {
+          "text": "y",
+          "start": 36.0,
+          "end": 36.07
+        },
+        {
+          "text": "cerramos",
+          "start": 36.07,
+          "end": 36.69
+        },
+        {
+          "text": "la",
+          "start": 36.69,
+          "end": 36.84
+        },
+        {
+          "text": "noche",
+          "start": 36.84,
+          "end": 37.27
+        },
+        {
+          "text": "con",
+          "start": 37.27,
+          "end": 37.46
+        },
+        {
+          "text": "la",
+          "start": 37.46,
+          "end": 37.64
+        },
+        {
+          "text": "mejor",
+          "start": 37.64,
+          "end": 38.32
+        },
+        {
+          "text": "vista.",
+          "start": 38.32,
+          "end": 38.57
+        }
+      ],
+      "whisper_sim": 0.968
+    },
+    {
+      "id": "e06",
+      "personaje": "narrador",
+      "acto": "s03",
+      "voz": "Charon",
+      "modelo": "gemini-3.1-flash-tts-preview",
+      "locucion": "No intentes que cada minuto sea perfecto. Invierte tu energía en crear un momento vivo y cuidar con mimo los últimos dos minutos.",
+      "start": 38.73,
+      "end": 46.84,
+      "duration": 8.11,
+      "pausa_despues": 0.3,
+      "palabras_clave": [
+        "borra",
+        "pico",
+        "último"
+      ],
+      "words": [
+        {
+          "text": "No",
+          "start": 38.73,
+          "end": 38.88
+        },
+        {
+          "text": "intentes",
+          "start": 38.88,
+          "end": 39.48
+        },
+        {
+          "text": "que",
+          "start": 39.48,
+          "end": 39.65
+        },
+        {
+          "text": "cada",
+          "start": 39.65,
+          "end": 39.95
+        },
+        {
+          "text": "minuto",
+          "start": 39.95,
+          "end": 40.39
+        },
+        {
+          "text": "sea",
+          "start": 40.39,
+          "end": 40.61
+        },
+        {
+          "text": "perfecto.",
+          "start": 40.61,
+          "end": 41.48
+        },
+        {
+          "text": "Invierte",
+          "start": 41.48,
+          "end": 42.06
+        },
+        {
+          "text": "tu",
+          "start": 42.06,
+          "end": 42.2
+        },
+        {
+          "text": "energía",
+          "start": 42.2,
+          "end": 42.71
+        },
+        {
+          "text": "en",
+          "start": 42.71,
+          "end": 42.85
+        },
+        {
+          "text": "crear",
+          "start": 42.85,
+          "end": 43.21
+        },
+        {
+          "text": "un",
+          "start": 43.21,
+          "end": 43.35
+        },
+        {
+          "text": "momento",
+          "start": 43.35,
+          "end": 43.86
+        },
+        {
+          "text": "vivo",
+          "start": 43.86,
+          "end": 44.2
+        },
+        {
+          "text": "y",
+          "start": 44.2,
+          "end": 44.33
+        },
+        {
+          "text": "cuidar",
+          "start": 44.33,
+          "end": 44.8
+        },
+        {
+          "text": "con",
+          "start": 44.8,
+          "end": 45.05
+        },
+        {
+          "text": "mimo",
+          "start": 45.05,
+          "end": 45.4
+        },
+        {
+          "text": "los",
+          "start": 45.4,
+          "end": 46.08
+        },
+        {
+          "text": "últimos",
+          "start": 46.08,
+          "end": 46.22
+        },
+        {
+          "text": "dos",
+          "start": 46.22,
+          "end": 46.47
+        },
+        {
+          "text": "minutos.",
+          "start": 46.47,
+          "end": 46.94
+        }
+      ],
+      "whisper_sim": 0.979
+    },
+    {
+      "id": "e07",
+      "personaje": "narrador",
+      "acto": "s03",
+      "voz": "Charon",
+      "modelo": "gemini-3.1-flash-tts-preview",
+      "locucion": "Porque cuando te recuerden, no sumarán las horas: revelarán la foto del pico… y del adiós.",
+      "start": 47.14,
+      "end": 52.66,
+      "duration": 5.52,
+      "pausa_despues": 0.6,
+      "palabras_clave": [
+        "pico",
+        "adiós"
+      ],
+      "words": [
+        {
+          "text": "Porque",
+          "start": 47.14,
+          "end": 47.53
+        },
+        {
+          "text": "cuando",
+          "start": 47.53,
+          "end": 47.92
+        },
+        {
+          "text": "te",
+          "start": 47.92,
+          "end": 48.05
+        },
+        {
+          "text": "recuerden,",
+          "start": 48.05,
+          "end": 48.65
+        },
+        {
+          "text": "no",
+          "start": 48.65,
+          "end": 48.78
+        },
+        {
+          "text": "sumarán",
+          "start": 48.78,
+          "end": 49.24
+        },
+        {
+          "text": "las",
+          "start": 49.24,
+          "end": 49.44
+        },
+        {
+          "text": "horas:",
+          "start": 49.44,
+          "end": 50.0
+        },
+        {
+          "text": "revelarán",
+          "start": 50.0,
+          "end": 50.8
+        },
+        {
+          "text": "la",
+          "start": 50.8,
+          "end": 50.9
+        },
+        {
+          "text": "foto",
+          "start": 50.9,
+          "end": 51.2
+        },
+        {
+          "text": "del",
+          "start": 51.2,
+          "end": 51.41
+        },
+        {
+          "text": "pico…",
+          "start": 51.41,
+          "end": 51.71
+        },
+        {
+          "text": "y",
+          "start": 51.71,
+          "end": 51.78
+        },
+        {
+          "text": "del",
+          "start": 51.78,
+          "end": 52.0
+        },
+        {
+          "text": "adiós.",
+          "start": 52.0,
+          "end": 52.68
+        }
+      ],
+      "whisper_sim": 0.909
+    }
+  ],
+  "whisper_engine": "whisper.cpp b5907 ggml-base.bin",
+  "avg_sim": 0.906
+}

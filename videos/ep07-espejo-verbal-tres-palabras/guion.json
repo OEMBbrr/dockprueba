@@ -1,0 +1,56 @@
+{
+  "titulo": "Espejo verbal: el arte de repetir 3 palabras",
+  "formato": "9:16",
+  "fps": 24,
+  "escenas": [
+    {
+      "id": "e01",
+      "personaje": "narrador",
+      "acto": "s01",
+      "palabras_clave": ["tres", "palabras", "espejo"],
+      "locucion": "Cuando alguien se cierra en una conversación, casi todos hablamos más para convencerlo. Los negociadores hacen lo opuesto: repiten solo las últimas tres palabras."
+    },
+    {
+      "id": "e02",
+      "personaje": "narrador",
+      "acto": "s01",
+      "palabras_clave": ["curiosidad", "espejo"],
+      "locucion": "En el método de Chris Voss esto se llama espejo verbal. No es repetir como loro: es devolver las palabras clave en tono suave y con curiosidad genuina."
+    },
+    {
+      "id": "e03",
+      "personaje": "diego",
+      "acto": "s02",
+      "palabras_clave": ["exagerando", "siempre"],
+      "locucion": "No, estás exagerando, deberías dormir mejor y dejar de tomarte el trabajo tan en serio siempre."
+    },
+    {
+      "id": "e04",
+      "personaje": "sofia",
+      "acto": "s02",
+      "palabras_clave": ["igual", "olvídalo"],
+      "locucion": "Sí, da igual… mejor olvídalo."
+    },
+    {
+      "id": "e05",
+      "personaje": "mateo",
+      "acto": "s02",
+      "palabras_clave": ["saturada", "semana"],
+      "locucion": "¿Algo saturada esta semana…?"
+    },
+    {
+      "id": "e06",
+      "personaje": "sofia",
+      "acto": "s02",
+      "palabras_clave": ["verdad", "cambiaron"],
+      "locucion": "La verdad sí… me cambiaron todo el proyecto ayer y siento que nadie me escuchó."
+    },
+    {
+      "id": "e07",
+      "personaje": "narrador",
+      "acto": "s03",
+      "palabras_clave": ["espejo", "silencio", "escucha"],
+      "locucion": "Tres pasos sin sonar robótico: devuelve sus últimas palabras, calla dos segundos… y escucha lo que realmente estaba detrás. Misma persona, puerta distinta."
+    }
+  ]
+}

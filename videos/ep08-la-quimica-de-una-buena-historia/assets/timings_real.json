@@ -1,0 +1,989 @@
+{
+  "titulo": "La química cerebral de una buena historia",
+  "motor": "gemini",
+  "sample_rate": 24000,
+  "audio_file": "voz_puro.wav",
+  "total_duration": 63.77,
+  "jumps_gt_15000": 138,
+  "max_jump": 28530,
+  "reparto": {
+    "diego": {
+      "voz": "Algenib",
+      "modelo": "gemini-3.1-flash-tts-preview"
+    },
+    "mateo": {
+      "voz": "Achird",
+      "modelo": "gemini-3.1-flash-tts-preview"
+    },
+    "narrador": {
+      "voz": "Charon",
+      "modelo": "gemini-3.8-flash-tts"
+    }
+  },
+  "escenas": [
+    {
+      "id": "e01",
+      "personaje": "narrador",
+      "acto": "s01",
+      "voz": "Charon",
+      "modelo": "gemini-3.8-flash-tts",
+      "locucion": "¿Por qué alguien suelta el teléfono en diez segundos cuando le cuentas una escena real… pero se desconecta al instante si le narras tu currículum?",
+      "start": 0.0,
+      "end": 7.81,
+      "duration": 7.81,
+      "pausa_despues": 0.3,
+      "palabras_clave": [
+        "teléfono",
+        "historia"
+      ],
+      "words": [
+        {
+          "text": "¿Por",
+          "start": 0.0,
+          "end": 0.256
+        },
+        {
+          "text": "qué",
+          "start": 0.256,
+          "end": 0.448
+        },
+        {
+          "text": "alguien",
+          "start": 0.448,
+          "end": 0.896
+        },
+        {
+          "text": "suelta",
+          "start": 0.896,
+          "end": 1.28
+        },
+        {
+          "text": "el",
+          "start": 1.28,
+          "end": 1.408
+        },
+        {
+          "text": "teléfono",
+          "start": 1.408,
+          "end": 1.92
+        },
+        {
+          "text": "en",
+          "start": 1.92,
+          "end": 2.049
+        },
+        {
+          "text": "diez",
+          "start": 2.049,
+          "end": 2.305
+        },
+        {
+          "text": "segundos",
+          "start": 2.305,
+          "end": 2.817
+        },
+        {
+          "text": "cuando",
+          "start": 2.817,
+          "end": 3.201
+        },
+        {
+          "text": "le",
+          "start": 3.201,
+          "end": 3.329
+        },
+        {
+          "text": "cuentas",
+          "start": 3.329,
+          "end": 3.777
+        },
+        {
+          "text": "una",
+          "start": 3.777,
+          "end": 3.969
+        },
+        {
+          "text": "escena",
+          "start": 3.969,
+          "end": 4.353
+        },
+        {
+          "text": "real…",
+          "start": 4.353,
+          "end": 4.673
+        },
+        {
+          "text": "pero",
+          "start": 4.673,
+          "end": 4.929
+        },
+        {
+          "text": "se",
+          "start": 4.929,
+          "end": 5.057
+        },
+        {
+          "text": "desconecta",
+          "start": 5.057,
+          "end": 5.697
+        },
+        {
+          "text": "al",
+          "start": 5.697,
+          "end": 5.825
+        },
+        {
+          "text": "instante",
+          "start": 5.825,
+          "end": 6.338
+        },
+        {
+          "text": "si",
+          "start": 6.338,
+          "end": 6.466
+        },
+        {
+          "text": "le",
+          "start": 6.466,
+          "end": 6.594
+        },
+        {
+          "text": "narras",
+          "start": 6.594,
+          "end": 6.978
+        },
+        {
+          "text": "tu",
+          "start": 6.978,
+          "end": 7.106
+        },
+        {
+          "text": "currículum?",
+          "start": 7.106,
+          "end": 7.81
+        }
+      ]
+    },
+    {
+      "id": "e02",
+      "personaje": "narrador",
+      "acto": "s01",
+      "voz": "Charon",
+      "modelo": "gemini-3.8-flash-tts",
+      "locucion": "El neuroeconomista Paul Zak midió sangre mientras la gente escuchaba relatos. Descubrió dos señales: cortisol para enfocar la atención y oxitocina para sentir empatía.",
+      "start": 8.11,
+      "end": 18.44,
+      "duration": 10.33,
+      "pausa_despues": 0.3,
+      "palabras_clave": [
+        "Zak",
+        "cortisol",
+        "oxitocina"
+      ],
+      "words": [
+        {
+          "text": "El",
+          "start": 8.11,
+          "end": 8.252
+        },
+        {
+          "text": "neuroeconomista",
+          "start": 8.252,
+          "end": 9.321
+        },
+        {
+          "text": "Paul",
+          "start": 9.321,
+          "end": 9.606
+        },
+        {
+          "text": "Zak",
+          "start": 9.606,
+          "end": 9.82
+        },
+        {
+          "text": "midió",
+          "start": 9.82,
+          "end": 10.176
+        },
+        {
+          "text": "sangre",
+          "start": 10.176,
+          "end": 10.603
+        },
+        {
+          "text": "mientras",
+          "start": 10.603,
+          "end": 11.173
+        },
+        {
+          "text": "la",
+          "start": 11.173,
+          "end": 11.316
+        },
+        {
+          "text": "gente",
+          "start": 11.316,
+          "end": 11.672
+        },
+        {
+          "text": "escuchaba",
+          "start": 11.672,
+          "end": 12.313
+        },
+        {
+          "text": "relatos.",
+          "start": 12.313,
+          "end": 12.883
+        },
+        {
+          "text": "Descubrió",
+          "start": 12.883,
+          "end": 13.524
+        },
+        {
+          "text": "dos",
+          "start": 13.524,
+          "end": 13.738
+        },
+        {
+          "text": "señales:",
+          "start": 13.738,
+          "end": 14.308
+        },
+        {
+          "text": "cortisol",
+          "start": 14.308,
+          "end": 14.878
+        },
+        {
+          "text": "para",
+          "start": 14.878,
+          "end": 15.163
+        },
+        {
+          "text": "enfocar",
+          "start": 15.163,
+          "end": 15.662
+        },
+        {
+          "text": "la",
+          "start": 15.662,
+          "end": 15.804
+        },
+        {
+          "text": "atención",
+          "start": 15.804,
+          "end": 16.374
+        },
+        {
+          "text": "y",
+          "start": 16.374,
+          "end": 16.516
+        },
+        {
+          "text": "oxitocina",
+          "start": 16.516,
+          "end": 17.158
+        },
+        {
+          "text": "para",
+          "start": 17.158,
+          "end": 17.443
+        },
+        {
+          "text": "sentir",
+          "start": 17.443,
+          "end": 17.87
+        },
+        {
+          "text": "empatía.",
+          "start": 17.87,
+          "end": 18.44
+        }
+      ]
+    },
+    {
+      "id": "e03",
+      "personaje": "narrador",
+      "acto": "s02",
+      "voz": "Charon",
+      "modelo": "gemini-3.8-flash-tts",
+      "locucion": "En sus pruebas, ¿qué disparó más oxitocina y ganas de acercarse? ¿A, un resumen con datos limpios sin drama, o B, un personaje con un riesgo real que se transforma?",
+      "start": 18.74,
+      "end": 29.44,
+      "duration": 10.7,
+      "pausa_despues": 0.3,
+      "palabras_clave": [
+        "oxitocina",
+        "cifras",
+        "riesgo"
+      ],
+      "words": [
+        {
+          "text": "En",
+          "start": 18.74,
+          "end": 18.896
+        },
+        {
+          "text": "sus",
+          "start": 18.896,
+          "end": 19.131
+        },
+        {
+          "text": "pruebas,",
+          "start": 19.131,
+          "end": 19.755
+        },
+        {
+          "text": "¿qué",
+          "start": 19.755,
+          "end": 20.068
+        },
+        {
+          "text": "disparó",
+          "start": 20.068,
+          "end": 20.614
+        },
+        {
+          "text": "más",
+          "start": 20.614,
+          "end": 20.849
+        },
+        {
+          "text": "oxitocina",
+          "start": 20.849,
+          "end": 21.552
+        },
+        {
+          "text": "y",
+          "start": 21.552,
+          "end": 21.708
+        },
+        {
+          "text": "ganas",
+          "start": 21.708,
+          "end": 22.098
+        },
+        {
+          "text": "de",
+          "start": 22.098,
+          "end": 22.255
+        },
+        {
+          "text": "acercarse?",
+          "start": 22.255,
+          "end": 23.036
+        },
+        {
+          "text": "¿A,",
+          "start": 23.036,
+          "end": 23.27
+        },
+        {
+          "text": "un",
+          "start": 23.27,
+          "end": 23.426
+        },
+        {
+          "text": "resumen",
+          "start": 23.426,
+          "end": 23.973
+        },
+        {
+          "text": "con",
+          "start": 23.973,
+          "end": 24.207
+        },
+        {
+          "text": "datos",
+          "start": 24.207,
+          "end": 24.598
+        },
+        {
+          "text": "limpios",
+          "start": 24.598,
+          "end": 25.144
+        },
+        {
+          "text": "sin",
+          "start": 25.144,
+          "end": 25.379
+        },
+        {
+          "text": "drama,",
+          "start": 25.379,
+          "end": 25.847
+        },
+        {
+          "text": "o",
+          "start": 25.847,
+          "end": 26.004
+        },
+        {
+          "text": "B,",
+          "start": 26.004,
+          "end": 26.16
+        },
+        {
+          "text": "un",
+          "start": 26.16,
+          "end": 26.316
+        },
+        {
+          "text": "personaje",
+          "start": 26.316,
+          "end": 27.019
+        },
+        {
+          "text": "con",
+          "start": 27.019,
+          "end": 27.253
+        },
+        {
+          "text": "un",
+          "start": 27.253,
+          "end": 27.409
+        },
+        {
+          "text": "riesgo",
+          "start": 27.409,
+          "end": 27.878
+        },
+        {
+          "text": "real",
+          "start": 27.878,
+          "end": 28.19
+        },
+        {
+          "text": "que",
+          "start": 28.19,
+          "end": 28.425
+        },
+        {
+          "text": "se",
+          "start": 28.425,
+          "end": 28.581
+        },
+        {
+          "text": "transforma?",
+          "start": 28.581,
+          "end": 29.44
+        }
+      ]
+    },
+    {
+      "id": "e04",
+      "personaje": "narrador",
+      "acto": "s02",
+      "voz": "Charon",
+      "modelo": "gemini-3.8-flash-tts",
+      "locucion": "Fue la B. El dato plano apenas enciende el oído; una historia con inicio, obstáculo y giro sincroniza tu pulso con el de quien te escucha.",
+      "start": 29.74,
+      "end": 38.52,
+      "duration": 8.78,
+      "pausa_despues": 0.3,
+      "palabras_clave": [
+        "tensión",
+        "arco"
+      ],
+      "words": [
+        {
+          "text": "Fue",
+          "start": 29.74,
+          "end": 29.971
+        },
+        {
+          "text": "la",
+          "start": 29.971,
+          "end": 30.125
+        },
+        {
+          "text": "B.",
+          "start": 30.125,
+          "end": 30.279
+        },
+        {
+          "text": "El",
+          "start": 30.279,
+          "end": 30.433
+        },
+        {
+          "text": "dato",
+          "start": 30.433,
+          "end": 30.741
+        },
+        {
+          "text": "plano",
+          "start": 30.741,
+          "end": 31.126
+        },
+        {
+          "text": "apenas",
+          "start": 31.126,
+          "end": 31.588
+        },
+        {
+          "text": "enciende",
+          "start": 31.588,
+          "end": 32.205
+        },
+        {
+          "text": "el",
+          "start": 32.205,
+          "end": 32.359
+        },
+        {
+          "text": "oído;",
+          "start": 32.359,
+          "end": 32.744
+        },
+        {
+          "text": "una",
+          "start": 32.744,
+          "end": 32.975
+        },
+        {
+          "text": "historia",
+          "start": 32.975,
+          "end": 33.591
+        },
+        {
+          "text": "con",
+          "start": 33.591,
+          "end": 33.822
+        },
+        {
+          "text": "inicio,",
+          "start": 33.822,
+          "end": 34.361
+        },
+        {
+          "text": "obstáculo",
+          "start": 34.361,
+          "end": 35.054
+        },
+        {
+          "text": "y",
+          "start": 35.054,
+          "end": 35.208
+        },
+        {
+          "text": "giro",
+          "start": 35.208,
+          "end": 35.516
+        },
+        {
+          "text": "sincroniza",
+          "start": 35.516,
+          "end": 36.286
+        },
+        {
+          "text": "tu",
+          "start": 36.286,
+          "end": 36.441
+        },
+        {
+          "text": "pulso",
+          "start": 36.441,
+          "end": 36.826
+        },
+        {
+          "text": "con",
+          "start": 36.826,
+          "end": 37.057
+        },
+        {
+          "text": "el",
+          "start": 37.057,
+          "end": 37.211
+        },
+        {
+          "text": "de",
+          "start": 37.211,
+          "end": 37.365
+        },
+        {
+          "text": "quien",
+          "start": 37.365,
+          "end": 37.75
+        },
+        {
+          "text": "te",
+          "start": 37.75,
+          "end": 37.904
+        },
+        {
+          "text": "escucha.",
+          "start": 37.904,
+          "end": 38.52
+        }
+      ]
+    },
+    {
+      "id": "e05",
+      "personaje": "diego",
+      "acto": "s03",
+      "voz": "Algenib",
+      "modelo": "gemini-3.1-flash-tts-preview",
+      "locucion": "Estudié cinco años, en 2019 entré a una empresa, en 2021 cambié de área y después me mudé.",
+      "start": 38.82,
+      "end": 47.33,
+      "duration": 8.51,
+      "pausa_despues": 0.26,
+      "palabras_clave": [
+        "2019",
+        "2021",
+        "después"
+      ],
+      "words": [
+        {
+          "text": "Estudié",
+          "start": 38.82,
+          "end": 39.614
+        },
+        {
+          "text": "cinco",
+          "start": 39.614,
+          "end": 40.182
+        },
+        {
+          "text": "años,",
+          "start": 40.182,
+          "end": 40.749
+        },
+        {
+          "text": "en",
+          "start": 40.749,
+          "end": 40.976
+        },
+        {
+          "text": "2019",
+          "start": 40.976,
+          "end": 41.43
+        },
+        {
+          "text": "entré",
+          "start": 41.43,
+          "end": 41.997
+        },
+        {
+          "text": "a",
+          "start": 41.997,
+          "end": 42.224
+        },
+        {
+          "text": "una",
+          "start": 42.224,
+          "end": 42.564
+        },
+        {
+          "text": "empresa,",
+          "start": 42.564,
+          "end": 43.472
+        },
+        {
+          "text": "en",
+          "start": 43.472,
+          "end": 43.699
+        },
+        {
+          "text": "2021",
+          "start": 43.699,
+          "end": 44.153
+        },
+        {
+          "text": "cambié",
+          "start": 44.153,
+          "end": 44.834
+        },
+        {
+          "text": "de",
+          "start": 44.834,
+          "end": 45.061
+        },
+        {
+          "text": "área",
+          "start": 45.061,
+          "end": 45.515
+        },
+        {
+          "text": "y",
+          "start": 45.515,
+          "end": 45.741
+        },
+        {
+          "text": "después",
+          "start": 45.741,
+          "end": 46.536
+        },
+        {
+          "text": "me",
+          "start": 46.536,
+          "end": 46.763
+        },
+        {
+          "text": "mudé.",
+          "start": 46.763,
+          "end": 47.33
+        }
+      ]
+    },
+    {
+      "id": "e06",
+      "personaje": "mateo",
+      "acto": "s03",
+      "voz": "Achird",
+      "modelo": "gemini-3.1-flash-tts-preview",
+      "locucion": "Tenía la maleta rota, veinte minutos para el vuelo… y ese retraso me obligó a hablar con quien hoy es mi mejor amigo.",
+      "start": 47.59,
+      "end": 56.4,
+      "duration": 8.81,
+      "pausa_despues": 0.26,
+      "palabras_clave": [
+        "maleta",
+        "aeropuerto"
+      ],
+      "words": [
+        {
+          "text": "Tenía",
+          "start": 47.59,
+          "end": 48.044
+        },
+        {
+          "text": "la",
+          "start": 48.044,
+          "end": 48.226
+        },
+        {
+          "text": "maleta",
+          "start": 48.226,
+          "end": 48.771
+        },
+        {
+          "text": "rota,",
+          "start": 48.771,
+          "end": 49.225
+        },
+        {
+          "text": "veinte",
+          "start": 49.225,
+          "end": 49.77
+        },
+        {
+          "text": "minutos",
+          "start": 49.77,
+          "end": 50.406
+        },
+        {
+          "text": "para",
+          "start": 50.406,
+          "end": 50.769
+        },
+        {
+          "text": "el",
+          "start": 50.769,
+          "end": 50.951
+        },
+        {
+          "text": "vuelo…",
+          "start": 50.951,
+          "end": 51.495
+        },
+        {
+          "text": "y",
+          "start": 51.495,
+          "end": 51.677
+        },
+        {
+          "text": "ese",
+          "start": 51.677,
+          "end": 51.95
+        },
+        {
+          "text": "retraso",
+          "start": 51.95,
+          "end": 52.585
+        },
+        {
+          "text": "me",
+          "start": 52.585,
+          "end": 52.767
+        },
+        {
+          "text": "obligó",
+          "start": 52.767,
+          "end": 53.312
+        },
+        {
+          "text": "a",
+          "start": 53.312,
+          "end": 53.494
+        },
+        {
+          "text": "hablar",
+          "start": 53.494,
+          "end": 54.039
+        },
+        {
+          "text": "con",
+          "start": 54.039,
+          "end": 54.311
+        },
+        {
+          "text": "quien",
+          "start": 54.311,
+          "end": 54.765
+        },
+        {
+          "text": "hoy",
+          "start": 54.765,
+          "end": 55.038
+        },
+        {
+          "text": "es",
+          "start": 55.038,
+          "end": 55.219
+        },
+        {
+          "text": "mi",
+          "start": 55.219,
+          "end": 55.401
+        },
+        {
+          "text": "mejor",
+          "start": 55.401,
+          "end": 55.855
+        },
+        {
+          "text": "amigo.",
+          "start": 55.855,
+          "end": 56.4
+        }
+      ]
+    },
+    {
+      "id": "e07",
+      "personaje": "narrador",
+      "acto": "s03",
+      "voz": "Charon",
+      "modelo": "gemini-3.8-flash-tts",
+      "locucion": "No resumas tu vida como lista de datos. Cuenta el momento en que casi algo salió mal: ahí nace la conexión.",
+      "start": 56.66,
+      "end": 63.17,
+      "duration": 6.51,
+      "pausa_despues": 0.6,
+      "palabras_clave": [
+        "cortisol",
+        "oxitocina"
+      ],
+      "words": [
+        {
+          "text": "No",
+          "start": 56.66,
+          "end": 56.81
+        },
+        {
+          "text": "resumas",
+          "start": 56.81,
+          "end": 57.333
+        },
+        {
+          "text": "tu",
+          "start": 57.333,
+          "end": 57.483
+        },
+        {
+          "text": "vida",
+          "start": 57.483,
+          "end": 57.782
+        },
+        {
+          "text": "como",
+          "start": 57.782,
+          "end": 58.082
+        },
+        {
+          "text": "lista",
+          "start": 58.082,
+          "end": 58.456
+        },
+        {
+          "text": "de",
+          "start": 58.456,
+          "end": 58.606
+        },
+        {
+          "text": "datos.",
+          "start": 58.606,
+          "end": 59.054
+        },
+        {
+          "text": "Cuenta",
+          "start": 59.054,
+          "end": 59.503
+        },
+        {
+          "text": "el",
+          "start": 59.503,
+          "end": 59.653
+        },
+        {
+          "text": "momento",
+          "start": 59.653,
+          "end": 60.177
+        },
+        {
+          "text": "en",
+          "start": 60.177,
+          "end": 60.327
+        },
+        {
+          "text": "que",
+          "start": 60.327,
+          "end": 60.551
+        },
+        {
+          "text": "casi",
+          "start": 60.551,
+          "end": 60.85
+        },
+        {
+          "text": "algo",
+          "start": 60.85,
+          "end": 61.15
+        },
+        {
+          "text": "salió",
+          "start": 61.15,
+          "end": 61.524
+        },
+        {
+          "text": "mal:",
+          "start": 61.524,
+          "end": 61.823
+        },
+        {
+          "text": "ahí",
+          "start": 61.823,
+          "end": 62.048
+        },
+        {
+          "text": "nace",
+          "start": 62.048,
+          "end": 62.347
+        },
+        {
+          "text": "la",
+          "start": 62.347,
+          "end": 62.497
+        },
+        {
+          "text": "conexión.",
+          "start": 62.497,
+          "end": 63.17
+        }
+      ]
+    }
+  ]
+}

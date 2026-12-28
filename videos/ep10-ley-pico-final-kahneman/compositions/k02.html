@@ -1,0 +1,60 @@
+<template><style>
+      #root{position:absolute;inset:0;overflow:hidden;background:radial-gradient(circle at 50% 24%,#fffaf0,#efe4cc 72%,#e4d3b0 100%);font-family:"Outfit",sans-serif;color:#111827;}
+      #sealw{position:absolute;left:0;right:0;top:64px;display:flex;justify-content:center;z-index:8;}
+      #seal{display:inline-flex;align-items:center;gap:12px;padding:10px 24px;border-radius:999px;background:linear-gradient(180deg,#1e3a5f,#0f2340);border:3px solid #f59e0b;color:#fef3c7;font-family:"JetBrains Mono",monospace;font-size:18px;font-weight:900;letter-spacing:0.1em;box-shadow:0 6px 0 #091529,0 16px 32px rgba(15,23,42,0.28);opacity:0;}
+      #ttl{position:absolute;left:38px;right:38px;top:138px;text-align:center;font-size:44px;font-weight:900;line-height:1.05;color:#0f172a;text-shadow:0 2px 0 #fff;z-index:8;}
+      #ttl em{font-family:"Playfair Display",serif;font-style:italic;color:#b45309;}
+      /* Tarjetas crema 3D con bisel inferior y sombra profunda */
+      .card3d{position:absolute;left:48px;right:48px;border-radius:26px;padding:24px 26px;display:flex;align-items:center;gap:20px;opacity:0;z-index:6;}
+      #c1{top:248px;background:linear-gradient(160deg,#fffbeb,#fde68a 115%);border:3.5px solid #d97706;box-shadow:0 11px 0 #92400e,0 24px 44px rgba(120,53,15,0.28);}
+      #c2{top:444px;background:linear-gradient(160deg,#f0f9ff,#bae6fd 115%);border:3.5px solid #0284c7;box-shadow:0 11px 0 #075985,0 24px 44px rgba(3,105,161,0.28);}
+      .nb{flex:0 0 82px;height:82px;border-radius:20px;display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:"JetBrains Mono",monospace;font-size:34px;font-weight:900;color:#fff;box-shadow:inset 0 -5px 0 rgba(0,0,0,0.22);}
+      #c1 .nb{background:linear-gradient(180deg,#f59e0b,#b45309);}
+      #c2 .nb{background:linear-gradient(180deg,#38bdf8,#0369a1);}
+      .cp{flex:1;}
+      .ct{font-size:30px;font-weight:900;line-height:1.1;color:#0f172a;}
+      .cs{font-size:18px;font-weight:800;margin-top:4px;}
+      #c1 .cs{color:#92400e;}
+      #c2 .cs{color:#075985;}
+      .st{flex:0 0 72px;filter:drop-shadow(0 8px 14px rgba(0,0,0,0.2));}
+      #sumw{position:absolute;left:0;right:0;top:628px;display:flex;justify-content:center;z-index:7;}
+      #sum{padding:11px 28px;border-radius:999px;background:#0f172a;color:#fde68a;border:2.5px solid #fbbf24;font-family:"JetBrains Mono",monospace;font-size:19px;font-weight:900;box-shadow:0 6px 0 #020617,0 14px 28px rgba(0,0,0,0.24);opacity:0;}
+    </style><div id="root" data-composition-id="k02" data-width="720" data-height="1280">
+      <!-- Papel texturizado con puntos suaves y onda de feria decorativa inferior -->
+      <svg viewBox="0 0 720 1280" width="720" height="1280" style="position:absolute;inset:0;z-index:1;" data-layout-ignore>
+        <defs>
+          <pattern id="k2-dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="14" cy="14" r="1.8" fill="#b45309" opacity="0.14"/></pattern>
+        </defs>
+        <rect width="720" height="1280" fill="url(#k2-dots)"/>
+        <circle cx="360" cy="435" r="300" fill="none" stroke="rgba(180,83,9,0.12)" stroke-width="3" stroke-dasharray="10 10"/>
+        <!-- Curva decorativa inferior ilustrada -->
+        <path d="M-20,1080 Q180,1060 270,920 Q360,1090 500,1050 Q620,1010 740,955 L740,1280 L-20,1280 Z" fill="rgba(15,35,64,0.08)"/>
+        <path id="k2-wave" d="M-20,1080 Q180,1060 270,920 Q360,1090 500,1050 Q620,1010 740,955" fill="none" stroke="#d97706" stroke-width="6" stroke-linecap="round" opacity="0.45" pathLength="100" stroke-dashoffset="100"/>
+        <circle cx="270" cy="920" r="12" fill="#f59e0b" opacity="0.65"/>
+        <circle cx="670" cy="988" r="10" fill="#0284c7" opacity="0.65"/>
+      </svg>
+      <div id="sealw" data-layout-ignore><div id="seal"><img src="assets/stickers/spark.png" width="24" height="24" alt=""/>PREMIO NOBEL · KAHNEMAN</div></div>
+      <div id="ttl" data-layout-ignore>Regla <em>Pico-Final</em></div>
+      <div id="c1" class="card3d" data-layout-ignore>
+        <div class="nb">01</div>
+        <div class="cp"><div class="ct">El momento pico</div><div class="cs">Lo más intenso y vivo de la cita</div></div>
+        <img class="st" src="assets/stickers/fire.png" width="68" height="68" alt=""/>
+      </div>
+      <div id="c2" class="card3d" data-layout-ignore>
+        <div class="nb">02</div>
+        <div class="cp"><div class="ct">El último instante</div><div class="cs">Cómo se siente el adiós final</div></div>
+        <img class="st" src="assets/stickers/heart.png" width="68" height="68" alt=""/>
+      </div>
+      <div id="sumw" data-layout-ignore><div id="sum">PICO + FINAL = RECUERDO</div></div>
+    </div><script>
+      const tl=gsap.timeline({paused:true});
+      tl.fromTo("#seal",{y:-20,opacity:0},{y:0,opacity:1,duration:0.45,ease:"back.out(1.6)"},0.12);
+      tl.to("#k2-wave",{strokeDashoffset:0,duration:2.6,ease:"power2.inOut"},0.6);
+      tl.fromTo("#c1",{x:-80,rotation:-3,opacity:0},{x:0,rotation:0,opacity:1,duration:0.55,ease:"back.out(1.5)",immediateRender:false},1.6);
+      tl.fromTo("#c2",{x:80,rotation:3,opacity:0},{x:0,rotation:0,opacity:1,duration:0.55,ease:"back.out(1.5)",immediateRender:false},3.4);
+      tl.fromTo("#sum",{scale:0.75,opacity:0},{scale:1,opacity:1,duration:0.48,ease:"back.out(1.7)",immediateRender:false},4.8);
+      // Pulso enfatizado al mencionar pico (6.2s) y terminó (7.5s)
+      tl.to("#c1",{scale:1.04,duration:0.32,yoyo:true,repeat:1,ease:"sine.inOut"},6.2);
+      tl.to("#c2",{scale:1.04,duration:0.32,yoyo:true,repeat:1,ease:"sine.inOut"},7.45);
+      window.__timelines["k02"]=tl;tl.seek(0);
+    </script></template>

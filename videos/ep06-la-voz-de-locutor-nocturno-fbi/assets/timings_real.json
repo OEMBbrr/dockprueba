@@ -1,0 +1,940 @@
+{
+  "titulo": "La voz de locutor nocturno del FBI",
+  "motor": "gemini",
+  "sample_rate": 24000,
+  "audio_file": "voz_puro.wav",
+  "total_duration": 54.6,
+  "jumps_gt_15000": 103,
+  "max_jump": 24641,
+  "reparto": {
+    "diego": {
+      "voz": "Algenib",
+      "modelo": "gemini-3.8-flash-tts"
+    },
+    "mateo": {
+      "voz": "Achird",
+      "modelo": "gemini-3.1-flash-tts-preview"
+    },
+    "narrador": {
+      "voz": "Charon",
+      "modelo": "gemini-3.8-flash-tts"
+    }
+  },
+  "escenas": [
+    {
+      "id": "e01",
+      "personaje": "narrador",
+      "acto": "s01",
+      "voz": "Charon",
+      "modelo": "gemini-3.8-flash-tts",
+      "locucion": "Dos personas dicen exactamente el mismo hola. Con una sientes nervios; con la otra bajas la guardia al instante. No cambia el texto: cambia la frecuencia de la voz.",
+      "start": 0.0,
+      "end": 9.99,
+      "duration": 9.99,
+      "pausa_despues": 0.3,
+      "palabras_clave": [
+        "frecuencia",
+        "calma",
+        "bajas"
+      ],
+      "words": [
+        {
+          "text": "Dos",
+          "start": 0.0,
+          "end": 0.22
+        },
+        {
+          "text": "personas",
+          "start": 0.22,
+          "end": 0.808
+        },
+        {
+          "text": "dicen",
+          "start": 0.808,
+          "end": 1.175
+        },
+        {
+          "text": "exactamente",
+          "start": 1.175,
+          "end": 1.983
+        },
+        {
+          "text": "el",
+          "start": 1.983,
+          "end": 2.13
+        },
+        {
+          "text": "mismo",
+          "start": 2.13,
+          "end": 2.498
+        },
+        {
+          "text": "hola.",
+          "start": 2.498,
+          "end": 2.865
+        },
+        {
+          "text": "Con",
+          "start": 2.865,
+          "end": 3.085
+        },
+        {
+          "text": "una",
+          "start": 3.085,
+          "end": 3.306
+        },
+        {
+          "text": "sientes",
+          "start": 3.306,
+          "end": 3.82
+        },
+        {
+          "text": "nervios;",
+          "start": 3.82,
+          "end": 4.407
+        },
+        {
+          "text": "con",
+          "start": 4.407,
+          "end": 4.628
+        },
+        {
+          "text": "la",
+          "start": 4.628,
+          "end": 4.775
+        },
+        {
+          "text": "otra",
+          "start": 4.775,
+          "end": 5.068
+        },
+        {
+          "text": "bajas",
+          "start": 5.068,
+          "end": 5.436
+        },
+        {
+          "text": "la",
+          "start": 5.436,
+          "end": 5.583
+        },
+        {
+          "text": "guardia",
+          "start": 5.583,
+          "end": 6.097
+        },
+        {
+          "text": "al",
+          "start": 6.097,
+          "end": 6.244
+        },
+        {
+          "text": "instante.",
+          "start": 6.244,
+          "end": 6.905
+        },
+        {
+          "text": "No",
+          "start": 6.905,
+          "end": 7.052
+        },
+        {
+          "text": "cambia",
+          "start": 7.052,
+          "end": 7.492
+        },
+        {
+          "text": "el",
+          "start": 7.492,
+          "end": 7.639
+        },
+        {
+          "text": "texto:",
+          "start": 7.639,
+          "end": 8.08
+        },
+        {
+          "text": "cambia",
+          "start": 8.08,
+          "end": 8.521
+        },
+        {
+          "text": "la",
+          "start": 8.521,
+          "end": 8.668
+        },
+        {
+          "text": "frecuencia",
+          "start": 8.668,
+          "end": 9.402
+        },
+        {
+          "text": "de",
+          "start": 9.402,
+          "end": 9.549
+        },
+        {
+          "text": "la",
+          "start": 9.549,
+          "end": 9.696
+        },
+        {
+          "text": "voz.",
+          "start": 9.696,
+          "end": 9.99
+        }
+      ]
+    },
+    {
+      "id": "e02",
+      "personaje": "narrador",
+      "acto": "s01",
+      "voz": "Charon",
+      "modelo": "gemini-3.8-flash-tts",
+      "locucion": "Chris Voss, ex negociador principal de rehenes del FBI, comprobó que en momentos tensos una sola voz desarma defensas: la voz de locutor de radio nocturno.",
+      "start": 10.29,
+      "end": 18.66,
+      "duration": 8.37,
+      "pausa_despues": 0.3,
+      "palabras_clave": [
+        "Voss",
+        "FBI",
+        "nocturno"
+      ],
+      "words": [
+        {
+          "text": "Chris",
+          "start": 10.29,
+          "end": 10.612
+        },
+        {
+          "text": "Voss,",
+          "start": 10.612,
+          "end": 10.934
+        },
+        {
+          "text": "ex",
+          "start": 10.934,
+          "end": 11.063
+        },
+        {
+          "text": "negociador",
+          "start": 11.063,
+          "end": 11.706
+        },
+        {
+          "text": "principal",
+          "start": 11.706,
+          "end": 12.286
+        },
+        {
+          "text": "de",
+          "start": 12.286,
+          "end": 12.415
+        },
+        {
+          "text": "rehenes",
+          "start": 12.415,
+          "end": 12.865
+        },
+        {
+          "text": "del",
+          "start": 12.865,
+          "end": 13.059
+        },
+        {
+          "text": "FBI,",
+          "start": 13.059,
+          "end": 13.316
+        },
+        {
+          "text": "comprobó",
+          "start": 13.316,
+          "end": 13.831
+        },
+        {
+          "text": "que",
+          "start": 13.831,
+          "end": 14.024
+        },
+        {
+          "text": "en",
+          "start": 14.024,
+          "end": 14.153
+        },
+        {
+          "text": "momentos",
+          "start": 14.153,
+          "end": 14.668
+        },
+        {
+          "text": "tensos",
+          "start": 14.668,
+          "end": 15.054
+        },
+        {
+          "text": "una",
+          "start": 15.054,
+          "end": 15.248
+        },
+        {
+          "text": "sola",
+          "start": 15.248,
+          "end": 15.505
+        },
+        {
+          "text": "voz",
+          "start": 15.505,
+          "end": 15.698
+        },
+        {
+          "text": "desarma",
+          "start": 15.698,
+          "end": 16.149
+        },
+        {
+          "text": "defensas:",
+          "start": 16.149,
+          "end": 16.728
+        },
+        {
+          "text": "la",
+          "start": 16.728,
+          "end": 16.857
+        },
+        {
+          "text": "voz",
+          "start": 16.857,
+          "end": 17.05
+        },
+        {
+          "text": "de",
+          "start": 17.05,
+          "end": 17.179
+        },
+        {
+          "text": "locutor",
+          "start": 17.179,
+          "end": 17.63
+        },
+        {
+          "text": "de",
+          "start": 17.63,
+          "end": 17.759
+        },
+        {
+          "text": "radio",
+          "start": 17.759,
+          "end": 18.081
+        },
+        {
+          "text": "nocturno.",
+          "start": 18.081,
+          "end": 18.66
+        }
+      ]
+    },
+    {
+      "id": "e03",
+      "personaje": "narrador",
+      "acto": "s02",
+      "voz": "Charon",
+      "modelo": "gemini-3.8-flash-tts",
+      "locucion": "Cuando hablas lento, grave y con final hacia abajo, el sistema nervioso del otro recibe una señal física de seguridad. No suena a ataque ni a prisa.",
+      "start": 18.96,
+      "end": 27.3,
+      "duration": 8.34,
+      "pausa_despues": 0.3,
+      "palabras_clave": [
+        "lenta",
+        "grave",
+        "seguro"
+      ],
+      "words": [
+        {
+          "text": "Cuando",
+          "start": 18.96,
+          "end": 19.36
+        },
+        {
+          "text": "hablas",
+          "start": 19.36,
+          "end": 19.761
+        },
+        {
+          "text": "lento,",
+          "start": 19.761,
+          "end": 20.161
+        },
+        {
+          "text": "grave",
+          "start": 20.161,
+          "end": 20.495
+        },
+        {
+          "text": "y",
+          "start": 20.495,
+          "end": 20.628
+        },
+        {
+          "text": "con",
+          "start": 20.628,
+          "end": 20.828
+        },
+        {
+          "text": "final",
+          "start": 20.828,
+          "end": 21.162
+        },
+        {
+          "text": "hacia",
+          "start": 21.162,
+          "end": 21.495
+        },
+        {
+          "text": "abajo,",
+          "start": 21.495,
+          "end": 21.896
+        },
+        {
+          "text": "el",
+          "start": 21.896,
+          "end": 22.029
+        },
+        {
+          "text": "sistema",
+          "start": 22.029,
+          "end": 22.496
+        },
+        {
+          "text": "nervioso",
+          "start": 22.496,
+          "end": 23.03
+        },
+        {
+          "text": "del",
+          "start": 23.03,
+          "end": 23.23
+        },
+        {
+          "text": "otro",
+          "start": 23.23,
+          "end": 23.497
+        },
+        {
+          "text": "recibe",
+          "start": 23.497,
+          "end": 23.897
+        },
+        {
+          "text": "una",
+          "start": 23.897,
+          "end": 24.097
+        },
+        {
+          "text": "señal",
+          "start": 24.097,
+          "end": 24.431
+        },
+        {
+          "text": "física",
+          "start": 24.431,
+          "end": 24.831
+        },
+        {
+          "text": "de",
+          "start": 24.831,
+          "end": 24.965
+        },
+        {
+          "text": "seguridad.",
+          "start": 24.965,
+          "end": 25.632
+        },
+        {
+          "text": "No",
+          "start": 25.632,
+          "end": 25.765
+        },
+        {
+          "text": "suena",
+          "start": 25.765,
+          "end": 26.099
+        },
+        {
+          "text": "a",
+          "start": 26.099,
+          "end": 26.232
+        },
+        {
+          "text": "ataque",
+          "start": 26.232,
+          "end": 26.633
+        },
+        {
+          "text": "ni",
+          "start": 26.633,
+          "end": 26.766
+        },
+        {
+          "text": "a",
+          "start": 26.766,
+          "end": 26.9
+        },
+        {
+          "text": "prisa.",
+          "start": 26.9,
+          "end": 27.3
+        }
+      ]
+    },
+    {
+      "id": "e04",
+      "personaje": "diego",
+      "acto": "s02",
+      "voz": "Algenib",
+      "modelo": "gemini-3.8-flash-tts",
+      "locucion": "Hola qué tal oye pensé que podíamos ir a comer ahora mismo si quieres o mañana dime tú rapidito.",
+      "start": 27.6,
+      "end": 33.55,
+      "duration": 5.95,
+      "pausa_despues": 0.26,
+      "palabras_clave": [
+        "rápido",
+        "agudo"
+      ],
+      "words": [
+        {
+          "text": "Hola",
+          "start": 27.6,
+          "end": 27.898
+        },
+        {
+          "text": "qué",
+          "start": 27.898,
+          "end": 28.121
+        },
+        {
+          "text": "tal",
+          "start": 28.121,
+          "end": 28.344
+        },
+        {
+          "text": "oye",
+          "start": 28.344,
+          "end": 28.567
+        },
+        {
+          "text": "pensé",
+          "start": 28.567,
+          "end": 28.939
+        },
+        {
+          "text": "que",
+          "start": 28.939,
+          "end": 29.162
+        },
+        {
+          "text": "podíamos",
+          "start": 29.162,
+          "end": 29.757
+        },
+        {
+          "text": "ir",
+          "start": 29.757,
+          "end": 29.906
+        },
+        {
+          "text": "a",
+          "start": 29.906,
+          "end": 30.054
+        },
+        {
+          "text": "comer",
+          "start": 30.054,
+          "end": 30.426
+        },
+        {
+          "text": "ahora",
+          "start": 30.426,
+          "end": 30.798
+        },
+        {
+          "text": "mismo",
+          "start": 30.798,
+          "end": 31.17
+        },
+        {
+          "text": "si",
+          "start": 31.17,
+          "end": 31.319
+        },
+        {
+          "text": "quieres",
+          "start": 31.319,
+          "end": 31.839
+        },
+        {
+          "text": "o",
+          "start": 31.839,
+          "end": 31.988
+        },
+        {
+          "text": "mañana",
+          "start": 31.988,
+          "end": 32.434
+        },
+        {
+          "text": "dime",
+          "start": 32.434,
+          "end": 32.732
+        },
+        {
+          "text": "tú",
+          "start": 32.732,
+          "end": 32.881
+        },
+        {
+          "text": "rapidito.",
+          "start": 32.881,
+          "end": 33.55
+        }
+      ]
+    },
+    {
+      "id": "e05",
+      "personaje": "mateo",
+      "acto": "s02",
+      "voz": "Achird",
+      "modelo": "gemini-3.1-flash-tts-preview",
+      "locucion": "Hola… qué gusto verte esta noche.",
+      "start": 33.81,
+      "end": 36.08,
+      "duration": 2.27,
+      "pausa_despues": 0.26,
+      "palabras_clave": [
+        "gusto",
+        "noche"
+      ],
+      "words": [
+        {
+          "text": "Hola…",
+          "start": 33.81,
+          "end": 34.215
+        },
+        {
+          "text": "qué",
+          "start": 34.215,
+          "end": 34.459
+        },
+        {
+          "text": "gusto",
+          "start": 34.459,
+          "end": 34.864
+        },
+        {
+          "text": "verte",
+          "start": 34.864,
+          "end": 35.269
+        },
+        {
+          "text": "esta",
+          "start": 35.269,
+          "end": 35.594
+        },
+        {
+          "text": "noche.",
+          "start": 35.594,
+          "end": 36.08
+        }
+      ]
+    },
+    {
+      "id": "e06",
+      "personaje": "narrador",
+      "acto": "s03",
+      "voz": "Charon",
+      "modelo": "gemini-3.8-flash-tts",
+      "locucion": "Son tres ajustes mínimos. Primero: baja un poco el ritmo. Segundo: cierra la frase en bajada, nunca como pregunta nerviosa. Tercero: regala dos segundos de pausa.",
+      "start": 36.34,
+      "end": 46.07,
+      "duration": 9.73,
+      "pausa_despues": 0.3,
+      "palabras_clave": [
+        "ritmo",
+        "bajada",
+        "pausa"
+      ],
+      "words": [
+        {
+          "text": "Son",
+          "start": 36.34,
+          "end": 36.553
+        },
+        {
+          "text": "tres",
+          "start": 36.553,
+          "end": 36.837
+        },
+        {
+          "text": "ajustes",
+          "start": 36.837,
+          "end": 37.334
+        },
+        {
+          "text": "mínimos.",
+          "start": 37.334,
+          "end": 37.902
+        },
+        {
+          "text": "Primero:",
+          "start": 37.902,
+          "end": 38.471
+        },
+        {
+          "text": "baja",
+          "start": 38.471,
+          "end": 38.755
+        },
+        {
+          "text": "un",
+          "start": 38.755,
+          "end": 38.897
+        },
+        {
+          "text": "poco",
+          "start": 38.897,
+          "end": 39.181
+        },
+        {
+          "text": "el",
+          "start": 39.181,
+          "end": 39.323
+        },
+        {
+          "text": "ritmo.",
+          "start": 39.323,
+          "end": 39.749
+        },
+        {
+          "text": "Segundo:",
+          "start": 39.749,
+          "end": 40.317
+        },
+        {
+          "text": "cierra",
+          "start": 40.317,
+          "end": 40.743
+        },
+        {
+          "text": "la",
+          "start": 40.743,
+          "end": 40.885
+        },
+        {
+          "text": "frase",
+          "start": 40.885,
+          "end": 41.241
+        },
+        {
+          "text": "en",
+          "start": 41.241,
+          "end": 41.383
+        },
+        {
+          "text": "bajada,",
+          "start": 41.383,
+          "end": 41.88
+        },
+        {
+          "text": "nunca",
+          "start": 41.88,
+          "end": 42.235
+        },
+        {
+          "text": "como",
+          "start": 42.235,
+          "end": 42.519
+        },
+        {
+          "text": "pregunta",
+          "start": 42.519,
+          "end": 43.087
+        },
+        {
+          "text": "nerviosa.",
+          "start": 43.087,
+          "end": 43.726
+        },
+        {
+          "text": "Tercero:",
+          "start": 43.726,
+          "end": 44.294
+        },
+        {
+          "text": "regala",
+          "start": 44.294,
+          "end": 44.721
+        },
+        {
+          "text": "dos",
+          "start": 44.721,
+          "end": 44.934
+        },
+        {
+          "text": "segundos",
+          "start": 44.934,
+          "end": 45.502
+        },
+        {
+          "text": "de",
+          "start": 45.502,
+          "end": 45.644
+        },
+        {
+          "text": "pausa.",
+          "start": 45.644,
+          "end": 46.07
+        }
+      ]
+    },
+    {
+      "id": "e07",
+      "personaje": "narrador",
+      "acto": "s03",
+      "voz": "Charon",
+      "modelo": "gemini-3.8-flash-tts",
+      "locucion": "Haz la prueba hoy mismo en tres segundos: lee tu próximo hola despacio, relajando la garganta, y deja que la última sílaba caiga suave.",
+      "start": 46.37,
+      "end": 54.0,
+      "duration": 7.63,
+      "pausa_despues": 0.6,
+      "palabras_clave": [
+        "prueba",
+        "próximo"
+      ],
+      "words": [
+        {
+          "text": "Haz",
+          "start": 46.37,
+          "end": 46.573
+        },
+        {
+          "text": "la",
+          "start": 46.573,
+          "end": 46.708
+        },
+        {
+          "text": "prueba",
+          "start": 46.708,
+          "end": 47.113
+        },
+        {
+          "text": "hoy",
+          "start": 47.113,
+          "end": 47.315
+        },
+        {
+          "text": "mismo",
+          "start": 47.315,
+          "end": 47.653
+        },
+        {
+          "text": "en",
+          "start": 47.653,
+          "end": 47.788
+        },
+        {
+          "text": "tres",
+          "start": 47.788,
+          "end": 48.058
+        },
+        {
+          "text": "segundos:",
+          "start": 48.058,
+          "end": 48.666
+        },
+        {
+          "text": "lee",
+          "start": 48.666,
+          "end": 48.868
+        },
+        {
+          "text": "tu",
+          "start": 48.868,
+          "end": 49.003
+        },
+        {
+          "text": "próximo",
+          "start": 49.003,
+          "end": 49.476
+        },
+        {
+          "text": "hola",
+          "start": 49.476,
+          "end": 49.746
+        },
+        {
+          "text": "despacio,",
+          "start": 49.746,
+          "end": 50.354
+        },
+        {
+          "text": "relajando",
+          "start": 50.354,
+          "end": 50.962
+        },
+        {
+          "text": "la",
+          "start": 50.962,
+          "end": 51.097
+        },
+        {
+          "text": "garganta,",
+          "start": 51.097,
+          "end": 51.704
+        },
+        {
+          "text": "y",
+          "start": 51.704,
+          "end": 51.839
+        },
+        {
+          "text": "deja",
+          "start": 51.839,
+          "end": 52.109
+        },
+        {
+          "text": "que",
+          "start": 52.109,
+          "end": 52.312
+        },
+        {
+          "text": "la",
+          "start": 52.312,
+          "end": 52.447
+        },
+        {
+          "text": "última",
+          "start": 52.447,
+          "end": 52.852
+        },
+        {
+          "text": "sílaba",
+          "start": 52.852,
+          "end": 53.257
+        },
+        {
+          "text": "caiga",
+          "start": 53.257,
+          "end": 53.595
+        },
+        {
+          "text": "suave.",
+          "start": 53.595,
+          "end": 54.0
+        }
+      ]
+    }
+  ]
+}

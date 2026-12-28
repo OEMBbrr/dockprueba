@@ -1,0 +1,67 @@
+<template><style>
+      #root{position:absolute;inset:0;overflow:hidden;background:#091224;font-family:"Outfit",sans-serif;color:#f7f1e6;}
+      #hdr{position:absolute;left:40px;right:40px;top:68px;text-align:center;font-size:34px;font-weight:900;line-height:1.1;z-index:8;text-shadow:0 8px 20px rgba(0,0,0,0.65);}
+      #hdr em{font-family:"Playfair Display",serif;font-style:italic;color:#fbbf24;}
+      #flash{position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none;z-index:15;}
+      .pol{position:absolute;top:210px;width:296px;padding:16px 16px 48px;border-radius:12px;background:#f8f3e8;box-shadow:0 32px 66px rgba(0,0,0,0.78),0 9px 0 #c9bda6;opacity:0;z-index:7;}
+      #p1{left:40px;}
+      #p2{right:40px;z-index:8;}
+      .pic{width:264px;height:282px;border-radius:6px;position:relative;overflow:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;}
+      .pic1{background:linear-gradient(160deg,#1e1b4b,#7c2d12 52%,#f59e0b 100%);}
+      .pic2{background:linear-gradient(160deg,#082f49,#0284c7 55%,#ec4899 100%);}
+      .veil{position:absolute;inset:0;background:#0a0d14;opacity:0.95;}
+      .ptag{padding:5px 12px;border-radius:999px;background:rgba(0,0,0,0.6);font-family:"JetBrains Mono",monospace;font-size:14px;font-weight:900;color:#fef3c7;letter-spacing:0.08em;z-index:2;}
+      .cap{margin-top:14px;text-align:center;font-family:"Playfair Display",serif;font-style:italic;font-size:28px;font-weight:700;color:#111827;}
+      #sealw{position:absolute;left:0;right:0;top:638px;display:flex;justify-content:center;z-index:9;}
+      #seal{padding:11px 28px;border-radius:999px;background:linear-gradient(180deg,#f59e0b,#b45309);border:3px solid #fef3c7;font-family:"JetBrains Mono",monospace;font-size:20px;font-weight:900;color:#fff;box-shadow:0 7px 0 #78350f,0 18px 34px rgba(245,158,11,0.45);opacity:0;}
+      #vig{position:absolute;inset:0;box-shadow:inset 0 0 150px rgba(0,0,0,0.68);pointer-events:none;z-index:10;}
+    </style><div id="root" data-composition-id="k07" data-width="720" data-height="1280">
+      <!-- Feria bokeh nocturna de fondo llenando todo el 9:16 -->
+      <svg viewBox="0 0 720 1280" width="720" height="1280" style="position:absolute;inset:0;z-index:1;" data-layout-ignore>
+        <defs>
+          <radialGradient id="k7-g" cx="50%" cy="38%" r="58%"><stop offset="0%" stop-color="#fbbf24" stop-opacity="0.22"/><stop offset="100%" stop-color="#091224" stop-opacity="0"/></radialGradient>
+          <filter id="k7-bk" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="14"/></filter>
+        </defs>
+        <rect width="720" height="1280" fill="#091224"/>
+        <rect width="720" height="1280" fill="url(#k7-g)"/>
+        <!-- Tira de horas descartadas tenue en el tercio inferior -->
+        <g opacity="0.2" stroke="#64748b" stroke-width="2" fill="#0f172a">
+          <rect x="64" y="960" width="90" height="62" rx="8"/><rect x="172" y="960" width="90" height="62" rx="8"/><rect x="280" y="960" width="90" height="62" rx="8"/><rect x="388" y="960" width="90" height="62" rx="8"/><rect x="496" y="960" width="90" height="62" rx="8"/>
+        </g>
+        <g filter="url(#k7-bk)" opacity="0.55">
+          <circle cx="130" cy="895" r="36" fill="#fbbf24"/><circle cx="360" cy="925" r="42" fill="#f472b6"/><circle cx="590" cy="895" r="36" fill="#38bdf8"/>
+        </g>
+      </svg>
+      <div id="hdr" data-layout-ignore>No suman horas:<br/>revelan <em>2 fotos</em></div>
+      <div id="p1" class="pol" data-layout-ignore>
+        <div class="pic pic1">
+          <img src="assets/stickers/ferris.png" width="142" height="142" alt="" style="filter:drop-shadow(0 12px 22px rgba(0,0,0,0.45));z-index:2;"/>
+          <span class="ptag">FOTO 1 · PICO</span>
+          <div id="v1" class="veil"></div>
+        </div>
+        <div class="cap">El pico…</div>
+      </div>
+      <div id="p2" class="pol" data-layout-ignore>
+        <div class="pic pic2">
+          <img src="assets/stickers/heart.png" width="132" height="132" alt="" style="filter:drop-shadow(0 12px 22px rgba(0,0,0,0.45));z-index:2;"/>
+          <span class="ptag">FOTO 2 · ADIÓS</span>
+          <div id="v2" class="veil"></div>
+        </div>
+        <div class="cap">…y el adiós.</div>
+      </div>
+      <div id="sealw" data-layout-ignore><div id="seal">REGLA PICO-FINAL ★</div></div>
+      <div id="flash" data-layout-ignore></div>
+      <div id="vig" data-layout-ignore></div>
+    </div><script>
+      const tl=gsap.timeline({paused:true});
+      // Foto 1 aparece y se revela al decir "revelarán la foto del pico" (2.8 -> 4.3s)
+      tl.fromTo("#p1",{scale:0.65,rotation:-18,x:-40,opacity:0},{scale:1,rotation:-6,x:0,opacity:1,duration:0.52,ease:"back.out(1.6)",immediateRender:false},0.45);
+      tl.fromTo("#flash",{opacity:0.85},{opacity:0,duration:0.35,ease:"power2.out",immediateRender:false},2.9);
+      tl.to("#v1",{opacity:0,duration:1.35,ease:"power2.inOut"},2.95);
+      // Foto 2 entra en flash al decir "y del adiós" (~4.45s)
+      tl.fromTo("#flash",{opacity:0.88},{opacity:0,duration:0.35,ease:"power2.out",immediateRender:false},4.45);
+      tl.fromTo("#p2",{scale:0.62,rotation:22,x:40,opacity:0},{scale:1,rotation:6,x:0,opacity:1,duration:0.5,ease:"back.out(1.6)",immediateRender:false},4.48);
+      tl.to("#v2",{opacity:0,duration:1.0,ease:"power2.inOut"},4.55);
+      tl.fromTo("#seal",{scale:0.7,y:16,opacity:0},{scale:1,y:0,opacity:1,duration:0.42,ease:"back.out(1.7)",immediateRender:false},4.85);
+      window.__timelines["k07"]=tl;tl.seek(0);
+    </script></template>

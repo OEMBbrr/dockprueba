@@ -1,0 +1,51 @@
+<template><style>
+      #root{position:absolute;inset:0;overflow:hidden;background:#180b13;font-family:"Outfit",sans-serif;color:#fef3c7;}
+      #badgew{position:absolute;left:0;right:0;top:72px;display:flex;justify-content:center;z-index:9;}
+      #badge{padding:10px 26px;border-radius:999px;background:rgba(120,53,15,0.94);border:2.5px solid #fbbf24;font-family:"JetBrains Mono",monospace;font-size:20px;font-weight:900;color:#fef3c7;box-shadow:0 6px 0 #451a03;}
+      #board{position:absolute;left:46px;top:164px;width:308px;padding:16px 18px;border-radius:18px;background:#0f172a;border:3px solid #fbbf24;box-shadow:0 9px 0 #78350f,0 22px 42px rgba(0,0,0,0.58);z-index:7;}
+      #board .bh{display:flex;justify-content:space-between;font-family:"JetBrains Mono",monospace;font-size:14px;font-weight:900;color:#94a3b8;margin-bottom:8px;}
+      #board .st{font-family:"JetBrains Mono",monospace;font-size:20px;font-weight:900;color:#f87171;background:rgba(127,29,29,0.5);padding:4px 10px;border-radius:8px;display:inline-block;}
+      #board .tm{font-family:"JetBrains Mono",monospace;font-size:40px;font-weight:900;color:#fbbf24;margin-top:8px;}
+      #board .ds{display:flex;align-items:center;gap:10px;font-size:18px;font-weight:800;margin-top:8px;color:#fef3c7;}
+      #vig{position:absolute;inset:0;box-shadow:inset 0 0 150px rgba(0,0,0,0.68);pointer-events:none;z-index:9;}
+    </style><div id="root" data-composition-id="c06" data-width="720" data-height="1280">
+      <div id="badgew" data-layout-ignore><div id="badge">ESCENA REAL · TENSIÓN + GIRO</div></div>
+      <div id="board" data-layout-ignore>
+        <div class="bh"><span>GATE B14 · VUELO 408</span><span id="bs" class="st">RETRASO</span></div>
+        <div class="tm">20:00 MIN</div>
+        <div class="ds"><img src="assets/stickers/briefcase.png" width="44" height="44" alt=""/><span>Maleta rota → Mejor amigo</span></div>
+      </div>
+      <!-- Aeropuerto nocturno con ventanal, avión despegando y luz cálida -->
+      <svg viewBox="0 0 720 1280" width="720" height="1280" style="position:absolute;inset:0;z-index:2;" data-layout-ignore>
+        <defs><radialGradient id="c6-g" cx="64%" cy="50%" r="54%"><stop offset="0%" stop-color="#fbbf24" stop-opacity="0.34"/><stop offset="100%" stop-color="#180b13" stop-opacity="0"/></radialGradient></defs>
+        <rect width="720" height="925" fill="#220f1a"/>
+        <rect width="720" height="925" fill="url(#c6-g)"/>
+        <!-- Ventanal de aeropuerto derecha -->
+        <rect x="415" y="185" width="255" height="335" rx="14" fill="#172554" stroke="#fbbf24" stroke-width="4" opacity="0.72"/>
+        <line x1="542" y1="185" x2="542" y2="520" stroke="#fbbf24" stroke-width="3" opacity="0.4"/>
+        <!-- Avión silueta cruzando el ventanal -->
+        <g id="plane" fill="#fde68a" opacity="0.88">
+          <path d="M448,370 L500,358 L482,340 L495,337 L518,354 L540,348 L545,356 L516,368 L528,390 L515,392 L498,372 L456,378 Z"/>
+        </g>
+        <!-- Asientos sala de espera -->
+        <rect x="64" y="810" width="240" height="30" rx="8" fill="#3a192a"/>
+        <rect x="82" y="840" width="14" height="85" fill="#240f19"/><rect x="272" y="840" width="14" height="85" fill="#240f19"/>
+        <rect x="0" y="925" width="720" height="355" fill="#12070d"/>
+        <line x1="0" y1="925" x2="720" y2="925" stroke="#fbbf24" stroke-width="4" opacity="0.62"/>
+        <ellipse cx="485" cy="929" rx="90" ry="15" fill="rgba(0,0,0,0.62)"/>
+      </svg>
+      <svg id="c6s" viewBox="0 0 720 1280" width="720" height="1280" style="position:absolute;inset:0;z-index:5;"></svg>
+      <div id="vig" data-layout-ignore></div>
+    </div><script>
+      const R=window.Rig;
+      document.getElementById("c6s").innerHTML=R.svgCharacter("c6m","mateo",{x:485,y:825,facing:-1,scale:1.12,costume:"travel"});
+      const tl=gsap.timeline({paused:true});
+      R.setMood(tl,"c6m",0.05,"engaged");
+      R.addBreath(tl,"c6m",0,8.5,2.8,0.016);
+      R.addBlinks(tl,"c6m",[1.4,4.2,6.8]);
+      R.addLipSync(tl,"c6m",[{"text": "Tenía", "start": 49.52, "end": 50.0}, {"text": "la", "start": 50.0, "end": 50.19}, {"text": "maleta", "start": 50.19, "end": 50.81}, {"text": "rota,", "start": 50.81, "end": 51.36}, {"text": "veinte", "start": 51.36, "end": 51.89}, {"text": "minutos", "start": 51.89, "end": 52.51}, {"text": "para", "start": 52.51, "end": 52.92}, {"text": "el", "start": 52.92, "end": 53.05}, {"text": "vuelo…", "start": 53.05, "end": 53.52}, {"text": "y", "start": 53.52, "end": 53.6}, {"text": "ese", "start": 53.6, "end": 54.08}, {"text": "retraso", "start": 54.08, "end": 54.52}, {"text": "me", "start": 54.52, "end": 54.59}, {"text": "obligó", "start": 54.59, "end": 55.09}, {"text": "a", "start": 55.09, "end": 55.17}, {"text": "hablar", "start": 55.17, "end": 55.72}, {"text": "con", "start": 55.72, "end": 55.96}, {"text": "quien", "start": 55.96, "end": 56.51}, {"text": "hoy", "start": 56.51, "end": 56.84}, {"text": "es", "start": 56.84, "end": 57.0}, {"text": "mi", "start": 57.0, "end": 57.25}, {"text": "mejor", "start": 57.25, "end": 57.73}, {"text": "amigo.", "start": 57.73, "end": 58.3}],49.390,"smile");
+      tl.fromTo("#board",{y:-36,opacity:0},{y:0,opacity:1,duration:0.5,ease:"back.out(1.6)"},0.25);
+      tl.fromTo("#plane",{x:-20,y:16},{x:78,y:-44,duration:8.5,ease:"power1.inOut"},0.3);
+      tl.set("#bs",{textContent:"GIRO ★",color:"#6ee7b7",backgroundColor:"rgba(6,78,59,0.7)"},4.6);
+      window.__timelines["c06"]=tl;tl.seek(0);
+    </script></template>

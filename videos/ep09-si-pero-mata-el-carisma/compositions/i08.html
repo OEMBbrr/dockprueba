@@ -1,0 +1,42 @@
+<template><style>
+      #root{position:absolute;inset:0;overflow:hidden;background:#140a1d;font-family:"Outfit",sans-serif;color:#fef3c7;}
+      #hdr{position:absolute;left:40px;right:40px;top:80px;text-align:center;font-size:38px;font-weight:900;line-height:1.08;z-index:8;}
+      #hdr em{font-family:"Playfair Display",serif;font-style:italic;color:#fbbf24;}
+      .pill{position:absolute;left:56px;right:56px;padding:24px 28px;border-radius:26px;display:flex;align-items:center;justify-content:center;gap:18px;font-family:"JetBrains Mono",monospace;font-size:36px;font-weight:900;z-index:7;opacity:0;}
+      #bad{top:216px;background:linear-gradient(155deg,#450a0a,#2a0606);border:3.5px solid #f87171;color:#fecaca;box-shadow:0 10px 0 #1f0404;}
+      #arrw{position:absolute;left:0;right:0;top:338px;display:flex;justify-content:center;font-size:42px;font-weight:900;color:#fbbf24;opacity:0;z-index:8;}
+      #good{top:404px;background:linear-gradient(155deg,#065f46,#064e3b);border:4px solid #34d399;color:#ecfdf5;box-shadow:0 11px 0 #022c22,0 26px 56px rgba(16,185,129,0.42);}
+      #footw{position:absolute;left:0;right:0;top:566px;display:flex;justify-content:center;z-index:8;}
+      #foot{padding:11px 28px;border-radius:999px;background:linear-gradient(180deg,#b45309,#78350f);border:2.5px solid #fde68a;font-family:"JetBrains Mono",monospace;font-size:20px;font-weight:900;color:#fef3c7;box-shadow:0 6px 0 #451a03;opacity:0;}
+      #vig{position:absolute;inset:0;box-shadow:inset 0 0 150px rgba(0,0,0,0.7);pointer-events:none;z-index:9;}
+    </style><div id="root" data-composition-id="i08" data-width="720" data-height="1280">
+      <svg viewBox="0 0 720 1280" width="720" height="1280" style="position:absolute;inset:0;z-index:1;" data-layout-ignore>
+        <defs>
+          <radialGradient id="i8-g" cx="50%" cy="46%" r="54%"><stop offset="0%" stop-color="#fbbf24" stop-opacity="0.28"/><stop offset="100%" stop-color="#140a1d" stop-opacity="0"/></radialGradient>
+          <linearGradient id="i8-c" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#3b0808"/><stop offset="50%" stop-color="#7f1d1d"/><stop offset="100%" stop-color="#3b0808"/></linearGradient>
+        </defs>
+        <rect width="720" height="1280" fill="#1d1129"/>
+        <rect width="720" height="1280" fill="url(#i8-g)"/>
+        <rect x="0" y="0" width="64" height="1280" fill="url(#i8-c)"/><rect x="656" y="0" width="64" height="1280" fill="url(#i8-c)"/>
+        <rect x="0" y="925" width="720" height="355" fill="#2d1a0e"/>
+        <line x1="0" y1="925" x2="720" y2="925" stroke="#fbbf24" stroke-width="5"/>
+        <circle cx="150" cy="925" r="10" fill="#fde68a"/><circle cx="360" cy="925" r="10" fill="#fbbf24"/><circle cx="570" cy="925" r="10" fill="#fde68a"/>
+      </svg>
+      <div id="hdr" data-layout-ignore>Una palabra cambia<br/>toda la <em>escena</em></div>
+      <div id="bad" class="pill" data-layout-ignore><img src="assets/stickers/cross.png" width="52" height="52" alt=""/><span>“SÍ, PERO…”</span></div>
+      <div id="arrw" data-layout-ignore>↓</div>
+      <div id="good" class="pill" data-layout-ignore><img src="assets/stickers/check.png" width="52" height="52" alt=""/><span>“SÍ, Y…”</span></div>
+      <div id="footw" data-layout-ignore><div id="foot">CONSTRUYE · NO FRENES ★</div></div>
+      <div id="vig" data-layout-ignore></div>
+    </div><script>
+      const tl=gsap.timeline({paused:true});
+      // "Cambió una sola palabra." (0.03-1.22s) -> entra #bad en "pero" (2.72s)
+      tl.fromTo("#bad",{x:-64,opacity:0},{x:0,opacity:1,duration:0.45,ease:"back.out(1.5)",immediateRender:false},2.2);
+      // "por y" (3.72-4.20s) -> flecha + #good
+      tl.fromTo("#arrw",{y:-16,opacity:0},{y:0,opacity:1,duration:0.35,ease:"back.out(1.6)",immediateRender:false},3.6);
+      tl.fromTo("#good",{scale:0.7,y:24,opacity:0},{scale:1,y:0,opacity:1,duration:0.52,ease:"back.out(1.7)",immediateRender:false},3.9);
+      // "convirtió un freno en un plan" (5.04-7.38s)
+      tl.to("#bad",{opacity:0.42,scale:0.94,duration:0.35},5.4);
+      tl.fromTo("#foot",{scale:0.75,opacity:0},{scale:1,opacity:1,duration:0.45,ease:"back.out(1.6)",immediateRender:false},6.7);
+      window.__timelines["i08"]=tl;tl.seek(0);
+    </script></template>

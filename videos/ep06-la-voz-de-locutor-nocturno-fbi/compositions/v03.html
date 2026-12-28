@@ -1,0 +1,33 @@
+<template><style>
+      #root{position:absolute;inset:0;overflow:hidden;background:radial-gradient(circle at 50% 36%,#14283d,#080d18 76%);font-family:"Outfit",sans-serif;color:#f8fafc;}
+      #hdr{position:absolute;left:44px;right:44px;top:78px;text-align:center;font-size:34px;font-weight:900;z-index:8;}
+      #hz{position:absolute;left:0;right:0;top:454px;text-align:center;font-family:"JetBrains Mono",monospace;font-size:62px;font-weight:900;color:#fde68a;z-index:8;}
+      #st{position:absolute;left:50%;top:528px;transform:translateX(-50%);font-family:"JetBrains Mono",monospace;font-size:20px;font-weight:900;color:#7dd3fc;letter-spacing:0.12em;white-space:nowrap;}
+      #bar-wrap{position:absolute;left:64px;right:64px;top:602px;padding:18px 22px;border-radius:18px;background:rgba(15,23,42,0.88);border:2.5px solid #334155;}
+      #bl{display:flex;justify-content:space-between;font-family:"JetBrains Mono",monospace;font-size:18px;font-weight:900;margin-bottom:10px;}
+      #tr{height:24px;border-radius:99px;background:#1e293b;overflow:hidden;}
+      #fl{height:100%;background:linear-gradient(90deg,#34d399,#fbbf24,#ef4444);transform-origin:left center;}
+      #vig{position:absolute;inset:0;box-shadow:inset 0 0 140px rgba(0,0,0,0.65);pointer-events:none;z-index:9;}
+    </style><div id="root" data-composition-id="v03" data-width="720" data-height="1280">
+      <div id="hdr" data-layout-ignore>Cómo responde el sistema nervioso</div>
+      <svg viewBox="0 0 720 420" width="720" height="420" style="position:absolute;top:150px;left:0;" data-layout-ignore>
+        <path d="M160,295 A200,200 0 0,1 560,295" fill="none" stroke="rgba(255,255,255,0.12)" stroke-width="26" stroke-linecap="round"/>
+        <path d="M160,295 A200,200 0 0,1 360,95" fill="none" stroke="#34d399" stroke-width="26" stroke-linecap="round"/>
+        <path d="M360,95 A200,200 0 0,1 560,295" fill="none" stroke="#ef4444" stroke-width="26" stroke-linecap="round"/>
+        <g id="needle"><line x1="360" y1="295" x2="360" y2="120" stroke="#fef3c7" stroke-width="9" stroke-linecap="round"/><circle cx="360" cy="295" r="22" fill="#fbbf24" stroke="#78350f" stroke-width="4"/></g>
+      </svg>
+      <div id="hz" data-layout-ignore><span id="hv">165</span> Hz</div>
+      <div id="st" data-layout-ignore>ALERTA → SEGURIDAD</div>
+      <div id="bar-wrap" data-layout-ignore>
+        <div id="bl"><span>ESTRÉS DEL OYENTE</span><span id="pv" style="color:#f87171;">86%</span></div>
+        <div id="tr"><div id="fl"></div></div>
+      </div>
+      <div id="vig" data-layout-ignore></div>
+    </div><script>
+      const tl=gsap.timeline({paused:true});
+      const o={hz:165,p:86},hv=document.getElementById("hv"),pv=document.getElementById("pv");
+      tl.fromTo("#needle",{rotation:52,svgOrigin:"360 295"},{rotation:-48,duration:4.8,ease:"power2.inOut",svgOrigin:"360 295"},0.5);
+      tl.to(o,{hz:96,p:18,duration:4.8,ease:"power2.inOut",onUpdate:()=>{hv.textContent=Math.round(o.hz);pv.textContent=Math.round(o.p)+"%";pv.style.color=o.p<40?"#34d399":"#f87171";}},0.5);
+      tl.fromTo("#fl",{scaleX:0.86},{scaleX:0.18,duration:4.8,ease:"power2.inOut"},0.5);
+      window.__timelines["v03"]=tl;tl.seek(0);
+    </script></template>

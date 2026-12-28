@@ -1,0 +1,719 @@
+{
+  "titulo": "Por qué 'Sí, pero…' mata el carisma",
+  "motor": "gemini",
+  "sample_rate": 24000,
+  "audio_file": "voz_puro.wav",
+  "total_duration": 46.38,
+  "jumps_gt_15000": 575,
+  "max_jump": 29059,
+  "escenas": [
+    {
+      "id": "e01",
+      "personaje": "narrador",
+      "acto": "s01",
+      "locucion": "Dos palabras de todos los días pueden enfriar en seco una charla increíble: sí, pero. Parecen educadas… pero funcionan igual que un portazo.",
+      "start": 0.0,
+      "end": 10.82,
+      "duration": 10.82,
+      "pausa_despues": 0.3,
+      "palabras_clave": [
+        "pero",
+        "chispa"
+      ],
+      "words": [
+        {
+          "text": "Dos",
+          "start": 0.0,
+          "end": 0.275
+        },
+        {
+          "text": "palabras",
+          "start": 0.275,
+          "end": 1.009
+        },
+        {
+          "text": "de",
+          "start": 1.009,
+          "end": 1.192
+        },
+        {
+          "text": "todos",
+          "start": 1.192,
+          "end": 1.651
+        },
+        {
+          "text": "los",
+          "start": 1.651,
+          "end": 1.926
+        },
+        {
+          "text": "días",
+          "start": 1.926,
+          "end": 2.292
+        },
+        {
+          "text": "pueden",
+          "start": 2.292,
+          "end": 2.843
+        },
+        {
+          "text": "enfriar",
+          "start": 2.843,
+          "end": 3.484
+        },
+        {
+          "text": "en",
+          "start": 3.484,
+          "end": 3.668
+        },
+        {
+          "text": "seco",
+          "start": 3.668,
+          "end": 4.035
+        },
+        {
+          "text": "una",
+          "start": 4.035,
+          "end": 4.31
+        },
+        {
+          "text": "charla",
+          "start": 4.31,
+          "end": 4.86
+        },
+        {
+          "text": "increíble:",
+          "start": 4.86,
+          "end": 5.777
+        },
+        {
+          "text": "sí,",
+          "start": 5.777,
+          "end": 6.052
+        },
+        {
+          "text": "pero.",
+          "start": 6.052,
+          "end": 6.51
+        },
+        {
+          "text": "Parecen",
+          "start": 6.51,
+          "end": 7.152
+        },
+        {
+          "text": "educadas…",
+          "start": 7.152,
+          "end": 7.977
+        },
+        {
+          "text": "pero",
+          "start": 7.977,
+          "end": 8.344
+        },
+        {
+          "text": "funcionan",
+          "start": 8.344,
+          "end": 9.169
+        },
+        {
+          "text": "igual",
+          "start": 9.169,
+          "end": 9.628
+        },
+        {
+          "text": "que",
+          "start": 9.628,
+          "end": 9.903
+        },
+        {
+          "text": "un",
+          "start": 9.903,
+          "end": 10.086
+        },
+        {
+          "text": "portazo.",
+          "start": 10.086,
+          "end": 10.82
+        }
+      ]
+    },
+    {
+      "id": "e02",
+      "personaje": "narrador",
+      "acto": "s01",
+      "locucion": "Keith Johnstone, pionero del teatro de improvisación, enseñó una ley simple: una buena escena vive cuando aceptas la oferta del otro y construyes encima.",
+      "start": 11.12,
+      "end": 22.1,
+      "duration": 10.98,
+      "pausa_despues": 0.3,
+      "palabras_clave": [
+        "Johnstone",
+        "aceptar",
+        "construir"
+      ],
+      "words": [
+        {
+          "text": "Keith",
+          "start": 11.12,
+          "end": 11.539
+        },
+        {
+          "text": "Johnstone,",
+          "start": 11.539,
+          "end": 12.377
+        },
+        {
+          "text": "pionero",
+          "start": 12.377,
+          "end": 12.964
+        },
+        {
+          "text": "del",
+          "start": 12.964,
+          "end": 13.215
+        },
+        {
+          "text": "teatro",
+          "start": 13.215,
+          "end": 13.718
+        },
+        {
+          "text": "de",
+          "start": 13.718,
+          "end": 13.886
+        },
+        {
+          "text": "improvisación,",
+          "start": 13.886,
+          "end": 15.059
+        },
+        {
+          "text": "enseñó",
+          "start": 15.059,
+          "end": 15.562
+        },
+        {
+          "text": "una",
+          "start": 15.562,
+          "end": 15.814
+        },
+        {
+          "text": "ley",
+          "start": 15.814,
+          "end": 16.065
+        },
+        {
+          "text": "simple:",
+          "start": 16.065,
+          "end": 16.652
+        },
+        {
+          "text": "una",
+          "start": 16.652,
+          "end": 16.903
+        },
+        {
+          "text": "buena",
+          "start": 16.903,
+          "end": 17.322
+        },
+        {
+          "text": "escena",
+          "start": 17.322,
+          "end": 17.825
+        },
+        {
+          "text": "vive",
+          "start": 17.825,
+          "end": 18.161
+        },
+        {
+          "text": "cuando",
+          "start": 18.161,
+          "end": 18.664
+        },
+        {
+          "text": "aceptas",
+          "start": 18.664,
+          "end": 19.25
+        },
+        {
+          "text": "la",
+          "start": 19.25,
+          "end": 19.418
+        },
+        {
+          "text": "oferta",
+          "start": 19.418,
+          "end": 19.921
+        },
+        {
+          "text": "del",
+          "start": 19.921,
+          "end": 20.172
+        },
+        {
+          "text": "otro",
+          "start": 20.172,
+          "end": 20.507
+        },
+        {
+          "text": "y",
+          "start": 20.507,
+          "end": 20.675
+        },
+        {
+          "text": "construyes",
+          "start": 20.675,
+          "end": 21.513
+        },
+        {
+          "text": "encima.",
+          "start": 21.513,
+          "end": 22.1
+        }
+      ]
+    },
+    {
+      "id": "e03",
+      "personaje": "diego",
+      "acto": "s02",
+      "locucion": "No, eso suena raro, mejor vamos a lo seguro de siempre.",
+      "start": 22.4,
+      "end": 25.7,
+      "duration": 3.3,
+      "pausa_despues": 0.26,
+      "palabras_clave": [
+        "No",
+        "raro"
+      ],
+      "words": [
+        {
+          "text": "No,",
+          "start": 22.4,
+          "end": 22.615
+        },
+        {
+          "text": "eso",
+          "start": 22.615,
+          "end": 22.83
+        },
+        {
+          "text": "suena",
+          "start": 22.83,
+          "end": 23.189
+        },
+        {
+          "text": "raro,",
+          "start": 23.189,
+          "end": 23.548
+        },
+        {
+          "text": "mejor",
+          "start": 23.548,
+          "end": 23.907
+        },
+        {
+          "text": "vamos",
+          "start": 23.907,
+          "end": 24.265
+        },
+        {
+          "text": "a",
+          "start": 24.265,
+          "end": 24.409
+        },
+        {
+          "text": "lo",
+          "start": 24.409,
+          "end": 24.552
+        },
+        {
+          "text": "seguro",
+          "start": 24.552,
+          "end": 24.983
+        },
+        {
+          "text": "de",
+          "start": 24.983,
+          "end": 25.126
+        },
+        {
+          "text": "siempre.",
+          "start": 25.126,
+          "end": 25.7
+        }
+      ]
+    },
+    {
+      "id": "e04",
+      "personaje": "diego",
+      "acto": "s02",
+      "locucion": "Sí, pero ese sitio queda demasiado lejos y hoy hace frío.",
+      "start": 25.96,
+      "end": 29.99,
+      "duration": 4.03,
+      "pausa_despues": 0.26,
+      "palabras_clave": [
+        "pero",
+        "lejos"
+      ],
+      "words": [
+        {
+          "text": "Sí,",
+          "start": 25.96,
+          "end": 26.212
+        },
+        {
+          "text": "pero",
+          "start": 26.212,
+          "end": 26.548
+        },
+        {
+          "text": "ese",
+          "start": 26.548,
+          "end": 26.8
+        },
+        {
+          "text": "sitio",
+          "start": 26.8,
+          "end": 27.219
+        },
+        {
+          "text": "queda",
+          "start": 27.219,
+          "end": 27.639
+        },
+        {
+          "text": "demasiado",
+          "start": 27.639,
+          "end": 28.395
+        },
+        {
+          "text": "lejos",
+          "start": 28.395,
+          "end": 28.815
+        },
+        {
+          "text": "y",
+          "start": 28.815,
+          "end": 28.982
+        },
+        {
+          "text": "hoy",
+          "start": 28.982,
+          "end": 29.234
+        },
+        {
+          "text": "hace",
+          "start": 29.234,
+          "end": 29.57
+        },
+        {
+          "text": "frío.",
+          "start": 29.57,
+          "end": 29.99
+        }
+      ]
+    },
+    {
+      "id": "e05",
+      "personaje": "narrador",
+      "acto": "s02",
+      "locucion": "Fíjate en la trampa: todo lo que va antes del pero se borra de la mente. Le estás diciendo que su idea no vale el riesgo.",
+      "start": 30.25,
+      "end": 37.74,
+      "duration": 7.49,
+      "pausa_despues": 0.3,
+      "palabras_clave": [
+        "borra",
+        "excusa"
+      ],
+      "words": [
+        {
+          "text": "Fíjate",
+          "start": 30.25,
+          "end": 30.718
+        },
+        {
+          "text": "en",
+          "start": 30.718,
+          "end": 30.874
+        },
+        {
+          "text": "la",
+          "start": 30.874,
+          "end": 31.03
+        },
+        {
+          "text": "trampa:",
+          "start": 31.03,
+          "end": 31.576
+        },
+        {
+          "text": "todo",
+          "start": 31.576,
+          "end": 31.888
+        },
+        {
+          "text": "lo",
+          "start": 31.888,
+          "end": 32.044
+        },
+        {
+          "text": "que",
+          "start": 32.044,
+          "end": 32.279
+        },
+        {
+          "text": "va",
+          "start": 32.279,
+          "end": 32.435
+        },
+        {
+          "text": "antes",
+          "start": 32.435,
+          "end": 32.825
+        },
+        {
+          "text": "del",
+          "start": 32.825,
+          "end": 33.059
+        },
+        {
+          "text": "pero",
+          "start": 33.059,
+          "end": 33.371
+        },
+        {
+          "text": "se",
+          "start": 33.371,
+          "end": 33.527
+        },
+        {
+          "text": "borra",
+          "start": 33.527,
+          "end": 33.917
+        },
+        {
+          "text": "de",
+          "start": 33.917,
+          "end": 34.073
+        },
+        {
+          "text": "la",
+          "start": 34.073,
+          "end": 34.229
+        },
+        {
+          "text": "mente.",
+          "start": 34.229,
+          "end": 34.697
+        },
+        {
+          "text": "Le",
+          "start": 34.697,
+          "end": 34.853
+        },
+        {
+          "text": "estás",
+          "start": 34.853,
+          "end": 35.243
+        },
+        {
+          "text": "diciendo",
+          "start": 35.243,
+          "end": 35.868
+        },
+        {
+          "text": "que",
+          "start": 35.868,
+          "end": 36.102
+        },
+        {
+          "text": "su",
+          "start": 36.102,
+          "end": 36.258
+        },
+        {
+          "text": "idea",
+          "start": 36.258,
+          "end": 36.57
+        },
+        {
+          "text": "no",
+          "start": 36.57,
+          "end": 36.726
+        },
+        {
+          "text": "vale",
+          "start": 36.726,
+          "end": 37.038
+        },
+        {
+          "text": "el",
+          "start": 37.038,
+          "end": 37.194
+        },
+        {
+          "text": "riesgo.",
+          "start": 37.194,
+          "end": 37.74
+        }
+      ]
+    },
+    {
+      "id": "e06",
+      "personaje": "mateo",
+      "acto": "s03",
+      "locucion": "Sí, y además sé de un mirador cerquita con chocolate caliente para el frío.",
+      "start": 38.04,
+      "end": 42.4,
+      "duration": 4.36,
+      "pausa_despues": 0.26,
+      "palabras_clave": [
+        "además",
+        "mirador"
+      ],
+      "words": [
+        {
+          "text": "Sí,",
+          "start": 38.04,
+          "end": 38.248
+        },
+        {
+          "text": "y",
+          "start": 38.248,
+          "end": 38.386
+        },
+        {
+          "text": "además",
+          "start": 38.386,
+          "end": 38.801
+        },
+        {
+          "text": "sé",
+          "start": 38.801,
+          "end": 38.94
+        },
+        {
+          "text": "de",
+          "start": 38.94,
+          "end": 39.078
+        },
+        {
+          "text": "un",
+          "start": 39.078,
+          "end": 39.217
+        },
+        {
+          "text": "mirador",
+          "start": 39.217,
+          "end": 39.701
+        },
+        {
+          "text": "cerquita",
+          "start": 39.701,
+          "end": 40.255
+        },
+        {
+          "text": "con",
+          "start": 40.255,
+          "end": 40.462
+        },
+        {
+          "text": "chocolate",
+          "start": 40.462,
+          "end": 41.085
+        },
+        {
+          "text": "caliente",
+          "start": 41.085,
+          "end": 41.639
+        },
+        {
+          "text": "para",
+          "start": 41.639,
+          "end": 41.916
+        },
+        {
+          "text": "el",
+          "start": 41.916,
+          "end": 42.054
+        },
+        {
+          "text": "frío.",
+          "start": 42.054,
+          "end": 42.4
+        }
+      ]
+    },
+    {
+      "id": "e07",
+      "personaje": "sofia",
+      "acto": "s03",
+      "locucion": "Y yo llevo la cámara para esa foto… trato hecho.",
+      "start": 42.66,
+      "end": 45.78,
+      "duration": 3.12,
+      "pausa_despues": 0.6,
+      "palabras_clave": [
+        "cámara",
+        "hecho"
+      ],
+      "words": [
+        {
+          "text": "Y",
+          "start": 42.66,
+          "end": 42.816
+        },
+        {
+          "text": "yo",
+          "start": 42.816,
+          "end": 42.972
+        },
+        {
+          "text": "llevo",
+          "start": 42.972,
+          "end": 43.362
+        },
+        {
+          "text": "la",
+          "start": 43.362,
+          "end": 43.518
+        },
+        {
+          "text": "cámara",
+          "start": 43.518,
+          "end": 43.986
+        },
+        {
+          "text": "para",
+          "start": 43.986,
+          "end": 44.298
+        },
+        {
+          "text": "esa",
+          "start": 44.298,
+          "end": 44.532
+        },
+        {
+          "text": "foto…",
+          "start": 44.532,
+          "end": 44.922
+        },
+        {
+          "text": "trato",
+          "start": 44.922,
+          "end": 45.312
+        },
+        {
+          "text": "hecho.",
+          "start": 45.312,
+          "end": 45.78
+        }
+      ]
+    }
+  ]
+}

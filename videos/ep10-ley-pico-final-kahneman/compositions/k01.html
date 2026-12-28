@@ -1,0 +1,110 @@
+<template><style>
+      #root{position:absolute;inset:0;overflow:hidden;background:#071022;font-family:"Outfit",sans-serif;color:#f7f1e6;}
+      #ttl{position:absolute;left:36px;right:36px;top:66px;text-align:center;font-size:38px;font-weight:900;line-height:1.08;z-index:9;text-shadow:0 8px 24px rgba(0,0,0,0.75);}
+      #ttl em{font-family:"Playfair Display",serif;font-style:italic;color:#fbbf24;}
+      #tmw{position:absolute;left:0;right:0;top:174px;display:flex;justify-content:center;z-index:9;}
+      #tm{padding:8px 24px;border-radius:999px;background:rgba(15,23,42,0.92);border:2.5px solid #38bdf8;font-family:"JetBrains Mono",monospace;font-size:21px;font-weight:900;color:#7dd3fc;box-shadow:0 12px 28px rgba(0,0,0,0.5);}
+      #strip{position:absolute;left:34px;right:34px;top:256px;padding:18px 16px;border-radius:20px;background:#0e172a;border:3px solid #334155;box-shadow:0 24px 50px rgba(0,0,0,0.68);z-index:6;}
+      #shdr{display:flex;justify-content:space-between;align-items:center;font-family:"JetBrains Mono",monospace;font-size:15px;font-weight:900;color:#94a3b8;margin-bottom:12px;letter-spacing:0.08em;}
+      #rec{color:#f87171;}
+      #frames{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;}
+      .mf{position:relative;height:122px;border-radius:14px;background:linear-gradient(155deg,#1e293b,#0f172a);border:2.5px solid #475569;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;overflow:hidden;}
+      .mf .t{font-family:"JetBrains Mono",monospace;font-size:16px;font-weight:900;color:#cbd5e1;}
+      .mf .lb{font-size:14px;font-weight:800;color:#94a3b8;}
+      .mf.keep1{background:linear-gradient(155deg,#78350f,#451a03);border-color:#fbbf24;}
+      .mf.keep2{background:linear-gradient(155deg,#0c4a6e,#082f49);border-color:#38bdf8;}
+      .xov{position:absolute;inset:0;background:rgba(127,29,29,0.72);display:flex;align-items:center;justify-content:center;font-size:44px;font-weight:900;color:#fecaca;opacity:0;}
+      #prog{margin-top:14px;height:10px;border-radius:99px;background:#1e293b;overflow:hidden;}
+      #pfill{height:100%;width:100%;background:linear-gradient(90deg,#38bdf8,#fbbf24,#f472b6);transform-origin:left center;}
+      #pols{position:absolute;inset:0;z-index:8;pointer-events:none;}
+      .pol{position:absolute;top:248px;width:276px;padding:14px 14px 44px;border-radius:10px;background:#f8f3e8;box-shadow:0 28px 58px rgba(0,0,0,0.78),0 8px 0 #c9bda6;opacity:0;}
+      #pL{left:54px;}
+      #pR{right:54px;}
+      .pic{width:248px;height:262px;border-radius:6px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;position:relative;overflow:hidden;}
+      .pic1{background:linear-gradient(160deg,#1e1b4b,#7c2d12 58%,#f59e0b 100%);}
+      .pic2{background:linear-gradient(160deg,#082f49,#0284c7 62%,#f472b6 100%);}
+      .ptag{padding:5px 12px;border-radius:999px;background:rgba(0,0,0,0.58);font-family:"JetBrains Mono",monospace;font-size:14px;font-weight:900;color:#fef3c7;letter-spacing:0.08em;}
+      .pcap{margin-top:14px;text-align:center;font-family:"Playfair Display",serif;font-style:italic;font-size:25px;font-weight:700;color:#0f172a;}
+      #flash{position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none;z-index:12;}
+      #vig{position:absolute;inset:0;box-shadow:inset 0 0 150px rgba(0,0,0,0.68);pointer-events:none;z-index:10;}
+    </style><div id="root" data-composition-id="k01" data-width="720" data-height="1280">
+      <!-- Feria nocturna detallada: estrellas, noria de 12 radios, guirnaldas y silueta de ciudad -->
+      <svg viewBox="0 0 720 1280" width="720" height="1280" style="position:absolute;inset:0;z-index:1;" data-layout-ignore>
+        <defs>
+          <linearGradient id="k1-sky" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#060d1c"/><stop offset="55%" stop-color="#112242"/><stop offset="100%" stop-color="#1f1735"/></linearGradient>
+          <radialGradient id="k1-glow" cx="50%" cy="62%" r="48%"><stop offset="0%" stop-color="#fbbf24" stop-opacity="0.22"/><stop offset="100%" stop-color="#071022" stop-opacity="0"/></radialGradient>
+          <filter id="k1-bk" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="10"/></filter>
+        </defs>
+        <rect width="720" height="1280" fill="url(#k1-sky)"/>
+        <rect width="720" height="1280" fill="url(#k1-glow)"/>
+        <g fill="#fef3c7" opacity="0.65">
+          <circle cx="80" cy="120" r="2.6"/><circle cx="195" cy="90" r="2"/><circle cx="520" cy="110" r="2.8"/><circle cx="640" cy="160" r="2.2"/><circle cx="130" cy="240" r="2"/><circle cx="600" cy="260" r="2.5"/><circle cx="420" cy="220" r="2"/>
+        </g>
+        <!-- Noria grande al fondo (en el tercio inferior para llenar todo el cuadro 9:16) -->
+        <g id="wheel" opacity="0.52">
+          <circle cx="360" cy="1005" r="215" fill="none" stroke="#38bdf8" stroke-width="6"/>
+          <circle cx="360" cy="1005" r="160" fill="none" stroke="#fbbf24" stroke-width="3" stroke-dasharray="10 10"/>
+          <g stroke="rgba(255,255,255,0.22)" stroke-width="2.5">
+            <line x1="360" y1="790" x2="360" y2="1220"/><line x1="145" y1="1005" x2="575" y2="1005"/>
+            <line x1="208" y1="853" x2="512" y2="1157"/><line x1="512" y1="853" x2="208" y2="1157"/>
+            <line x1="252" y1="819" x2="468" y2="1191"/><line x1="468" y1="819" x2="252" y2="1191"/>
+          </g>
+          <circle cx="360" cy="790" r="12" fill="#fbbf24"/><circle cx="575" cy="1005" r="12" fill="#38bdf8"/><circle cx="360" cy="1220" r="12" fill="#f472b6"/><circle cx="145" cy="1005" r="12" fill="#fbbf24"/>
+          <circle cx="208" cy="853" r="11" fill="#f472b6"/><circle cx="512" cy="853" r="11" fill="#fde68a"/><circle cx="512" cy="1157" r="11" fill="#38bdf8"/><circle cx="208" cy="1157" r="11" fill="#fde68a"/>
+        </g>
+        <!-- Guirnalda bokeh cálida inferior -->
+        <path d="M-20,895 Q360,995 740,895" fill="none" stroke="rgba(255,255,255,0.22)" stroke-width="3"/>
+        <g filter="url(#k1-bk)" opacity="0.65">
+          <circle cx="95" cy="922" r="28" fill="#fbbf24"/><circle cx="220" cy="952" r="24" fill="#38bdf8"/><circle cx="360" cy="968" r="30" fill="#f472b6"/><circle cx="500" cy="952" r="24" fill="#fbbf24"/><circle cx="625" cy="922" r="28" fill="#38bdf8"/>
+        </g>
+        <!-- Silueta horizonte feria -->
+        <rect x="0" y="1145" width="720" height="135" fill="#060b14"/>
+      </svg>
+      <div id="ttl" data-layout-ignore>90 min borrados.<br/>Solo quedan <em>2 fotos</em>.</div>
+      <div id="tmw" data-layout-ignore><div id="tm">● REC · <span id="tnum">00:00</span> / 90:00</div></div>
+      <div id="strip" data-layout-ignore>
+        <div id="shdr"><span>CITA.MP4 · 6 ESCENAS</span><span id="rec">BORRANDO…</span></div>
+        <div id="frames">
+          <div id="f1" class="mf"><img src="assets/stickers/coffee.png" width="44" height="44" alt=""/><span class="t">00:00</span><span class="lb">Inicio</span><div class="xov">✕</div></div>
+          <div id="f2" class="mf"><img src="assets/stickers/clock6.png" width="44" height="44" alt=""/><span class="t">18:00</span><span class="lb">Charla</span><div class="xov">✕</div></div>
+          <div id="f3" class="mf keep1"><img src="assets/stickers/ferris.png" width="46" height="46" alt=""/><span class="t" style="color:#fde68a;">42:00</span><span class="lb" style="color:#fde68a;">PICO ★</span></div>
+          <div id="f4" class="mf"><img src="assets/stickers/phone.png" width="44" height="44" alt=""/><span class="t">60:00</span><span class="lb">Mesa</span><div class="xov">✕</div></div>
+          <div id="f5" class="mf"><img src="assets/stickers/memo.png" width="44" height="44" alt=""/><span class="t">76:00</span><span class="lb">Cuenta</span><div class="xov">✕</div></div>
+          <div id="f6" class="mf keep2"><img src="assets/stickers/heart.png" width="46" height="46" alt=""/><span class="t" style="color:#bae6fd;">89:00</span><span class="lb" style="color:#bae6fd;">ADIÓS ✓</span></div>
+        </div>
+        <div id="prog"><div id="pfill"></div></div>
+      </div>
+      <div id="pols" data-layout-ignore>
+        <div id="pL" class="pol">
+          <div class="pic pic1"><img src="assets/stickers/ferris.png" width="128" height="128" alt="" style="filter:drop-shadow(0 10px 22px rgba(0,0,0,0.45));"/><span class="ptag">FOTO 1 · PICO</span></div>
+          <div class="pcap">La risa</div>
+        </div>
+        <div id="pR" class="pol">
+          <div class="pic pic2"><img src="assets/stickers/heart.png" width="118" height="118" alt="" style="filter:drop-shadow(0 10px 22px rgba(0,0,0,0.45));"/><span class="ptag">FOTO 2 · ADIÓS</span></div>
+          <div class="pcap">El final</div>
+        </div>
+      </div>
+      <div id="flash" data-layout-ignore></div>
+      <div id="vig" data-layout-ignore></div>
+    </div><script>
+      const tl=gsap.timeline({paused:true});
+      const tnum=document.getElementById("tnum"),obj={m:0};
+      tl.to("#wheel",{rotation:110,duration:8.9,ease:"none",svgOrigin:"360 1005"},0);
+      tl.fromTo("#strip",{y:36,opacity:0},{y:0,opacity:1,duration:0.45,ease:"back.out(1.4)"},0.12);
+      tl.fromTo("#pfill",{scaleX:0},{scaleX:1,duration:4.0,ease:"none"},0.3);
+      tl.to(obj,{m:90,duration:4.0,ease:"none",onUpdate:()=>{const mm=Math.round(obj.m);tnum.textContent=String(mm).padStart(2,"0")+":00";}},0.3);
+      tl.set("#rec",{opacity:0},0);
+      tl.to("#rec",{opacity:1,duration:0.25},4.5);
+      // Cascade delete 4 filler memories at "borra casi todo" (4.6-6.5s)
+      [["#f1",4.65],["#f2",5.1],["#f4",5.55],["#f5",6.0]].forEach(([id,t])=>{
+        tl.to(id+" .xov",{opacity:1,duration:0.18},t);
+        tl.to(id,{scale:0.9,opacity:0.28,duration:0.28,ease:"power2.in"},t+0.08);
+      });
+      // Camera flash at "solo conserva dos fotos" (6.95s)
+      tl.fromTo("#flash",{opacity:0.92},{opacity:0,duration:0.42,ease:"power2.out",immediateRender:false},6.95);
+      tl.to("#strip",{opacity:0,scale:0.88,duration:0.22,ease:"power2.in"},6.92);
+      tl.set("#tm",{textContent:"90 MIN → 2 FOTOS"},7.0);
+      tl.fromTo("#pL",{scale:0.55,rotation:-24,x:-40,opacity:0},{scale:1,rotation:-7,x:0,opacity:1,duration:0.52,ease:"back.out(1.6)",immediateRender:false},7.02);
+      tl.fromTo("#pR",{scale:0.55,rotation:22,x:40,opacity:0},{scale:1,rotation:6,x:0,opacity:1,duration:0.52,ease:"back.out(1.6)",immediateRender:false},7.45);
+      window.__timelines["k01"]=tl;tl.seek(0);
+    </script></template>

@@ -1,0 +1,42 @@
+<template><style>
+      #root{position:absolute;inset:0;overflow:hidden;background:#12070d;font-family:"Outfit",sans-serif;color:#fef3c7;}
+      #phase1{position:absolute;inset:0;z-index:6;}
+      .card{position:absolute;left:56px;right:56px;padding:24px 26px;border-radius:24px;display:flex;align-items:center;gap:18px;opacity:0;}
+      #bad{top:162px;background:#1e293b;border:3px solid #f87171;color:#cbd5e1;box-shadow:0 9px 0 #7f1d1d,0 20px 38px rgba(0,0,0,0.55);}
+      #good{top:346px;background:linear-gradient(155deg,#78350f,#451a03);border:3.5px solid #fbbf24;color:#fef3c7;box-shadow:0 10px 0 #2b1002,0 24px 48px rgba(251,191,36,0.36);}
+      .t{font-size:29px;font-weight:900;line-height:1.12;}
+      .s{font-family:"JetBrains Mono",monospace;font-size:16px;font-weight:800;margin-top:4px;opacity:0.9;}
+      #strike{position:absolute;left:78px;right:78px;top:216px;height:8px;border-radius:99px;background:#ef4444;transform-origin:left center;z-index:8;box-shadow:0 0 18px #ef4444;}
+      #finw{position:absolute;left:0;right:0;top:562px;display:flex;justify-content:center;z-index:8;}
+      #fin{padding:12px 34px;border-radius:999px;background:#1e0a15;border:2.5px solid #fbbf24;font-family:"Playfair Display",serif;font-style:italic;font-size:40px;font-weight:700;color:#fde68a;box-shadow:0 0 38px rgba(251,191,36,0.38);opacity:0;}
+      #vig{position:absolute;inset:0;box-shadow:inset 0 0 160px rgba(0,0,0,0.78);pointer-events:none;z-index:9;}
+    </style><div id="root" data-composition-id="c07" data-width="720" data-height="1280">
+      <svg viewBox="0 0 720 1280" width="720" height="1280" style="position:absolute;inset:0;z-index:1;" data-layout-ignore>
+        <rect x="0" y="0" width="68" height="1280" fill="#3a0d1c"/><rect x="652" y="0" width="68" height="1280" fill="#3a0d1c"/>
+        <g fill="#0b0408">
+          <rect x="20" y="100" width="26" height="40" rx="5"/><rect x="20" y="250" width="26" height="40" rx="5"/><rect x="20" y="400" width="26" height="40" rx="5"/><rect x="20" y="550" width="26" height="40" rx="5"/><rect x="20" y="700" width="26" height="40" rx="5"/>
+          <rect x="674" y="100" width="26" height="40" rx="5"/><rect x="674" y="250" width="26" height="40" rx="5"/><rect x="674" y="400" width="26" height="40" rx="5"/><rect x="674" y="550" width="26" height="40" rx="5"/><rect x="674" y="700" width="26" height="40" rx="5"/>
+        </g>
+        <!-- Butacas cine abajo -->
+        <rect x="0" y="965" width="720" height="315" fill="#0d050a"/>
+        <rect x="115" y="975" width="136" height="118" rx="26" fill="#4a1023"/><rect x="292" y="965" width="136" height="128" rx="26" fill="#5c132b"/><rect x="469" y="975" width="136" height="118" rx="26" fill="#4a1023"/>
+      </svg>
+      <div id="phase1" data-layout-ignore>
+        <div id="bad" class="card"><img src="assets/stickers/cross.png" width="60" height="60" alt=""/><div><div class="t">Lista de datos planos</div><div class="s" style="color:#fca5a5;">APAGA LA ATENCIÓN</div></div></div>
+        <div id="strike"></div>
+        <div id="good" class="card"><img src="assets/stickers/fire.png" width="66" height="66" alt=""/><div><div class="t">El momento del giro</div><div class="s" style="color:#fde68a;">CORTISOL + OXITOCINA ▲</div></div></div>
+        <div id="finw"><div id="fin">— Fin —</div></div>
+      </div>
+      <div id="vig" data-layout-ignore></div>
+    </div><script>
+      const tl=gsap.timeline({paused:true});
+      // Fase 1: "No resumas tu vida como lista de datos" (0 -> 2.8s)
+      tl.fromTo("#bad",{x:-60,opacity:0},{x:0,opacity:1,duration:0.42,ease:"expo.out",immediateRender:false},0.2);
+      tl.fromTo("#strike",{scaleX:0},{scaleX:1,duration:0.45,ease:"power3.out"},1.35);
+      tl.to("#bad",{opacity:0.45,duration:0.35},1.75);
+      // Fase 2: "Cuenta el momento en que casi algo salió mal: ahí nace la conexión." (2.7 -> 5.6s)
+      tl.fromTo("#good",{scale:0.78,y:28,opacity:0},{scale:1,y:0,opacity:1,duration:0.55,ease:"back.out(1.6)",immediateRender:false},2.7);
+      // Solo al cerrar entra el sello elegante "— Fin —" (5.6s -> 7.1s)
+      tl.fromTo("#fin",{scale:0.7,opacity:0},{scale:1,opacity:1,duration:0.48,ease:"back.out(1.6)",immediateRender:false},5.45);
+      window.__timelines["c07"]=tl;tl.seek(0);
+    </script></template>

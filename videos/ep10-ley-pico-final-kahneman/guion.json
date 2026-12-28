@@ -1,0 +1,56 @@
+{
+  "titulo": "La ley que decide cómo recuerdan una cita",
+  "formato": "9:16",
+  "fps": 24,
+  "escenas": [
+    {
+      "id": "e01",
+      "personaje": "narrador",
+      "acto": "s01",
+      "palabras_clave": ["video", "fotos"],
+      "locucion": "Tu cerebro no guarda una cita de noventa minutos como un video completo. Al día siguiente borra casi todo… y solo conserva dos fotos."
+    },
+    {
+      "id": "e02",
+      "personaje": "narrador",
+      "acto": "s01",
+      "palabras_clave": ["Kahneman", "pico", "final"],
+      "locucion": "El premio Nobel Daniel Kahneman lo llamó la regla pico-final: calificamos una experiencia por su momento más intenso y por cómo terminó."
+    },
+    {
+      "id": "e03",
+      "personaje": "narrador",
+      "acto": "s02",
+      "palabras_clave": ["noventa", "cuarenta"],
+      "locucion": "Por eso una salida tibia de dos horas pierde siempre contra cuarenta y cinco minutos breves con una risa inolvidable y un adiós cálido."
+    },
+    {
+      "id": "e04",
+      "personaje": "diego",
+      "acto": "s02",
+      "palabras_clave": ["tarde", "incómodo"],
+      "locucion": "La pasamos increíble… pero nos quedamos hasta tan tarde que nos despedimos cansados y en silencio incómodo."
+    },
+    {
+      "id": "e05",
+      "personaje": "mateo",
+      "acto": "s02",
+      "palabras_clave": ["helado", "noche"],
+      "locucion": "Vamos por un helado antes de irnos y cerramos la noche con la mejor vista."
+    },
+    {
+      "id": "e06",
+      "personaje": "narrador",
+      "acto": "s03",
+      "palabras_clave": ["borra", "pico", "último"],
+      "locucion": "No intentes que cada minuto sea perfecto. Invierte tu energía en crear un momento vivo y cuidar con mimo los últimos dos minutos."
+    },
+    {
+      "id": "e07",
+      "personaje": "narrador",
+      "acto": "s03",
+      "palabras_clave": ["pico", "adiós"],
+      "locucion": "Porque cuando te recuerden, no sumarán las horas: revelarán la foto del pico… y del adiós."
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+<template><style>
+      #root{position:absolute;inset:0;overflow:hidden;background:#0a111f;font-family:"Outfit",sans-serif;color:#f8fafc;}
+      #badge{position:absolute;left:50%;top:76px;transform:translateX(-50%);padding:9px 24px;border-radius:999px;background:rgba(15,23,42,0.92);border:2.5px solid #38bdf8;font-family:"JetBrains Mono",monospace;font-size:20px;font-weight:900;color:#7dd3fc;letter-spacing:0.1em;white-space:nowrap;z-index:8;}
+      #ttl{position:absolute;left:44px;right:44px;top:148px;text-align:center;font-size:34px;font-weight:900;line-height:1.1;z-index:8;}
+      .card{position:absolute;left:64px;right:64px;height:110px;border-radius:20px;padding:0 28px;display:flex;align-items:center;justify-content:space-between;font-weight:900;box-shadow:0 18px 36px rgba(0,0,0,0.48);opacity:0;z-index:6;}
+      #m1{top:268px;background:#1e293b;border:2.5px solid #64748b;color:#cbd5e1;}
+      #m2{top:404px;background:#1e293b;border:2.5px solid #64748b;color:#cbd5e1;}
+      #m3{top:540px;background:linear-gradient(90deg,#78350f,#b45309);border:3.5px solid #fbbf24;color:#fef3c7;box-shadow:0 0 38px rgba(251,191,36,0.42);}
+      .nm{font-size:28px;}
+      .tg{font-family:"JetBrains Mono",monospace;font-size:17px;padding:6px 12px;border-radius:10px;background:rgba(0,0,0,0.32);}
+      #vig{position:absolute;inset:0;box-shadow:inset 0 0 140px rgba(0,0,0,0.68);pointer-events:none;z-index:9;}
+    </style><div id="root" data-composition-id="v02" data-width="720" data-height="1280">
+      <!-- Sala de crisis tenue con rejilla radar y línea de audio -->
+      <svg viewBox="0 0 720 1280" width="720" height="1280" style="position:absolute;inset:0;z-index:1;" data-layout-ignore>
+        <g stroke="rgba(56,189,248,0.08)" stroke-width="2">
+          <line x1="120" y1="0" x2="120" y2="1280"/><line x1="240" y1="0" x2="240" y2="1280"/><line x1="360" y1="0" x2="360" y2="1280"/><line x1="480" y1="0" x2="480" y2="1280"/><line x1="600" y1="0" x2="600" y2="1280"/>
+          <line x1="0" y1="260" x2="720" y2="260"/><line x1="0" y1="420" x2="720" y2="420"/><line x1="0" y1="580" x2="720" y2="580"/>
+        </g>
+        <circle cx="360" cy="595" r="245" fill="none" stroke="rgba(251,191,36,0.12)" stroke-width="3" stroke-dasharray="12 10"/>
+      </svg>
+      <div id="badge" data-layout-ignore>CHRIS VOSS · EX-FBI</div>
+      <div id="ttl" data-layout-ignore>Las 3 voces en negociación</div>
+      <div id="m1" class="card" data-layout-ignore><span class="nm">1. Voz directa</span><span class="tg">AUTORIDAD</span></div>
+      <div id="m2" class="card" data-layout-ignore><span class="nm">2. Voz juguetona</span><span class="tg">CALIDEZ</span></div>
+      <div id="m3" class="card" data-layout-ignore><span class="nm">3. Locutor nocturno ★</span><span class="tg" style="color:#fde68a;">DESARMA</span></div>
+      <div id="vig" data-layout-ignore></div>
+    </div><script>
+      const tl=gsap.timeline({paused:true});
+      tl.fromTo("#m1",{x:-60,opacity:0},{x:0,opacity:0.62,duration:0.45,ease:"expo.out"},0.5);
+      tl.fromTo("#m2",{x:60,opacity:0},{x:0,opacity:0.62,duration:0.45,ease:"expo.out",immediateRender:false},1.6);
+      tl.fromTo("#m3",{scale:0.78,opacity:0},{scale:1.03,opacity:1,duration:0.55,ease:"back.out(1.6)",immediateRender:false},3.4);
+      window.__timelines["v02"]=tl;tl.seek(0);
+    </script></template>

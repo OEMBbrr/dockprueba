@@ -1,0 +1,28 @@
+<template><style>
+      #root{position:absolute;inset:0;overflow:hidden;background:radial-gradient(circle at 50% 24%,#fffaf0,#eee7d7 72%,#e0d4bc 100%);font-family:"Outfit",sans-serif;color:#112324;}
+      #yrw{position:absolute;left:0;right:0;top:68px;display:flex;justify-content:center;z-index:8;}
+      #yr{padding:9px 24px;border-radius:999px;background:linear-gradient(180deg,#0f766e,#064e3b);border:2.5px solid #34d399;font-family:"JetBrains Mono",monospace;font-size:19px;font-weight:900;color:#ecfdf5;letter-spacing:0.1em;box-shadow:0 6px 0 #022c22;}
+      #ttl{position:absolute;left:40px;right:40px;top:138px;text-align:center;font-size:40px;font-weight:900;line-height:1.08;color:#0f2424;text-shadow:0 2px 0 #fff;z-index:8;}
+      .row{position:absolute;left:48px;right:48px;padding:24px 26px;border-radius:24px;display:flex;align-items:center;gap:18px;font-size:25px;font-weight:900;opacity:0;z-index:6;}
+      #r1{top:260px;background:linear-gradient(155deg,#fff1f2,#fecdd3);border:3.5px solid #f43f5e;color:#881337;box-shadow:0 10px 0 #9f1239,0 22px 38px rgba(159,18,57,0.18);}
+      #r2{top:424px;background:linear-gradient(155deg,#ecfdf5,#a7f3d0);border:3.5px solid #10b981;color:#064e3b;box-shadow:0 10px 0 #047857,0 22px 38px rgba(4,120,87,0.2);}
+      #tipw{position:absolute;left:0;right:0;top:594px;display:flex;justify-content:center;z-index:8;}
+      #tip{padding:12px 28px;border-radius:999px;background:#0f2424;border:2.5px solid #34d399;color:#6ee7b7;font-family:"JetBrains Mono",monospace;font-size:20px;font-weight:900;white-space:nowrap;box-shadow:0 6px 0 #051212;opacity:0;}
+    </style><div id="root" data-composition-id="m02" data-width="720" data-height="1280">
+      <svg viewBox="0 0 720 1280" width="720" height="1280" style="position:absolute;inset:0;z-index:1;" data-layout-ignore>
+        <defs><pattern id="m2-dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="14" cy="14" r="1.8" fill="#0f766e" opacity="0.12"/></pattern></defs>
+        <rect width="720" height="1280" fill="url(#m2-dots)"/>
+        <rect x="0" y="960" width="720" height="320" fill="rgba(15,118,110,0.08)"/>
+      </svg>
+      <div id="yrw" data-layout-ignore><div id="yr">CHRIS VOSS · MIRRORING</div></div>
+      <div id="ttl" data-layout-ignore>No es imitar como loro</div>
+      <div id="r1" class="row" data-layout-ignore><img src="assets/stickers/cross.png" width="56" height="56" alt=""/><span>Repetir todo con tono plano</span></div>
+      <div id="r2" class="row" data-layout-ignore><img src="assets/stickers/check.png" width="56" height="56" alt=""/><span>Devolver 1–3 palabras con curiosidad</span></div>
+      <div id="tipw" data-layout-ignore><div id="tip">TONO SUAVE · SIN JUZGAR</div></div>
+    </div><script>
+      const tl=gsap.timeline({paused:true});
+      tl.fromTo("#r1",{x:-64,opacity:0},{x:0,opacity:1,duration:0.45,ease:"back.out(1.4)",immediateRender:false},0.5);
+      tl.fromTo("#r2",{x:64,opacity:0},{x:0,opacity:1,duration:0.5,ease:"back.out(1.4)",immediateRender:false},2.2);
+      tl.fromTo("#tip",{scale:0.75,opacity:0},{scale:1,opacity:1,duration:0.45,ease:"back.out(1.6)",immediateRender:false},4.9);
+      window.__timelines["m02"]=tl;tl.seek(0);
+    </script></template>

@@ -1,0 +1,56 @@
+{
+  "titulo": "La voz de locutor nocturno del FBI",
+  "formato": "9:16",
+  "fps": 24,
+  "escenas": [
+    {
+      "id": "e01",
+      "personaje": "narrador",
+      "acto": "s01",
+      "palabras_clave": ["frecuencia", "calma", "bajas"],
+      "locucion": "Dos personas dicen exactamente el mismo hola. Con una sientes nervios; con la otra bajas la guardia al instante. No cambia el texto: cambia la frecuencia de la voz."
+    },
+    {
+      "id": "e02",
+      "personaje": "narrador",
+      "acto": "s01",
+      "palabras_clave": ["Voss", "FBI", "nocturno"],
+      "locucion": "Chris Voss, ex negociador principal de rehenes del FBI, comprobó que en momentos tensos una sola voz desarma defensas: la voz de locutor de radio nocturno."
+    },
+    {
+      "id": "e03",
+      "personaje": "narrador",
+      "acto": "s02",
+      "palabras_clave": ["lenta", "grave", "seguro"],
+      "locucion": "Cuando hablas lento, grave y con final hacia abajo, el sistema nervioso del otro recibe una señal física de seguridad. No suena a ataque ni a prisa."
+    },
+    {
+      "id": "e04",
+      "personaje": "diego",
+      "acto": "s02",
+      "palabras_clave": ["rápido", "agudo"],
+      "locucion": "Hola qué tal oye pensé que podíamos ir a comer ahora mismo si quieres o mañana dime tú rapidito."
+    },
+    {
+      "id": "e05",
+      "personaje": "mateo",
+      "acto": "s02",
+      "palabras_clave": ["gusto", "noche"],
+      "locucion": "Hola… qué gusto verte esta noche."
+    },
+    {
+      "id": "e06",
+      "personaje": "narrador",
+      "acto": "s03",
+      "palabras_clave": ["ritmo", "bajada", "pausa"],
+      "locucion": "Son tres ajustes mínimos. Primero: baja un poco el ritmo. Segundo: cierra la frase en bajada, nunca como pregunta nerviosa. Tercero: regala dos segundos de pausa."
+    },
+    {
+      "id": "e07",
+      "personaje": "narrador",
+      "acto": "s03",
+      "palabras_clave": ["prueba", "próximo"],
+      "locucion": "Haz la prueba hoy mismo en tres segundos: lee tu próximo hola despacio, relajando la garganta, y deja que la última sílaba caiga suave."
+    }
+  ]
+}

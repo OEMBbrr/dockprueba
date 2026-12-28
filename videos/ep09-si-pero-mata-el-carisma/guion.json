@@ -1,0 +1,89 @@
+{
+  "titulo": "Por qué 'Sí, pero…' mata el carisma",
+  "formato": "9:16",
+  "fps": 24,
+  "escenas": [
+    {
+      "id": "e01",
+      "personaje": "narrador",
+      "acto": "s01",
+      "palabras_clave": [
+        "pero",
+        "chispa"
+      ],
+      "locucion": "Dos palabras de todos los días pueden enfriar en seco una charla increíble: sí, pero. Parecen educadas… pero funcionan igual que un portazo."
+    },
+    {
+      "id": "e02",
+      "personaje": "narrador",
+      "acto": "s01",
+      "palabras_clave": [
+        "Johnstone",
+        "aceptar",
+        "construir"
+      ],
+      "locucion": "Keith Johnstone, pionero del teatro de improvisación, enseñó una ley simple: una buena escena vive cuando aceptas la oferta del otro y construyes encima."
+    },
+    {
+      "id": "e03",
+      "personaje": "diego",
+      "acto": "s02",
+      "palabras_clave": [
+        "No",
+        "raro"
+      ],
+      "locucion": "No, eso suena raro, mejor vamos a lo seguro de siempre."
+    },
+    {
+      "id": "e04",
+      "personaje": "diego",
+      "acto": "s02",
+      "palabras_clave": [
+        "pero",
+        "lejos"
+      ],
+      "locucion": "Sí, pero ese sitio queda demasiado lejos y hoy hace frío."
+    },
+    {
+      "id": "e05",
+      "personaje": "narrador",
+      "acto": "s02",
+      "palabras_clave": [
+        "borra",
+        "excusa"
+      ],
+      "locucion": "Fíjate en la trampa: todo lo que va antes del pero se borra de la mente. Le estás diciendo que su idea no vale el riesgo."
+    },
+    {
+      "id": "e06",
+      "personaje": "mateo",
+      "acto": "s03",
+      "palabras_clave": [
+        "además",
+        "mirador"
+      ],
+      "locucion": "Sí, y además sé de un mirador cerquita con chocolate caliente para el frío."
+    },
+    {
+      "id": "e07",
+      "personaje": "sofia",
+      "acto": "s03",
+      "palabras_clave": [
+        "cámara",
+        "hecho"
+      ],
+      "locucion": "Y yo llevo la cámara para esa foto… trato hecho."
+    },
+    {
+      "id": "e08",
+      "personaje": "narrador",
+      "acto": "s03",
+      "palabras_clave": [
+        "pero",
+        "y",
+        "plan"
+      ],
+      "locucion": "Cambió una sola palabra. Dijo pero por y, y así convirtió un freno en un plan."
+    }
+  ]
+}

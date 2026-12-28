@@ -1,0 +1,46 @@
+<template><style>
+      #root{position:absolute;inset:0;overflow:hidden;background:#1e1326;font-family:"Outfit",sans-serif;color:#fef3c7;}
+      #badgew{position:absolute;left:0;right:0;top:72px;display:flex;justify-content:center;z-index:9;}
+      #badge{padding:10px 28px;border-radius:999px;background:linear-gradient(180deg,#b45309,#78350f);border:2.5px solid #fbbf24;font-family:"JetBrains Mono",monospace;font-size:21px;font-weight:900;color:#fef3c7;box-shadow:0 6px 0 #451a03;opacity:0;}
+      #flash{position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none;z-index:12;}
+      #vig{position:absolute;inset:0;box-shadow:inset 0 0 130px rgba(0,0,0,0.52);pointer-events:none;z-index:9;}
+    </style><div id="root" data-composition-id="i07" data-width="720" data-height="1280">
+      <div id="badgew" data-layout-ignore><div id="badge">ESCENA ABIERTA ★</div></div>
+      <!-- Dúo en escenario iluminado por puente dorado completo -->
+      <svg viewBox="0 0 720 1280" width="720" height="1280" style="position:absolute;inset:0;z-index:2;" data-layout-ignore>
+        <defs>
+          <radialGradient id="i7-g" cx="50%" cy="46%" r="58%"><stop offset="0%" stop-color="#fde68a" stop-opacity="0.42"/><stop offset="100%" stop-color="#1e1326" stop-opacity="0"/></radialGradient>
+          <linearGradient id="i7-c" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#3b0808"/><stop offset="50%" stop-color="#7f1d1d"/><stop offset="100%" stop-color="#3b0808"/></linearGradient>
+        </defs>
+        <rect width="720" height="908" fill="#241630"/>
+        <rect width="720" height="908" fill="url(#i7-g)"/>
+        <rect x="0" y="0" width="64" height="1280" fill="url(#i7-c)"/><rect x="656" y="0" width="64" height="1280" fill="url(#i7-c)"/>
+        <rect x="118" y="445" width="484" height="28" rx="10" fill="#fbbf24" stroke="#fef3c7" stroke-width="3" opacity="0.92"/>
+        <rect x="0" y="908" width="720" height="372" fill="#2d1a0e"/>
+        <line x1="0" y1="908" x2="720" y2="908" stroke="#fbbf24" stroke-width="5"/>
+        <g id="footlights">
+          <circle cx="95" cy="908" r="10" fill="#fde68a"/><circle cx="195" cy="908" r="10" fill="#fbbf24"/>
+          <circle cx="305" cy="908" r="10" fill="#fde68a"/><circle cx="415" cy="908" r="10" fill="#fbbf24"/>
+          <circle cx="525" cy="908" r="10" fill="#fde68a"/><circle cx="625" cy="908" r="10" fill="#fbbf24"/>
+        </g>
+        <ellipse cx="205" cy="912" rx="74" ry="13" fill="rgba(0,0,0,0.52)"/>
+        <ellipse cx="515" cy="912" rx="74" ry="13" fill="rgba(0,0,0,0.52)"/>
+      </svg>
+      <svg id="i7s" viewBox="0 0 720 1280" width="720" height="1280" style="position:absolute;inset:0;z-index:5;"></svg>
+      <div id="flash" data-layout-ignore></div>
+      <div id="vig" data-layout-ignore></div>
+    </div><script>
+      const R=window.Rig;
+      document.getElementById("i7s").innerHTML=
+        R.svgCharacter("i7m","mateo",{x:205,y:818,facing:1,scale:1.0,costume:"theater_m"})+
+        R.svgCharacter("i7sf","sofia",{x:515,y:818,facing:-1,scale:1.0,costume:"theater_s"});
+      const tl=gsap.timeline({paused:true});
+      R.setMood(tl,"i7m",0.05,"laughing");R.setMood(tl,"i7sf",0.05,"laughing");
+      R.addBreath(tl,"i7m",0,5.0,2.8,0.016);R.addBreath(tl,"i7sf",0,5.0,2.8,0.016);
+      R.addBlinks(tl,"i7m",[1.4,3.0]);R.addBlinks(tl,"i7sf",[1.0,2.6]);
+      R.addLipSync(tl,"i7sf",[{"text": "Y", "start": 42.66, "end": 42.68}, {"text": "yo", "start": 42.68, "end": 42.84}, {"text": "llevo", "start": 42.84, "end": 43.24}, {"text": "la", "start": 43.24, "end": 43.4}, {"text": "cámara", "start": 43.4, "end": 43.88}, {"text": "para", "start": 43.88, "end": 44.2}, {"text": "esa", "start": 44.2, "end": 44.44}, {"text": "foto…", "start": 44.44, "end": 45.04}, {"text": "trato", "start": 45.04, "end": 45.32}, {"text": "hecho.", "start": 45.32, "end": 45.8}],42.660,"smile");
+      tl.fromTo("#badge",{scale:0.7,opacity:0},{scale:1,opacity:1,duration:0.42,ease:"back.out(1.6)",immediateRender:false},0.4);
+      // Destello suave de cámara cuando Sofía dice "foto…" (~1.9s)
+      tl.fromTo("#flash",{opacity:0.55},{opacity:0,duration:0.32,ease:"power2.out",immediateRender:false},1.95);
+      window.__timelines["i07"]=tl;tl.seek(0);
+    </script></template>

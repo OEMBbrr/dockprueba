@@ -16,6 +16,11 @@ on:
           - ep03-efecto-ben-franklin-libro-prestado
           - ep04-las-36-preguntas-de-aron
           - ep05-efecto-zeigarnik-casi-algo
+          - ep06-la-voz-de-locutor-nocturno-fbi
+          - ep07-espejo-verbal-tres-palabras
+          - ep08-la-quimica-de-una-buena-historia
+          - ep09-si-pero-mata-el-carisma
+          - ep10-ley-pico-final-kahneman
       resolution:
         description: "Resolución vertical"
         required: true
