@@ -1,0 +1,21 @@
+<template><style>
+      #root{position:absolute;inset:0;overflow:hidden;background:radial-gradient(circle at 50% 25%,#1e1b4b,#090b16 78%);font-family:"Outfit",sans-serif;color:#f8fafc;}
+      #hdr{position:absolute;left:48px;right:48px;top:92px;text-align:center;font-size:38px;font-weight:900;}
+      #hdr em{font-family:"Playfair Display",serif;font-style:italic;color:#f472b6;}
+      #bars{position:absolute;left:64px;right:64px;top:240px;height:440px;display:flex;align-items:flex-end;justify-content:space-around;border-bottom:4px solid rgba(255,255,255,0.25);padding-bottom:12px;}
+      .bw{display:flex;flex-direction:column;align-items:center;gap:10px;width:130px;}
+      .br{width:92px;border-radius:16px 16px 6px 6px;transform-origin:bottom center;}
+      .bl{font-size:18px;font-weight:800;text-align:center;}
+    </style><div id="root" data-composition-id="p06" data-width="720" data-height="1280">
+      <div id="hdr" data-layout-ignore>Agrado según el <em>error</em></div>
+      <div id="bars" data-layout-ignore>
+        <div class="bw"><div id="r1" class="br" style="height:240px;background:#64748b;"></div><div class="bl">92%<br/>limpio</div></div>
+        <div class="bw"><img src="assets/stickers/spark.png" width="44" height="44" alt="" style="display:block;width:44px;height:44px;object-fit:contain;filter:drop-shadow(0 12px 24px rgba(0,0,0,0.46));"/><div id="r2" class="br" style="height:345px;background:linear-gradient(180deg,#f472b6,#fbbf24);"></div><div class="bl" style="color:#fde68a;">92%<br/>+ café ▲</div></div>
+        <div class="bw"><div id="r3" class="br" style="height:175px;background:#475569;"></div><div class="bl">30%<br/>limpio</div></div>
+        <div class="bw"><div id="r4" class="br" style="height:92px;background:#ef4444;"></div><div class="bl" style="color:#fca5a5;">30%<br/>+ café ▼</div></div>
+      </div>
+    </div><script>
+      const tl=gsap.timeline({paused:true});
+      ["#r1","#r2","#r3","#r4"].forEach((s,i)=>tl.fromTo(s,{scaleY:0},{scaleY:1,duration:0.8,ease:"expo.out"},0.2+i*0.55));
+      window.__timelines["p06"]=tl;tl.seek(0);
+    </script></template>

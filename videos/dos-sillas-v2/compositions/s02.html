@@ -1,0 +1,34 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: radial-gradient(circle at 50% 42%, #2b1d14 0%, #0b0c10 76%); font-family: "Outfit", sans-serif; color: #f7efe6; }
+    #s2-stage { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 42px; padding-bottom: 180px; }
+    #s2-orbs { display: flex; align-items: center; gap: 34px; }
+    #s2-pill { padding: 14px 36px; border-radius: 999px; border: 2px solid #fbbf24; background: rgba(251,191,36,0.1); font-size: 40px; font-weight: 800; letter-spacing: -0.02em; white-space: nowrap; }
+    #s2-pill em { font-family: "Playfair Display", serif; font-style: italic; color: #fbbf24; font-weight: 700; }
+    #s2-vs { width: 3px; height: 74px; background: rgba(255,255,255,0.28); border-radius: 99px; }
+  </style>
+  <div id="root" data-composition-id="s02" data-width="720" data-height="1280">
+    <div id="s2-stage">
+      <div id="s2-orbs">
+        <div id="s2-ic-l"></div>
+        <div id="s2-vs"></div>
+        <div id="s2-ic-r"></div>
+      </div>
+      <div id="s2-pill">Truco <em>vs</em> Conexión</div>
+    </div>
+  </div>
+  <script>
+    (function () {
+      const R = window.Rig;
+      document.getElementById("s2-ic-l").innerHTML = R.ICONS.mask;
+      document.getElementById("s2-ic-r").innerHTML = R.ICONS.heart;
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#s2-ic-l", { opacity: 0, x: -30, scale: 0.7 }, { opacity: 1, x: 0, scale: 1, duration: 0.42, ease: "back.out(1.5)" }, 0.1);
+      tl.fromTo("#s2-ic-r", { opacity: 0, x: 30, scale: 0.7 }, { opacity: 1, x: 0, scale: 1, duration: 0.42, ease: "back.out(1.5)" }, 0.35);
+      tl.fromTo("#s2-pill", { opacity: 0, scaleX: 0.2 }, { opacity: 1, scaleX: 1, duration: 0.55, ease: "expo.out" }, 0.65);
+      tl.to("#s2-stage", { opacity: 0, scale: 1.06, duration: 0.26, ease: "power3.in" }, 3.66);
+      window.__timelines["s02"] = tl;
+      tl.seek(0);
+    })();
+  </script>
+</template>

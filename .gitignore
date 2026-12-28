@@ -1,0 +1,16 @@
+# Never commit secrets, third-party references, caches, or heavy temp outputs
+.env
+*.env
+*api_key*
+*secret*
+referencias/
+capturas/
+verify_frames/
+verify_frames_1080p/
+_tts_cache/
+.hyperframes/
+.output_*/
+*.mp4
+*.log
+_whisper_raw.json
+__pycache__/

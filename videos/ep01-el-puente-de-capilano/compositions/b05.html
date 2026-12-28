@@ -1,0 +1,39 @@
+<template><style>
+      #root{position:absolute;inset:0;overflow:hidden;background:#0e1726;font-family:"Outfit",sans-serif;color:#f8fafc;}
+      #q{position:absolute;left:48px;right:48px;top:92px;text-align:center;font-size:38px;font-weight:900;line-height:1.1;}
+      #q em{font-family:"Playfair Display",serif;font-style:italic;color:#fbbf24;}
+      #grid{position:absolute;left:44px;right:44px;top:240px;display:flex;gap:22px;height:470px;}
+      .col{flex:1;border-radius:30px;padding:28px 18px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;text-align:center;}
+      #ca{background:linear-gradient(180deg,#1e293b,#0f172a);border:3px solid #64748b;}
+      #cb{background:linear-gradient(180deg,#4c1d2e,#1e1222);border:3px solid #f43f5e;}
+      .ltr{font-size:84px;font-weight:900;line-height:1;}
+      .dsc{font-size:24px;font-weight:800;line-height:1.2;}
+      #tbar{position:absolute;left:64px;right:64px;top:960px;height:14px;border-radius:99px;background:rgba(255,255,255,0.12);overflow:hidden;}
+      #tfill{height:100%;background:linear-gradient(90deg,#fbbf24,#f43f5e);transform-origin:left center;}
+      #tlbl{position:absolute;left:0;right:0;top:990px;text-align:center;font-size:24px;font-weight:900;color:#111827;letter-spacing:0.06em;}
+      #tlbl span{display:inline-block;padding:10px 26px;border-radius:999px;background:#fbbf24;box-shadow:0 10px 26px rgba(251,191,36,0.35);}
+      #cd{position:absolute;left:50%;top:430px;margin-left:-46px;width:92px;height:92px;border-radius:999px;background:rgba(15,23,42,0.95);border:4px solid #fbbf24;display:flex;align-items:center;justify-content:center;font-family:"JetBrains Mono",monospace;font-size:46px;font-weight:900;color:#fde68a;opacity:0;z-index:9;box-shadow:0 16px 36px rgba(0,0,0,0.55);}
+    </style><div id="root" data-composition-id="b05" data-width="720" data-height="1280">
+      <div id="q" data-layout-ignore>¿Quién volvió a <em>llamarla</em> más?</div>
+      <div id="grid" data-layout-ignore>
+        <div id="ca" class="col"><div class="ltr" style="color:#94a3b8;">A</div><img src="assets/stickers/couch.png" width="96" height="96" alt="" style="display:block;width:96px;height:96px;object-fit:contain;filter:drop-shadow(0 12px 24px rgba(0,0,0,0.48));"/><div class="dsc">Puente bajo<br/>tranquilos</div></div>
+        <div id="cb" class="col"><div class="ltr" style="color:#fda4af;">B</div><img src="assets/stickers/bridge.png" width="96" height="96" alt="" style="display:block;width:96px;height:96px;object-fit:contain;filter:drop-shadow(0 12px 24px rgba(0,0,0,0.48));"/><div class="dsc">Puente alto<br/>nerviosos</div></div>
+      </div>
+      <div id="cd" data-layout-ignore>3</div>
+      <div id="tbar" data-layout-ignore><div id="tfill"></div></div>
+      <div id="tlbl" data-layout-ignore><span>COMENTA: ¿A o B?</span></div>
+    </div><script>
+      const tl=gsap.timeline({paused:true});
+      const cd=document.getElementById("cd");
+      tl.fromTo("#ca",{y:80,opacity:0},{y:0,opacity:1,duration:0.55,ease:"back.out(1.4)"},0.2);
+      tl.fromTo("#cb",{y:80,opacity:0},{y:0,opacity:1,duration:0.55,ease:"back.out(1.4)"},0.7);
+      tl.fromTo("#tlbl",{scale:0.7,opacity:0},{scale:1,opacity:1,duration:0.45,ease:"back.out(1.6)"},1.2);
+      tl.fromTo("#tfill",{scaleX:1},{scaleX:0,duration:10.6,ease:"none"},0.8);
+      // Pausa interactiva de 1.8s antes de revelar B (9.60 - 11.40s)
+      [[9.55,"3"],[10.15,"2"],[10.75,"1"]].forEach(([t,n])=>{
+        tl.set(cd,{textContent:n},t);
+        tl.fromTo("#cd",{scale:1.45,opacity:0},{scale:1,opacity:1,duration:0.28,ease:"back.out(1.8)",immediateRender:false},t);
+        tl.to("#tlbl",{scale:1.08,duration:0.22,yoyo:true,repeat:1,ease:"sine.inOut"},t);
+      });
+      window.__timelines["b05"]=tl;tl.seek(0);
+    </script></template>

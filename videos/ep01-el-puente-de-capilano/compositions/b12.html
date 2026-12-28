@@ -1,0 +1,19 @@
+<template><style>
+      #root{position:absolute;inset:0;overflow:hidden;background:linear-gradient(180deg,#121a35 0%,#4e304e 52%,#ea8b49 92%,#fde68a 100%);font-family:"Outfit",sans-serif;color:#f8fafc;}
+      #sun{position:absolute;left:50%;top:505px;margin-left:-140px;width:280px;height:280px;border-radius:999px;background:radial-gradient(circle,#fef3c7 0%,#fbbf24 55%,rgba(251,191,36,0) 76%);}
+      #emb{position:absolute;left:50%;top:280px;margin-left:-64px;z-index:6;}
+      #ln{position:absolute;left:56px;right:56px;top:460px;text-align:center;font-size:46px;font-weight:900;line-height:1.12;text-shadow:0 8px 28px rgba(0,0,0,0.45);z-index:6;}
+      #ln em{font-family:"Playfair Display",serif;font-style:italic;color:#fde68a;}
+      #hill{position:absolute;left:0;right:0;top:760px;bottom:0;background:#15121f;border-radius:55% 45% 0 0 / 12% 14% 0 0;}
+    </style><div id="root" data-composition-id="b12" data-width="720" data-height="1280">
+      <div id="sun" data-layout-ignore></div>
+      <div id="emb" data-layout-ignore><img src="assets/stickers/compass.png" width="128" height="128" alt="" style="display:block;width:128px;height:128px;object-fit:contain;filter:drop-shadow(0 12px 24px rgba(0,0,0,0.48));"/></div>
+      <div id="ln" data-layout-ignore>Cambia el escenario.<br/>Cambia la <em>química</em>.</div>
+      <div id="hill" data-layout-ignore></div>
+    </div><script>
+      const tl=gsap.timeline({paused:true});
+      tl.fromTo("#emb",{scale:0.6,opacity:0,y:30},{scale:1,opacity:1,y:0,duration:0.8,ease:"expo.out"},0.2);
+      tl.fromTo("#ln",{opacity:0,y:26},{opacity:1,y:0,duration:0.9,ease:"expo.out"},0.9);
+      tl.to("#sun",{y:-55,scale:1.18,duration:10.5,ease:"sine.inOut"},0);
+      window.__timelines["b12"]=tl;tl.seek(0);
+    </script></template>

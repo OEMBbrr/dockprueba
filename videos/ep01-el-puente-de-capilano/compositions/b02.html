@@ -1,0 +1,16 @@
+<template><style>
+      #root{position:absolute;inset:0;overflow:hidden;background:#0b1220;font-family:"Outfit",sans-serif;color:#f8fafc;}
+      #cam{position:absolute;inset:0;transform-origin:50% 58%;}
+      #lbl{position:absolute;left:50%;top:105px;transform:translateX(-50%);padding:9px 26px;border-radius:999px;background:rgba(9,13,20,0.72);border:2px solid #fbbf24;font-size:24px;font-weight:800;letter-spacing:0.08em;white-space:nowrap;z-index:5;}
+      #cap{position:absolute;left:60px;right:60px;top:172px;text-align:center;font-size:32px;font-weight:800;color:#fde68a;text-shadow:0 8px 24px rgba(0,0,0,0.7);z-index:5;}
+    </style><div id="root" data-composition-id="b02" data-width="720" data-height="1280">
+      <div id="cam"><svg id="b2s" viewBox="0 0 720 1280" width="720" height="1280"></svg></div>
+      <div id="lbl" data-layout-ignore>CAPILANO · CANADÁ · 1974</div>
+      <div id="cap" data-layout-ignore>70 metros sobre el cañón</div>
+    </div><script>
+      document.getElementById("b2s").innerHTML=window.Sets.svgCanyonBridge("b2")+window.Rig.svgCharacter("b2m","mateo",{x:240,y:714,facing:1,scale:0.46});
+      const tl=gsap.timeline({paused:true});
+      tl.fromTo("#cam",{scale:1.0},{scale:1.32,y:-45,duration:12.4,ease:"sine.inOut"},0);
+      for(let i=0;i<6;i++){tl.to("#b2-bridge,#b2m-root",{y:i%2===0?14:-10,rotation:i%2===0?1.8:-1.5,duration:1.1,ease:"sine.inOut",svgOrigin:"360 720"},i*2.1);}
+      window.__timelines["b02"]=tl;tl.seek(0);
+    </script></template>

@@ -1,0 +1,36 @@
+<template><style>
+      #root{position:absolute;inset:0;overflow:hidden;background:radial-gradient(circle at 50% 42%,#281b45,#0b0916 78%);font-family:"Outfit",sans-serif;color:#f8fafc;}
+      #q{position:absolute;left:48px;right:48px;top:96px;text-align:center;font-size:36px;font-weight:900;line-height:1.14;}
+      #wrap{position:absolute;left:50%;top:270px;margin-left:-190px;width:380px;height:220px;}
+      #ndl{position:absolute;left:185px;top:52px;width:10px;height:142px;background:#f8fafc;border-radius:99px;transform-origin:50% 100%;z-index:3;}
+      #cap{position:absolute;left:172px;top:176px;width:36px;height:36px;border-radius:999px;background:#fbbf24;z-index:4;}
+      #labs{position:absolute;left:64px;right:64px;top:525px;display:flex;justify-content:space-between;font-size:26px;font-weight:900;}
+      #cta5{position:absolute;left:50%;top:625px;transform:translateX(-50%);padding:10px 26px;border-radius:999px;background:#fbbf24;color:#111827;font-size:22px;font-weight:900;letter-spacing:0.06em;white-space:nowrap;box-shadow:0 10px 26px rgba(251,191,36,0.35);}
+      #cd5{position:absolute;left:50%;top:705px;margin-left:-36px;width:72px;height:72px;border-radius:999px;background:rgba(15,23,42,0.92);border:4px solid #fbbf24;display:flex;align-items:center;justify-content:center;font-family:"JetBrains Mono",monospace;font-size:38px;font-weight:900;color:#fde68a;opacity:0;}
+    </style><div id="root" data-composition-id="p05" data-width="720" data-height="1280">
+      <div id="q" data-layout-ignore>Al derramar el café el genio…<br/>¿baja o sube su atractivo?</div>
+      <div id="wrap" data-layout-ignore>
+        <svg viewBox="0 0 380 220" width="380" height="220">
+          <path d="M36,194 A154,154 0 0,1 190,40" fill="none" stroke="#ef4444" stroke-width="26" stroke-linecap="round"/>
+          <path d="M190,40 A154,154 0 0,1 344,194" fill="none" stroke="#34d399" stroke-width="26" stroke-linecap="round"/>
+        </svg>
+        <div id="ndl"></div><div id="cap"></div>
+      </div>
+      <div id="labs" data-layout-ignore><span style="color:#f87171;">A · BAJA ▼</span><span style="color:#34d399;">B · SUBE ▲</span></div>
+      <div id="cta5" data-layout-ignore>COMENTA: ¿A o B?</div>
+      <div id="cd5" data-layout-ignore>3</div>
+    </div><script>
+      const tl=gsap.timeline({paused:true});
+      const cd5=document.getElementById("cd5");
+      tl.fromTo("#ndl",{rotation:-70},{rotation:68,duration:2.6,ease:"elastic.out(1,0.5)"},0.5);
+      tl.to("#ndl",{rotation:-45,duration:1.4,ease:"sine.inOut"},3.6);
+      tl.to("#ndl",{rotation:12,duration:1.2,ease:"sine.inOut"},5.4);
+      tl.fromTo("#cta5",{scale:0.7,opacity:0},{scale:1,opacity:1,duration:0.4,ease:"back.out(1.6)"},1.0);
+      // Pausa interactiva de 1.8s antes de revelar B (9.34 - 11.14s)
+      [[9.28,"3"],[9.88,"2"],[10.48,"1"]].forEach(([t,n])=>{
+        tl.set(cd5,{textContent:n},t);
+        tl.fromTo("#cd5",{scale:1.4,opacity:0},{scale:1,opacity:1,duration:0.28,ease:"back.out(1.8)",immediateRender:false},t);
+        tl.to("#cta5",{scale:1.08,duration:0.22,yoyo:true,repeat:1,ease:"sine.inOut"},t);
+      });
+      window.__timelines["p05"]=tl;tl.seek(0);
+    </script></template>

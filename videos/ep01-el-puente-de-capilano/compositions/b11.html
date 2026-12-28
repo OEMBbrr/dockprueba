@@ -1,0 +1,31 @@
+<template><style>
+      #root{position:absolute;inset:0;overflow:hidden;background:#0d0c1c;}
+      #cam{position:absolute;inset:0;transform-origin:50% 62%;}
+      #hrt{position:absolute;left:50%;top:430px;margin-left:-58px;z-index:8;}
+      #sp{position:absolute;right:96px;top:495px;z-index:8;}
+    </style><div id="root" data-composition-id="b11" data-width="720" data-height="1280">
+      <div id="cam"><svg id="b11s" viewBox="0 0 720 1280" width="720" height="1280"></svg></div>
+      <div id="hrt" data-layout-ignore><img src="assets/stickers/heart.png" width="116" height="116" alt="" style="display:block;width:116px;height:116px;object-fit:contain;filter:drop-shadow(0 12px 24px rgba(0,0,0,0.48));"/></div>
+      <div id="sp" data-layout-ignore><img src="assets/stickers/spark.png" width="76" height="76" alt="" style="display:block;width:76px;height:76px;object-fit:contain;filter:drop-shadow(0 12px 24px rgba(0,0,0,0.48));"/></div>
+    </div><script>
+      document.getElementById("b11s").innerHTML=window.Sets.svgNightFairground("b11")+
+        window.Rig.svgCharacter("b11m","mateo",{x:240,y:925,facing:1,scale:1.12})+
+        window.Rig.svgCharacter("b11s2","sofia",{x:480,y:925,facing:-1,scale:1.12});
+      const tl=gsap.timeline({paused:true});
+      const R=window.Rig;
+      R.setMood(tl,"b11m",0.2,"calm");R.setMood(tl,"b11s2",0.2,"engaged");
+      R.addBreath(tl,"b11m",0,19.71,3.1,0.015);R.addBreath(tl,"b11s2",0,19.71,2.8,0.016);
+      R.addBlinks(tl,"b11m",[1.8,5.5,9.8,14.2,17.6]);R.addBlinks(tl,"b11s2",[2.4,6.4,10.6,15.0]);
+      // e13 Sofía habla en la feria (Whisper exacto, offset 108.620s)
+      R.setMood(tl,"b11s2",11.20,"laughing");
+      R.addLipSync(tl,"b11s2",[
+        {"text":"La","start":119.84,"end":120.0},{"text":"verdad","start":120.0,"end":120.72},{"text":"ni","start":120.72,"end":120.85},{"text":"me","start":120.85,"end":121.02},{"text":"di","start":121.02,"end":121.23},{"text":"cuenta","start":121.23,"end":121.72},{"text":"de","start":121.72,"end":121.89},{"text":"cuánto","start":121.89,"end":122.41},{"text":"tiempo","start":122.41,"end":123.11},{"text":"pasó…","start":123.11,"end":123.6},{"text":"salimos","start":123.6,"end":124.16},{"text":"riéndonos","start":124.16,"end":124.97},{"text":"y","start":124.97,"end":125.01},{"text":"con","start":125.01,"end":125.16},{"text":"la","start":125.16,"end":125.28},{"text":"sensación","start":125.28,"end":125.84},{"text":"de","start":125.84,"end":125.95},{"text":"haber","start":125.95,"end":126.2},{"text":"vivido","start":126.2,"end":126.87},{"text":"una","start":126.87,"end":126.91},{"text":"historia.","start":126.91,"end":128.17}
+      ],108.620,"smile");
+      tl.to("#b11s2-arm-front",{rotation:-24,duration:0.48,ease:"back.out(1.4)",svgOrigin:"-14 -130"},12.2);
+      tl.to("#b11s2-arm-front",{rotation:-4,duration:0.55,ease:"sine.inOut",svgOrigin:"-14 -130"},15.6);
+      tl.to("#b11-wheel",{rotation:210,duration:19.71,ease:"none",svgOrigin:"360 430"},0);
+      tl.fromTo("#cam",{scale:1.0},{scale:1.10,y:16,duration:17.5,ease:"sine.inOut"},0.5);
+      tl.fromTo("#hrt",{scale:0.4,opacity:0},{scale:1.12,opacity:1,duration:0.7,ease:"back.out(1.7)"},1.4);
+      tl.fromTo("#sp",{scale:0.3,opacity:0},{scale:1.1,opacity:1,rotation:28,duration:0.6,ease:"back.out(1.6)"},3.0);
+      window.__timelines["b11"]=tl;tl.seek(0);
+    </script></template>

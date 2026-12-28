@@ -1,0 +1,111 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #0c0d12; }
+    
+    .stage-box { position: absolute; inset: 0; width: 720px; height: 1280px; overflow: hidden; }
+    .stage-svg { position: absolute; left: 0; top: 0; width: 720px; height: 1280px; }
+    .gray-world { filter: saturate(0.06) brightness(0.92); }
+    
+    #s1-cafe-left { position: absolute; inset: 0; width: 720px; height: 1280px; overflow: hidden; clip-path: inset(0 50% 0 0); }
+    #s1-cafe-right { position: absolute; inset: 0; width: 720px; height: 1280px; overflow: hidden; clip-path: inset(0 0 0 50%); }
+    #s1-div { position: absolute; left: 0; top: 0; width: 4px; height: 1280px; margin-left: -2px; background: linear-gradient(180deg, #94a3b8, #fbbf24); z-index: 6; }
+    #s1-clones-scene { position: absolute; inset: 0; width: 720px; height: 1280px; background: radial-gradient(circle at 50% 38%, #222938 0%, #0d1017 68%, #07090d 100%); opacity: 0; z-index: 7; overflow: hidden; }
+    #s1-cl-floor { position: absolute; left: 0; right: 0; top: 618px; bottom: 0; background: rgba(255,255,255,0.025); border-top: 2px solid rgba(148,163,184,0.16); }
+    .s1-cl-card { position: absolute; width: 124px; height: 170px; display: flex; flex-direction: column; align-items: center; }
+    .s1-cl-img { width: 112px; height: 112px; border-radius: 999px; border: 3px solid rgba(148,163,184,0.5); background: #334155; box-shadow: 0 14px 28px rgba(0,0,0,0.48); filter: grayscale(0.75); }
+    .s1-cl-memo { width: 54px; height: 54px; margin-top: -18px; object-fit: contain; filter: drop-shadow(0 8px 14px rgba(0,0,0,0.5)); }
+    .s1-cl-shadow { width: 78px; height: 12px; border-radius: 999px; background: rgba(0,0,0,0.45); margin-top: 8px; }
+    #s1-hero-solo { position: absolute; inset: 0; width: 720px; height: 1280px; background: radial-gradient(circle at 50% 42%, #4a2a18 0%, #160e0a 72%); opacity: 0; z-index: 8; overflow: hidden; }
+    #s1-badge-x { position: absolute; left: 314px; top: 675px; z-index: 9; opacity: 0; }
+    #s1-beam-spot { position: absolute; left: 140px; top: 0; width: 440px; height: 1280px; background: linear-gradient(180deg, rgba(251,191,36,0.28) 0%, rgba(251,191,36,0) 85%); clip-path: polygon(38% 0, 62% 0, 100% 100%, 0 100%); pointer-events: none; }
+  </style>
+  <div id="root" data-composition-id="s01" data-width="720" data-height="1280">
+    <div id="s1-cafe-left" class="gray-world"><svg id="s1-svg-c" class="stage-svg" viewBox="0 0 720 1280"></svg></div>
+    <div id="s1-cafe-right"><svg id="s1-svg-w" class="stage-svg" viewBox="0 0 720 1280"></svg></div>
+    <div id="s1-div" data-layout-ignore></div>
+
+    <div id="s1-clones-scene">
+      <div id="s1-cl-floor" data-layout-ignore></div>
+      <div id="s1-cl-0" class="s1-cl-card" style="left:26px;top:470px;"><img class="s1-cl-img" src="assets/stickers/clone_0.svg" width="112" height="112" alt="" /><img class="s1-cl-memo" src="assets/stickers/memo.png" width="54" height="54" alt="" /><div class="s1-cl-shadow"></div></div><div id="s1-cl-1" class="s1-cl-card" style="left:162px;top:418px;"><img class="s1-cl-img" src="assets/stickers/clone_1.svg" width="112" height="112" alt="" /><img class="s1-cl-memo" src="assets/stickers/memo.png" width="54" height="54" alt="" /><div class="s1-cl-shadow"></div></div><div id="s1-cl-2" class="s1-cl-card" style="left:298px;top:470px;"><img class="s1-cl-img" src="assets/stickers/clone_2.svg" width="112" height="112" alt="" /><img class="s1-cl-memo" src="assets/stickers/memo.png" width="54" height="54" alt="" /><div class="s1-cl-shadow"></div></div><div id="s1-cl-3" class="s1-cl-card" style="left:434px;top:418px;"><img class="s1-cl-img" src="assets/stickers/clone_3.svg" width="112" height="112" alt="" /><img class="s1-cl-memo" src="assets/stickers/memo.png" width="54" height="54" alt="" /><div class="s1-cl-shadow"></div></div><div id="s1-cl-4" class="s1-cl-card" style="left:570px;top:470px;"><img class="s1-cl-img" src="assets/stickers/clone_4.svg" width="112" height="112" alt="" /><img class="s1-cl-memo" src="assets/stickers/memo.png" width="54" height="54" alt="" /><div class="s1-cl-shadow"></div></div>
+      <div id="s1-badge-x" data-layout-ignore></div>
+    </div>
+
+    <div id="s1-hero-solo">
+      <div id="s1-beam-spot" data-layout-ignore></div>
+      <svg id="s1-svg-solo" class="stage-svg" viewBox="0 0 720 1280"></svg>
+    </div>
+  </div>
+  <script>
+    (function () {
+      const R = window.Rig;
+      document.getElementById("s1-svg-c").innerHTML =
+        R.svgCafeSceneV("s1c", "cold", { floorY: 1006 }) +
+        R.svgCharacter("s1-diego", "diego", { x: 185, y: 910, facing: 1, scale: 0.96, prop: "card" }) +
+        R.svgTableAndPropsV("s1c", "cold", { floorY: 1006, book: true, phone: true });
+
+      document.getElementById("s1-svg-w").innerHTML =
+        R.svgCafeSceneV("s1w", "warm", { floorY: 1006 }) +
+        R.svgCharacter("s1-mateo", "mateo", { x: 535, y: 910, facing: -1, scale: 0.96 }) +
+        R.svgTableAndPropsV("s1w", "warm", { floorY: 1006, book: true });
+
+      document.getElementById("s1-svg-solo").innerHTML =
+        R.svgCafeSceneV("s1s", "warm", { floorY: 1006 }) +
+        R.svgCharacter("s1-mateo-s", "mateo", { x: 240, y: 910, facing: 1, scale: 0.97 }) +
+        R.svgCharacter("s1-sofia-s", "sofia", { x: 480, y: 910, facing: -1, scale: 0.97 }) +
+        R.svgTableAndPropsV("s1s", "warm", { floorY: 1006, book: true });
+
+      document.getElementById("s1-badge-x").innerHTML = R.ICONS.cross;
+
+      const tl = gsap.timeline({ paused: true });
+      R.addBreath(tl, "s1-diego", 0, 10.53, 1.8, 0.02);
+      R.addBreath(tl, "s1-mateo", 0, 10.53, 3.1, 0.015);
+      R.addBreath(tl, "s1-mateo-s", 16.699, 17.75, 3.0, 0.016);
+      R.addBreath(tl, "s1-sofia-s", 16.699, 17.75, 2.8, 0.016);
+      R.addBlinks(tl, "s1-diego", [1.2, 4.0, 7.2]);
+      R.addBlinks(tl, "s1-mateo", [2.0, 5.6, 8.8]);
+      R.addBlinks(tl, "s1-mateo-s", [17.699, 19.899]);
+      R.addSteam(tl, "s1c", 0, 10.53, 1.2);
+      R.addSteam(tl, "s1w", 0, 10.53, 2.1);
+      R.addSteam(tl, "s1s", 16.699, 17.75, 2.1);
+      R.addRain(tl, "s1c", 0, 10.53);
+      R.addMotes(tl, "s1w", 0, 10.53);
+      R.addMotes(tl, "s1s", 16.699, 17.75);
+      R.setMood(tl, "s1-diego", 0.1, "cocky");
+      R.setMood(tl, "s1-mateo", 0.1, "calm");
+      R.setMood(tl, "s1-mateo-s", 16.549, "calm");
+      R.setMood(tl, "s1-sofia-s", 16.549, "laughing");
+
+      // Split screen real: Diego (gris, izq) vs Mateo (cálido, der) — ambos hombres visibles desde el frame 0!
+      tl.set("#s1-div", { x: 360 }, 0.0);
+      tl.set("#s1-cafe-left", { clipPath: "inset(0 50% 0 0)" }, 0.0);
+      tl.set("#s1-cafe-right", { clipPath: "inset(0 0 0 50%)" }, 0.0);
+      // Pulso sutil del divisor hacia ambos lados sin ocultar jamás a ninguno de los dos.
+      tl.to("#s1-div", { x: 410, duration: 1.6, ease: "sine.inOut" }, 3.4);
+      tl.to("#s1-cafe-left", { clipPath: "inset(0 43% 0 0)", duration: 1.6, ease: "sine.inOut" }, 3.4);
+      tl.to("#s1-cafe-right", { clipPath: "inset(0 0 0 57%)", duration: 1.6, ease: "sine.inOut" }, 3.4);
+      tl.to("#s1-div", { x: 310, duration: 1.8, ease: "sine.inOut" }, 5.4);
+      tl.to("#s1-cafe-left", { clipPath: "inset(0 57% 0 0)", duration: 1.8, ease: "sine.inOut" }, 5.4);
+      tl.to("#s1-cafe-right", { clipPath: "inset(0 0 0 43%)", duration: 1.8, ease: "sine.inOut" }, 5.4);
+      tl.to("#s1-div", { x: 360, duration: 1.2, ease: "power2.out" }, 7.6);
+      tl.to("#s1-cafe-left", { clipPath: "inset(0 50% 0 0)", duration: 1.2, ease: "power2.out" }, 7.6);
+      tl.to("#s1-cafe-right", { clipPath: "inset(0 0 0 50%)", duration: 1.2, ease: "power2.out" }, 7.6);
+
+      // Corte limpio a los 5 clones Open Peeps (sin frames vacíos ni fantasmas!)
+      tl.set("#s1-clones-scene", { opacity: 1 }, 10.53);
+      for (let i = 0; i < 5; i++) {
+        tl.fromTo(`#s1-cl-${i}`, { y: 24, opacity: 1, scale: 0.9 }, { y: 0, opacity: 1, scale: 1, duration: 0.34, ease: "back.out(1.4)" }, 10.53 + i * 0.05);
+        tl.to(`#s1-cl-${i}`, { y: i % 2 === 0 ? -8 : 8, duration: 1.1, ease: "sine.inOut" }, 11.2 + i * 0.12);
+        tl.to(`#s1-cl-${i}`, { y: 0, duration: 1.1, ease: "sine.inOut" }, 12.3 + i * 0.12);
+      }
+      tl.to("#s1-cl-2", { y: 38, duration: 0.65, ease: "power2.inOut" }, 11.73);
+      tl.fromTo("#s1-badge-x", { opacity: 0, scale: 1.5 }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(1.7)", immediateRender: false }, 12.15);
+
+      // Corte seco (sin crossfade fantasma!) a Mateo + Sofía bajo foco dorado.
+      tl.set("#s1-clones-scene", { opacity: 0 }, 16.549);
+      tl.set("#s1-hero-solo", { opacity: 1 }, 16.549);
+      tl.fromTo("#s1-hero-solo", { scale: 1.05 }, { scale: 1, duration: 0.45, ease: "expo.out", immediateRender: false }, 16.549);
+      window.__timelines["s01"] = tl;
+      tl.seek(0);
+    })();
+  </script>
+</template>

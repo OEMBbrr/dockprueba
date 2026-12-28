@@ -1,0 +1,95 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #090b10; }
+    
+    .stage-box { position: absolute; inset: 0; width: 720px; height: 1280px; overflow: hidden; }
+    .stage-svg { position: absolute; left: 0; top: 0; width: 720px; height: 1280px; }
+    .gray-world { filter: saturate(0.06) brightness(0.92); }
+    
+    #r4-step { position: absolute; left: 36px; top: 56px; width: 52px; height: 52px; border-radius: 999px; background: linear-gradient(135deg, #fde68a, #d97706); color: #1c120d; font-family: "Outfit", sans-serif; font-size: 28px; font-weight: 800; display: flex; align-items: center; justify-content: center; z-index: 12; }
+    .r4-q { position: absolute; z-index: 8; opacity: 0; }
+    #r4-q1 { left: 100px; top: 340px; }
+    #r4-q2 { left: 205px; top: 270px; }
+    #r4-q3 { left: 68px; top: 430px; }
+    /* Chips flotantes discretos junto a Mateo y Sofía (reemplazan el teléfono gigante vacío) */
+    .r4-chip { position: absolute; z-index: 11; opacity: 0; display: flex; align-items: center; gap: 10px; padding: 10px 18px; border-radius: 999px; background: rgba(15, 23, 42, 0.86); box-shadow: 0 14px 30px rgba(0,0,0,0.48); font-family: "Outfit", sans-serif; font-size: 22px; font-weight: 800; color: #fef3c7; }
+    #r4-chip-m { left: 42px; top: 415px; border: 2px solid #fbbf24; }
+    #r4-chip-s { right: 42px; top: 415px; border: 2px solid #34d399; color: #d1fae5; }
+    #r4-warm { opacity: 0; z-index: 10; }
+    #r4-toast { position: absolute; left: 326px; top: 270px; z-index: 11; opacity: 0; }
+  </style>
+  <div id="root" data-composition-id="s06" data-width="720" data-height="1280">
+    <div id="r4-cold" class="stage-box gray-world"><svg id="r4-svg-c" class="stage-svg" viewBox="0 0 720 1280"></svg></div>
+    <div id="r4-q1" class="r4-q" data-layout-ignore></div>
+    <div id="r4-q2" class="r4-q" data-layout-ignore></div>
+    <div id="r4-q3" class="r4-q" data-layout-ignore></div>
+
+    <div id="r4-warm" class="stage-box"><svg id="r4-svg-w" class="stage-svg" viewBox="0 0 720 1280"></svg></div>
+    <div id="r4-chip-m" class="r4-chip" data-layout-ignore><div id="r4-m-cal"></div><div id="r4-m-clk"></div><span>JUE · 6 PM</span></div>
+    <div id="r4-chip-s" class="r4-chip" data-layout-ignore><div id="r4-s-bk"></div><div id="r4-s-hrt"></div><span>OTRO LIBRO</span></div>
+    <div id="r4-toast" data-layout-ignore></div>
+    <div id="r4-step">4</div>
+  </div>
+  <script>
+    (function () {
+      const R = window.Rig;
+      document.getElementById("r4-svg-c").innerHTML =
+        R.svgCafeSceneV("s6c", "cold", { floorY: 1006 }) +
+        R.svgCharacter("s6-diego", "diego", { x: 185, y: 910, facing: 1, scale: 0.94, prop: "phone" }) +
+        R.svgCharacter("s6-sofia-c", "sofia", { x: 535, y: 910, facing: -1, scale: 0.94 }) +
+        R.svgTableAndPropsV("s6c", "cold", { floorY: 1006, book: true });
+
+      document.getElementById("r4-svg-w").innerHTML =
+        R.svgCafeSceneV("s6w", "warm", { floorY: 1006 }) +
+        R.svgCharacter("s6-mateo", "mateo", { x: 185, y: 910, facing: 1, scale: 0.94, prop: "cup" }) +
+        R.svgCharacter("s6-sofia-w", "sofia", { x: 535, y: 910, facing: -1, scale: 0.94, prop: "cup" }) +
+        R.svgTableAndPropsV("s6w", "warm", { floorY: 1006, book: true });
+
+      ["r4-q1", "r4-q2", "r4-q3"].forEach((id) => (document.getElementById(id).innerHTML = R.ICONS.helpIcon));
+      document.getElementById("r4-m-cal").innerHTML = R.ICONS.calIcon;
+      document.getElementById("r4-m-clk").innerHTML = R.ICONS.clock6;
+      document.getElementById("r4-s-bk").innerHTML = R.ICONS.bookIcon;
+      document.getElementById("r4-s-hrt").innerHTML = R.ICONS.heart;
+      document.getElementById("r4-toast").innerHTML = R.ICONS.heart;
+
+      const tl = gsap.timeline({ paused: true });
+      R.addBreath(tl, "s6-diego", 0, 9.285, 1.5, 0.022);
+      R.addBreath(tl, "s6-mateo", 9.285, 18.78, 3.1, 0.015);
+      R.addBreath(tl, "s6-sofia-w", 9.285, 18.78, 2.8, 0.016);
+      R.addBlinks(tl, "s6-diego", [0.8, 2.8, 5.2]);
+      R.addBlinks(tl, "s6-mateo", [10.6, 13.8, 17.0]);
+      R.addBlinks(tl, "s6-sofia-w", [11.2, 14.5, 17.4]);
+      R.addSteam(tl, "s6c", 0, 9.285, 1.3);
+      R.addSteam(tl, "s6w", 9.285, 18.78, 2.2);
+      R.addRain(tl, "s6c", 0, 9.285);
+      R.addMotes(tl, "s6w", 9.285, 18.78);
+
+      R.setMood(tl, "s6-diego", 0.0, "nervous");
+      R.setMood(tl, "s6-sofia-c", 0.0, "closed");
+      R.addLipSync(tl, "s6-diego", [{"text": "Bueno…", "start": 89.825, "end": 90.207}, {"text": "algún", "start": 90.207, "end": 90.589}, {"text": "día", "start": 90.589, "end": 90.971}, {"text": "deberíamos", "start": 90.971, "end": 91.353}, {"text": "salir,", "start": 91.353, "end": 91.735}, {"text": "si", "start": 91.735, "end": 92.117}, {"text": "tienes", "start": 92.117, "end": 92.499}, {"text": "tiempo", "start": 92.499, "end": 92.882}, {"text": "o", "start": 92.882, "end": 93.264}, {"text": "cuando", "start": 93.264, "end": 93.646}, {"text": "tú", "start": 93.646, "end": 94.028}, {"text": "puedas,", "start": 94.028, "end": 94.41}, {"text": "avísame,", "start": 94.41, "end": 94.792}, {"text": "¿va?", "start": 94.792, "end": 95.174}], 89.825, "awkward");
+      ["#r4-q1", "#r4-q2", "#r4-q3"].forEach((sel, i) => {
+        tl.fromTo(sel, { opacity: 0, y: 18 }, { opacity: 0.94, y: -14, duration: 0.4, ease: "back.out(1.5)", immediateRender: false }, 0.65 + i * 1.0);
+      });
+      R.addLipSync(tl, "s6-sofia-c", [{"text": "Sí,", "start": 95.454, "end": 95.792}, {"text": "claro…", "start": 95.792, "end": 96.129}, {"text": "gracias", "start": 96.129, "end": 96.467}, {"text": "por", "start": 96.467, "end": 96.804}, {"text": "el", "start": 96.804, "end": 97.142}, {"text": "café.", "start": 97.142, "end": 97.48}, {"text": "Que", "start": 97.48, "end": 97.817}, {"text": "tengas", "start": 97.817, "end": 98.155}, {"text": "buena", "start": 98.155, "end": 98.492}, {"text": "noche.", "start": 98.492, "end": 98.83}], 89.825, "neutral");
+      tl.to("#s6-sofia-c-root", { x: 180, opacity: 0, duration: 1.35, ease: "power2.in" }, 6.829);
+
+      // e17-e18: Corte seco a Mateo y Sofía conversando en el café cálido (sin teléfono gigante vacío!)
+      tl.set("#r4-cold, #r4-q1, #r4-q2, #r4-q3", { opacity: 0 }, 9.285);
+      tl.set("#r4-warm", { opacity: 1 }, 9.285);
+      R.setMood(tl, "s6-mateo", 9.285, "calm");
+      R.setMood(tl, "s6-sofia-w", 9.285, "engaged");
+      R.addLipSync(tl, "s6-mateo", [{"text":"Me","start":99.11,"end":99.32},{"text":"ha","start":99.32,"end":99.46},{"text":"encantado","start":99.46,"end":100.05},{"text":"escucharte.","start":100.05,"end":100.70},{"text":"Y","start":100.90,"end":101.08},{"text":"el","start":101.08,"end":101.24},{"text":"jueves","start":101.24,"end":101.66},{"text":"vuelvo","start":101.66,"end":102.08},{"text":"por","start":102.08,"end":102.30},{"text":"otro","start":102.30,"end":102.60},{"text":"café","start":102.60,"end":103.02},{"text":"a","start":103.02,"end":103.16},{"text":"las","start":103.16,"end":103.36},{"text":"seis,","start":103.36,"end":103.85},{"text":"si","start":103.95,"end":104.15},{"text":"te","start":104.15,"end":104.35},{"text":"espero.","start":104.35,"end":104.92}], 89.825, "smile");
+      tl.fromTo("#r4-chip-m", { opacity: 0, y: 20, scale: 0.85 }, { opacity: 1, y: 0, scale: 1, duration: 0.4, ease: "back.out(1.6)", immediateRender: false }, 11.4);
+      tl.to("#s6-mateo-arm-front", { rotation: -22, duration: 0.5, ease: "back.out(1.4)", svgOrigin: "-14 -130" }, 11.4);
+
+      tl.set("#r4-chip-m", { opacity: 0 }, 15.38);
+      R.setMood(tl, "s6-sofia-w", 15.38, "laughing");
+      R.addLipSync(tl, "s6-sofia-w", [{"text":"El","start":105.20,"end":105.38},{"text":"jueves","start":105.38,"end":105.78},{"text":"a","start":105.78,"end":105.92},{"text":"las","start":105.92,"end":106.12},{"text":"seis.","start":106.12,"end":106.56},{"text":"Y","start":106.66,"end":106.82},{"text":"esta","start":106.82,"end":107.06},{"text":"vez","start":107.06,"end":107.30},{"text":"traigo","start":107.30,"end":107.66},{"text":"otro","start":107.66,"end":107.92},{"text":"libro.","start":107.92,"end":108.33}], 89.825, "smile");
+      tl.fromTo("#r4-chip-s", { opacity: 0, y: 20, scale: 0.85 }, { opacity: 1, y: 0, scale: 1, duration: 0.4, ease: "back.out(1.6)", immediateRender: false }, 15.6);
+      tl.to("#s6-sofia-w-arm-front", { rotation: -24, duration: 0.5, ease: "back.out(1.4)", svgOrigin: "-14 -130" }, 16.2);
+      tl.fromTo("#r4-toast", { opacity: 0, scale: 0.4 }, { opacity: 0.96, scale: 1.2, y: -22, duration: 0.65, ease: "back.out(1.6)", immediateRender: false }, 16.5);
+      window.__timelines["s06"] = tl;
+      tl.seek(0);
+    })();
+  </script>
+</template>

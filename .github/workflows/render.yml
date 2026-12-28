@@ -1,0 +1,138 @@
+name: Render Videos (HyperFrames)
+
+on:
+  workflow_dispatch:
+    inputs:
+      episode:
+        description: "Episodio a renderizar"
+        required: true
+        default: "all"
+        type: choice
+        options:
+          - all
+          - dos-sillas-v2
+          - ep01-el-puente-de-capilano
+          - ep02-efecto-pratfall-cafe-derramado
+      resolution:
+        description: "Resolución vertical"
+        required: true
+        default: "portrait"
+        type: choice
+        options:
+          - portrait
+          - portrait-1440p
+          - portrait-4k
+      fps:
+        description: "FPS"
+        required: true
+        default: "30"
+        type: choice
+        options:
+          - "30"
+          - "60"
+      crf:
+        description: "CRF (14 = ultra nítido, 16 = equilibrado)"
+        required: true
+        default: "14"
+        type: string
+  push:
+    branches:
+      - main
+      - renders
+    paths:
+      - "videos/**"
+      - ".github/workflows/render.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.set.outputs.matrix }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: set
+        shell: bash
+        run: |
+          EP="${{ github.event.inputs.episode || 'all' }}"
+          if [ "$EP" = "all" ]; then
+            ITEMS=$(find videos -mindepth 1 -maxdepth 1 -type d -printf '"%f",' | sed 's/,$//')
+            echo "matrix=[$ITEMS]" >> "$GITHUB_OUTPUT"
+          else
+            echo "matrix=[\"$EP\"]" >> "$GITHUB_OUTPUT"
+          fi
+
+  render:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix:
+        episode: ${{ fromJson(needs.plan.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Instalar FFmpeg y fuentes base
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-liberation fonts-dejavu-core
+
+      - name: Instalar HyperFrames 0.10.75 y Chromium
+        run: |
+          npm install -g hyperframes@0.10.75
+          hyperframes browser ensure
+
+      - name: Renderizar ${{ matrix.episode }}
+        id: r
+        shell: bash
+        run: |
+          RES="${{ github.event.inputs.resolution || 'portrait' }}"
+          FPS="${{ github.event.inputs.fps || '30' }}"
+          CRF="${{ github.event.inputs.crf || '14' }}"
+          OUT="${{ matrix.episode }}_${RES}_${FPS}fps_crf${CRF}.mp4"
+          echo "out_file=$OUT" >> "$GITHUB_OUTPUT"
+          cd "videos/${{ matrix.episode }}"
+          hyperframes render \
+            --resolution "$RES" \
+            --fps "$FPS" \
+            --quality delivery \
+            --crf "$CRF" \
+            --workers 2 \
+            -o "$GITHUB_WORKSPACE/$OUT"
+          ffprobe -v error \
+            -show_entries format=duration,size,bit_rate \
+            -show_entries stream=codec_name,codec_type,width,height,r_frame_rate,sample_rate \
+            -of compact "$GITHUB_WORKSPACE/$OUT"
+
+      - name: Subir Artifact (<= 450 MB)
+        if: success()
+        shell: bash
+        run: |
+          SIZE=$(stat -c%s "$GITHUB_WORKSPACE/${{ steps.r.outputs.out_file }}")
+          echo "size_bytes=$SIZE" >> "$GITHUB_ENV"
+          echo "Archivo: ${{ steps.r.outputs.out_file }} ($((SIZE / 1024 / 1024)) MB)"
+
+      - uses: actions/upload-artifact@v4
+        if: success() && fromJSON(env.size_bytes) <= 471859200
+        with:
+          name: ${{ matrix.episode }}-${{ github.event.inputs.resolution || 'portrait' }}-${{ github.event.inputs.fps || '30' }}fps
+          path: ${{ steps.r.outputs.out_file }}
+          retention-days: 14
+
+      - name: Publicar en Release si > 450 MB (4K/1440p)
+        if: success() && fromJSON(env.size_bytes) > 471859200
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          TAG="renders-run-${{ github.run_number }}"
+          gh release view "$TAG" >/dev/null 2>&1 || gh release create "$TAG" --title "Renders run #${{ github.run_number }}" --notes "Exportaciones >450 MB"
+          gh release upload "$TAG" "$GITHUB_WORKSPACE/${{ steps.r.outputs.out_file }}" --clobber

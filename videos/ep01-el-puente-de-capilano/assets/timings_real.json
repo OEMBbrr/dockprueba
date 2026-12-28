@@ -1,0 +1,2220 @@
+{
+  "titulo": "El secreto del puente colgante (Dutton & Aron, 1974)",
+  "motor": "gemini",
+  "sample_rate": 24000,
+  "audio_file": "voz_puro.wav",
+  "total_duration": 142.37,
+  "jumps_gt_15000": 864,
+  "max_jump": 41055,
+  "reparto": {
+    "diego": {
+      "voz": "Algenib",
+      "modelo": "gemini-3.8-flash-tts"
+    },
+    "mateo": {
+      "voz": "Achird",
+      "modelo": "gemini-3.8-flash-tts"
+    },
+    "narrador": {
+      "voz": "Charon",
+      "modelo": "gemini-3.8-flash-tts"
+    },
+    "sofia": {
+      "voz": "Sulafat",
+      "modelo": "gemini-3.8-flash-tts"
+    }
+  },
+  "escenas": [
+    {
+      "id": "e01",
+      "personaje": "narrador",
+      "acto": "s01",
+      "voz": "Charon",
+      "modelo": "gemini-3.8-flash-tts",
+      "locucion": "Imagina que conoces a alguien en dos sitios distintos. Misma persona, misma voz… pero en uno se dispara tu corazón y en el otro te da igual. ¿Sabes por qué?",
+      "start": 0.0,
+      "end": 10.68,
+      "duration": 10.68,
+      "pausa_despues": 0.0,
+      "palabras_clave": [],
+      "words": [
+        {
+          "text": "Imagina",
+          "start": 0.0,
+          "end": 0.489
+        },
+        {
+          "text": "que",
+          "start": 0.489,
+          "end": 0.699
+        },
+        {
+          "text": "conoces",
+          "start": 0.699,
+          "end": 1.189
+        },
+        {
+          "text": "a",
+          "start": 1.189,
+          "end": 1.329
+        },
+        {
+          "text": "alguien",
+          "start": 1.329,
+          "end": 1.818
+        },
+        {
+          "text": "en",
+          "start": 1.818,
+          "end": 1.958
+        },
+        {
+          "text": "dos",
+          "start": 1.958,
+          "end": 2.168
+        },
+        {
+          "text": "sitios",
+          "start": 2.168,
+          "end": 2.587
+        },
+        {
+          "text": "distintos.",
+          "start": 2.587,
+          "end": 3.286
+        },
+        {
+          "text": "Misma",
+          "start": 3.286,
+          "end": 3.636
+        },
+        {
+          "text": "persona,",
+          "start": 3.636,
+          "end": 4.195
+        },
+        {
+          "text": "misma",
+          "start": 4.195,
+          "end": 4.545
+        },
+        {
+          "text": "voz…",
+          "start": 4.545,
+          "end": 4.825
+        },
+        {
+          "text": "pero",
+          "start": 4.825,
+          "end": 5.104
+        },
+        {
+          "text": "en",
+          "start": 5.104,
+          "end": 5.244
+        },
+        {
+          "text": "uno",
+          "start": 5.244,
+          "end": 5.454
+        },
+        {
+          "text": "se",
+          "start": 5.454,
+          "end": 5.594
+        },
+        {
+          "text": "dispara",
+          "start": 5.594,
+          "end": 6.083
+        },
+        {
+          "text": "tu",
+          "start": 6.083,
+          "end": 6.223
+        },
+        {
+          "text": "corazón",
+          "start": 6.223,
+          "end": 6.713
+        },
+        {
+          "text": "y",
+          "start": 6.713,
+          "end": 6.852
+        },
+        {
+          "text": "en",
+          "start": 6.852,
+          "end": 6.992
+        },
+        {
+          "text": "el",
+          "start": 6.992,
+          "end": 7.132
+        },
+        {
+          "text": "otro",
+          "start": 7.132,
+          "end": 7.412
+        },
+        {
+          "text": "te",
+          "start": 7.412,
+          "end": 7.552
+        },
+        {
+          "text": "da",
+          "start": 7.552,
+          "end": 7.691
+        },
+        {
+          "text": "igual.",
+          "start": 7.691,
+          "end": 8.111
+        },
+        {
+          "text": "¿Sabes",
+          "start": 8.111,
+          "end": 8.531
+        },
+        {
+          "text": "por",
+          "start": 8.531,
+          "end": 8.74
+        },
+        {
+          "text": "qué?",
+          "start": 8.74,
+          "end": 9.02
+        }
+      ]
+    },
+    {
+      "id": "e02",
+      "personaje": "narrador",
+      "acto": "s01",
+      "voz": "Charon",
+      "modelo": "gemini-3.8-flash-tts",
+      "locucion": "En 1974, los psicólogos Donald Dutton y Arthur Aron llevaron este experimento al famoso puente colgante de Capilano, en Canadá: madera estrecha, cables moviéndose con el viento y un cañón profundo debajo.",
+      "start": 10.68,
+      "end": 23.34,
+      "duration": 12.66,
+      "pausa_despues": 0.3,
+      "palabras_clave": [],
+      "words": [
+        {
+          "text": "En",
+          "start": 9.32,
+          "end": 9.48
+        },
+        {
+          "text": "1974,",
+          "start": 9.48,
+          "end": 9.881
+        },
+        {
+          "text": "los",
+          "start": 9.881,
+          "end": 10.121
+        },
+        {
+          "text": "psicólogos",
+          "start": 10.121,
+          "end": 10.922
+        },
+        {
+          "text": "Donald",
+          "start": 10.922,
+          "end": 11.403
+        },
+        {
+          "text": "Dutton",
+          "start": 11.403,
+          "end": 11.884
+        },
+        {
+          "text": "y",
+          "start": 11.884,
+          "end": 12.044
+        },
+        {
+          "text": "Arthur",
+          "start": 12.044,
+          "end": 12.525
+        },
+        {
+          "text": "Aron",
+          "start": 12.525,
+          "end": 12.845
+        },
+        {
+          "text": "llevaron",
+          "start": 12.845,
+          "end": 13.486
+        },
+        {
+          "text": "este",
+          "start": 13.486,
+          "end": 13.806
+        },
+        {
+          "text": "experimento",
+          "start": 13.806,
+          "end": 14.688
+        },
+        {
+          "text": "al",
+          "start": 14.688,
+          "end": 14.848
+        },
+        {
+          "text": "famoso",
+          "start": 14.848,
+          "end": 15.329
+        },
+        {
+          "text": "puente",
+          "start": 15.329,
+          "end": 15.809
+        },
+        {
+          "text": "colgante",
+          "start": 15.809,
+          "end": 16.45
+        },
+        {
+          "text": "de",
+          "start": 16.45,
+          "end": 16.61
+        },
+        {
+          "text": "Capilano,",
+          "start": 16.61,
+          "end": 17.331
+        },
+        {
+          "text": "en",
+          "start": 17.331,
+          "end": 17.492
+        },
+        {
+          "text": "Canadá:",
+          "start": 17.492,
+          "end": 18.052
+        },
+        {
+          "text": "madera",
+          "start": 18.052,
+          "end": 18.533
+        },
+        {
+          "text": "estrecha,",
+          "start": 18.533,
+          "end": 19.254
+        },
+        {
+          "text": "cables",
+          "start": 19.254,
+          "end": 19.735
+        },
+        {
+          "text": "moviéndose",
+          "start": 19.735,
+          "end": 20.536
+        },
+        {
+          "text": "con",
+          "start": 20.536,
+          "end": 20.776
+        },
+        {
+          "text": "el",
+          "start": 20.776,
+          "end": 20.937
+        },
+        {
+          "text": "viento",
+          "start": 20.937,
+          "end": 21.417
+        },
+        {
+          "text": "y",
+          "start": 21.417,
+          "end": 21.577
+        },
+        {
+          "text": "un",
+          "start": 21.577,
+          "end": 21.738
+        },
+        {
+          "text": "cañón",
+          "start": 21.738,
+          "end": 22.138
+        },
+        {
+          "text": "profundo",
+          "start": 22.138,
+          "end": 22.779
+        },
+        {
+          "text": "debajo.",
+          "start": 22.779,
+          "end": 23.34
+        }
+      ]
+    },
+    {
+      "id": "e03",
+      "personaje": "narrador",
+      "acto": "s01",
+      "voz": "Charon",
+      "modelo": "gemini-3.8-flash-tts",
+      "locucion": "En el otro extremo esperaba una investigadora con una encuesta corta y su número de teléfono por si alguno quería hablar después. Cada hombre cruzaba sintiendo el pulso al máximo.",
+      "start": 23.64,
+      "end": 32.79,
+      "duration": 9.15,
+      "pausa_despues": 0.3,
+      "palabras_clave": [],
+      "words": [
+        {
+          "text": "En",
+          "start": 23.64,
+          "end": 23.761
+        },
+        {
+          "text": "el",
+          "start": 23.761,
+          "end": 23.882
+        },
+        {
+          "text": "otro",
+          "start": 23.882,
+          "end": 24.125
+        },
+        {
+          "text": "extremo",
+          "start": 24.125,
+          "end": 24.549
+        },
+        {
+          "text": "esperaba",
+          "start": 24.549,
+          "end": 25.034
+        },
+        {
+          "text": "una",
+          "start": 25.034,
+          "end": 25.215
+        },
+        {
+          "text": "investigadora",
+          "start": 25.215,
+          "end": 26.003
+        },
+        {
+          "text": "con",
+          "start": 26.003,
+          "end": 26.185
+        },
+        {
+          "text": "una",
+          "start": 26.185,
+          "end": 26.367
+        },
+        {
+          "text": "encuesta",
+          "start": 26.367,
+          "end": 26.852
+        },
+        {
+          "text": "corta",
+          "start": 26.852,
+          "end": 27.155
+        },
+        {
+          "text": "y",
+          "start": 27.155,
+          "end": 27.276
+        },
+        {
+          "text": "su",
+          "start": 27.276,
+          "end": 27.397
+        },
+        {
+          "text": "número",
+          "start": 27.397,
+          "end": 27.761
+        },
+        {
+          "text": "de",
+          "start": 27.761,
+          "end": 27.882
+        },
+        {
+          "text": "teléfono",
+          "start": 27.882,
+          "end": 28.366
+        },
+        {
+          "text": "por",
+          "start": 28.366,
+          "end": 28.548
+        },
+        {
+          "text": "si",
+          "start": 28.548,
+          "end": 28.669
+        },
+        {
+          "text": "alguno",
+          "start": 28.669,
+          "end": 29.033
+        },
+        {
+          "text": "quería",
+          "start": 29.033,
+          "end": 29.397
+        },
+        {
+          "text": "hablar",
+          "start": 29.397,
+          "end": 29.76
+        },
+        {
+          "text": "después.",
+          "start": 29.76,
+          "end": 30.245
+        },
+        {
+          "text": "Cada",
+          "start": 30.245,
+          "end": 30.487
+        },
+        {
+          "text": "hombre",
+          "start": 30.487,
+          "end": 30.851
+        },
+        {
+          "text": "cruzaba",
+          "start": 30.851,
+          "end": 31.275
+        },
+        {
+          "text": "sintiendo",
+          "start": 31.275,
+          "end": 31.82
+        },
+        {
+          "text": "el",
+          "start": 31.82,
+          "end": 31.942
+        },
+        {
+          "text": "pulso",
+          "start": 31.942,
+          "end": 32.245
+        },
+        {
+          "text": "al",
+          "start": 32.245,
+          "end": 32.366
+        },
+        {
+          "text": "máximo.",
+          "start": 32.366,
+          "end": 32.79
+        }
+      ]
+    },
+    {
+      "id": "e04",
+      "personaje": "narrador",
+      "acto": "s02",
+      "voz": "Charon",
+      "modelo": "gemini-3.8-flash-tts",
+      "locucion": "Luego repitieron exactamente la misma escena en un puente bajo, ancho y completamente firme sobre un río tranquilo. Cero altura, cero vértigo, cero adrenalina. Misma encuesta y mismo teléfono.",
+      "start": 33.09,
+      "end": 44.85,
+      "duration": 11.76,
+      "pausa_despues": 0.3,
+      "palabras_clave": [],
+      "words": [
+        {
+          "text": "Luego",
+          "start": 33.09,
+          "end": 33.444
+        },
+        {
+          "text": "repitieron",
+          "start": 33.444,
+          "end": 34.153
+        },
+        {
+          "text": "exactamente",
+          "start": 34.153,
+          "end": 34.932
+        },
+        {
+          "text": "la",
+          "start": 34.932,
+          "end": 35.074
+        },
+        {
+          "text": "misma",
+          "start": 35.074,
+          "end": 35.428
+        },
+        {
+          "text": "escena",
+          "start": 35.428,
+          "end": 35.853
+        },
+        {
+          "text": "en",
+          "start": 35.853,
+          "end": 35.995
+        },
+        {
+          "text": "un",
+          "start": 35.995,
+          "end": 36.136
+        },
+        {
+          "text": "puente",
+          "start": 36.136,
+          "end": 36.561
+        },
+        {
+          "text": "bajo,",
+          "start": 36.561,
+          "end": 36.916
+        },
+        {
+          "text": "ancho",
+          "start": 36.916,
+          "end": 37.27
+        },
+        {
+          "text": "y",
+          "start": 37.27,
+          "end": 37.411
+        },
+        {
+          "text": "completamente",
+          "start": 37.411,
+          "end": 38.332
+        },
+        {
+          "text": "firme",
+          "start": 38.332,
+          "end": 38.687
+        },
+        {
+          "text": "sobre",
+          "start": 38.687,
+          "end": 39.041
+        },
+        {
+          "text": "un",
+          "start": 39.041,
+          "end": 39.183
+        },
+        {
+          "text": "río",
+          "start": 39.183,
+          "end": 39.395
+        },
+        {
+          "text": "tranquilo.",
+          "start": 39.395,
+          "end": 40.103
+        },
+        {
+          "text": "Cero",
+          "start": 40.103,
+          "end": 40.387
+        },
+        {
+          "text": "altura,",
+          "start": 40.387,
+          "end": 40.883
+        },
+        {
+          "text": "cero",
+          "start": 40.883,
+          "end": 41.166
+        },
+        {
+          "text": "vértigo,",
+          "start": 41.166,
+          "end": 41.733
+        },
+        {
+          "text": "cero",
+          "start": 41.733,
+          "end": 42.016
+        },
+        {
+          "text": "adrenalina.",
+          "start": 42.016,
+          "end": 42.796
+        },
+        {
+          "text": "Misma",
+          "start": 42.796,
+          "end": 43.15
+        },
+        {
+          "text": "encuesta",
+          "start": 43.15,
+          "end": 43.717
+        },
+        {
+          "text": "y",
+          "start": 43.717,
+          "end": 43.858
+        },
+        {
+          "text": "mismo",
+          "start": 43.858,
+          "end": 44.212
+        },
+        {
+          "text": "teléfono.",
+          "start": 44.212,
+          "end": 44.85
+        }
+      ]
+    },
+    {
+      "id": "e05",
+      "personaje": "narrador",
+      "acto": "s02",
+      "voz": "Charon",
+      "modelo": "gemini-3.8-flash-tts",
+      "locucion": "Pausa un segundo y adivina antes de seguir: ¿quiénes volvieron a llamarla mucho más después? ¿A, los hombres tranquilos del puente seguro… o B, los nerviosos del puente colgante?",
+      "start": 45.15,
+      "end": 54.45,
+      "duration": 9.3,
+      "pausa_despues": 2.1,
+      "palabras_clave": [],
+      "words": [
+        {
+          "text": "Pausa",
+          "start": 45.15,
+          "end": 45.454
+        },
+        {
+          "text": "un",
+          "start": 45.454,
+          "end": 45.575
+        },
+        {
+          "text": "segundo",
+          "start": 45.575,
+          "end": 46.001
+        },
+        {
+          "text": "y",
+          "start": 46.001,
+          "end": 46.123
+        },
+        {
+          "text": "adivina",
+          "start": 46.123,
+          "end": 46.548
+        },
+        {
+          "text": "antes",
+          "start": 46.548,
+          "end": 46.852
+        },
+        {
+          "text": "de",
+          "start": 46.852,
+          "end": 46.974
+        },
+        {
+          "text": "seguir:",
+          "start": 46.974,
+          "end": 47.399
+        },
+        {
+          "text": "¿quiénes",
+          "start": 47.399,
+          "end": 47.885
+        },
+        {
+          "text": "volvieron",
+          "start": 47.885,
+          "end": 48.432
+        },
+        {
+          "text": "a",
+          "start": 48.432,
+          "end": 48.554
+        },
+        {
+          "text": "llamarla",
+          "start": 48.554,
+          "end": 49.04
+        },
+        {
+          "text": "mucho",
+          "start": 49.04,
+          "end": 49.344
+        },
+        {
+          "text": "más",
+          "start": 49.344,
+          "end": 49.526
+        },
+        {
+          "text": "después?",
+          "start": 49.526,
+          "end": 50.013
+        },
+        {
+          "text": "¿A,",
+          "start": 50.013,
+          "end": 50.195
+        },
+        {
+          "text": "los",
+          "start": 50.195,
+          "end": 50.377
+        },
+        {
+          "text": "hombres",
+          "start": 50.377,
+          "end": 50.803
+        },
+        {
+          "text": "tranquilos",
+          "start": 50.803,
+          "end": 51.411
+        },
+        {
+          "text": "del",
+          "start": 51.411,
+          "end": 51.593
+        },
+        {
+          "text": "puente",
+          "start": 51.593,
+          "end": 51.958
+        },
+        {
+          "text": "seguro…",
+          "start": 51.958,
+          "end": 52.383
+        },
+        {
+          "text": "o",
+          "start": 52.383,
+          "end": 52.505
+        },
+        {
+          "text": "B,",
+          "start": 52.505,
+          "end": 52.626
+        },
+        {
+          "text": "los",
+          "start": 52.626,
+          "end": 52.809
+        },
+        {
+          "text": "nerviosos",
+          "start": 52.809,
+          "end": 53.356
+        },
+        {
+          "text": "del",
+          "start": 53.356,
+          "end": 53.538
+        },
+        {
+          "text": "puente",
+          "start": 53.538,
+          "end": 53.903
+        },
+        {
+          "text": "colgante?",
+          "start": 53.903,
+          "end": 54.45
+        }
+      ]
+    },
+    {
+      "id": "e06",
+      "personaje": "narrador",
+      "acto": "s03",
+      "voz": "Charon",
+      "modelo": "gemini-3.8-flash-tts",
+      "locucion": "La respuesta fue B, con una diferencia clarísima. Y los del puente alto también escribieron historias mucho más románticas. Pero ojo: no era porque ella cambiara de actitud.",
+      "start": 56.55,
+      "end": 66.22,
+      "duration": 9.67,
+      "pausa_despues": 0.3,
+      "palabras_clave": [],
+      "words": [
+        {
+          "text": "La",
+          "start": 56.55,
+          "end": 56.682
+        },
+        {
+          "text": "respuesta",
+          "start": 56.682,
+          "end": 57.274
+        },
+        {
+          "text": "fue",
+          "start": 57.274,
+          "end": 57.471
+        },
+        {
+          "text": "B,",
+          "start": 57.471,
+          "end": 57.603
+        },
+        {
+          "text": "con",
+          "start": 57.603,
+          "end": 57.8
+        },
+        {
+          "text": "una",
+          "start": 57.8,
+          "end": 57.997
+        },
+        {
+          "text": "diferencia",
+          "start": 57.997,
+          "end": 58.655
+        },
+        {
+          "text": "clarísima.",
+          "start": 58.655,
+          "end": 59.313
+        },
+        {
+          "text": "Y",
+          "start": 59.313,
+          "end": 59.444
+        },
+        {
+          "text": "los",
+          "start": 59.444,
+          "end": 59.642
+        },
+        {
+          "text": "del",
+          "start": 59.642,
+          "end": 59.839
+        },
+        {
+          "text": "puente",
+          "start": 59.839,
+          "end": 60.234
+        },
+        {
+          "text": "alto",
+          "start": 60.234,
+          "end": 60.497
+        },
+        {
+          "text": "también",
+          "start": 60.497,
+          "end": 60.957
+        },
+        {
+          "text": "escribieron",
+          "start": 60.957,
+          "end": 61.681
+        },
+        {
+          "text": "historias",
+          "start": 61.681,
+          "end": 62.273
+        },
+        {
+          "text": "mucho",
+          "start": 62.273,
+          "end": 62.602
+        },
+        {
+          "text": "más",
+          "start": 62.602,
+          "end": 62.799
+        },
+        {
+          "text": "románticas.",
+          "start": 62.799,
+          "end": 63.523
+        },
+        {
+          "text": "Pero",
+          "start": 63.523,
+          "end": 63.786
+        },
+        {
+          "text": "ojo:",
+          "start": 63.786,
+          "end": 64.049
+        },
+        {
+          "text": "no",
+          "start": 64.049,
+          "end": 64.181
+        },
+        {
+          "text": "era",
+          "start": 64.181,
+          "end": 64.378
+        },
+        {
+          "text": "porque",
+          "start": 64.378,
+          "end": 64.773
+        },
+        {
+          "text": "ella",
+          "start": 64.773,
+          "end": 65.036
+        },
+        {
+          "text": "cambiara",
+          "start": 65.036,
+          "end": 65.562
+        },
+        {
+          "text": "de",
+          "start": 65.562,
+          "end": 65.694
+        },
+        {
+          "text": "actitud.",
+          "start": 65.694,
+          "end": 66.22
+        }
+      ]
+    },
+    {
+      "id": "e07",
+      "personaje": "narrador",
+      "acto": "s03",
+      "voz": "Charon",
+      "modelo": "gemini-3.8-flash-tts",
+      "locucion": "A esto lo llamaron error de atribución de la excitación. Tu cuerpo nota pulso rápido, manos tensas y respiración agitada. Cuando tu cerebro busca el motivo, mira alrededor… y se equivoca de etiqueta.",
+      "start": 66.52,
+      "end": 78.25,
+      "duration": 11.73,
+      "pausa_despues": 0.3,
+      "palabras_clave": [],
+      "words": [
+        {
+          "text": "A",
+          "start": 66.52,
+          "end": 66.658
+        },
+        {
+          "text": "esto",
+          "start": 66.658,
+          "end": 66.934
+        },
+        {
+          "text": "lo",
+          "start": 66.934,
+          "end": 67.072
+        },
+        {
+          "text": "llamaron",
+          "start": 67.072,
+          "end": 67.624
+        },
+        {
+          "text": "error",
+          "start": 67.624,
+          "end": 67.969
+        },
+        {
+          "text": "de",
+          "start": 67.969,
+          "end": 68.107
+        },
+        {
+          "text": "atribución",
+          "start": 68.107,
+          "end": 68.797
+        },
+        {
+          "text": "de",
+          "start": 68.797,
+          "end": 68.935
+        },
+        {
+          "text": "la",
+          "start": 68.935,
+          "end": 69.073
+        },
+        {
+          "text": "excitación.",
+          "start": 69.073,
+          "end": 69.832
+        },
+        {
+          "text": "Tu",
+          "start": 69.832,
+          "end": 69.97
+        },
+        {
+          "text": "cuerpo",
+          "start": 69.97,
+          "end": 70.384
+        },
+        {
+          "text": "nota",
+          "start": 70.384,
+          "end": 70.66
+        },
+        {
+          "text": "pulso",
+          "start": 70.66,
+          "end": 71.005
+        },
+        {
+          "text": "rápido,",
+          "start": 71.005,
+          "end": 71.488
+        },
+        {
+          "text": "manos",
+          "start": 71.488,
+          "end": 71.833
+        },
+        {
+          "text": "tensas",
+          "start": 71.833,
+          "end": 72.247
+        },
+        {
+          "text": "y",
+          "start": 72.247,
+          "end": 72.385
+        },
+        {
+          "text": "respiración",
+          "start": 72.385,
+          "end": 73.144
+        },
+        {
+          "text": "agitada.",
+          "start": 73.144,
+          "end": 73.696
+        },
+        {
+          "text": "Cuando",
+          "start": 73.696,
+          "end": 74.11
+        },
+        {
+          "text": "tu",
+          "start": 74.11,
+          "end": 74.248
+        },
+        {
+          "text": "cerebro",
+          "start": 74.248,
+          "end": 74.731
+        },
+        {
+          "text": "busca",
+          "start": 74.731,
+          "end": 75.076
+        },
+        {
+          "text": "el",
+          "start": 75.076,
+          "end": 75.214
+        },
+        {
+          "text": "motivo,",
+          "start": 75.214,
+          "end": 75.697
+        },
+        {
+          "text": "mira",
+          "start": 75.697,
+          "end": 75.973
+        },
+        {
+          "text": "alrededor…",
+          "start": 75.973,
+          "end": 76.663
+        },
+        {
+          "text": "y",
+          "start": 76.663,
+          "end": 76.801
+        },
+        {
+          "text": "se",
+          "start": 76.801,
+          "end": 76.939
+        },
+        {
+          "text": "equivoca",
+          "start": 76.939,
+          "end": 77.491
+        },
+        {
+          "text": "de",
+          "start": 77.491,
+          "end": 77.629
+        },
+        {
+          "text": "etiqueta.",
+          "start": 77.629,
+          "end": 78.25
+        }
+      ]
+    },
+    {
+      "id": "e08",
+      "personaje": "narrador",
+      "acto": "s03",
+      "voz": "Charon",
+      "modelo": "gemini-3.8-flash-tts",
+      "locucion": "En vez de decir siento miedo por la altura, tu mente concluye: seguramente me atrae esta persona. El mismo impulso fisiológico se convierte en química percibida.",
+      "start": 78.55,
+      "end": 87.95,
+      "duration": 9.4,
+      "pausa_despues": 0.3,
+      "palabras_clave": [],
+      "words": [
+        {
+          "text": "En",
+          "start": 78.55,
+          "end": 78.688
+        },
+        {
+          "text": "vez",
+          "start": 78.688,
+          "end": 78.896
+        },
+        {
+          "text": "de",
+          "start": 78.896,
+          "end": 79.034
+        },
+        {
+          "text": "decir",
+          "start": 79.034,
+          "end": 79.379
+        },
+        {
+          "text": "siento",
+          "start": 79.379,
+          "end": 79.794
+        },
+        {
+          "text": "miedo",
+          "start": 79.794,
+          "end": 80.14
+        },
+        {
+          "text": "por",
+          "start": 80.14,
+          "end": 80.347
+        },
+        {
+          "text": "la",
+          "start": 80.347,
+          "end": 80.485
+        },
+        {
+          "text": "altura,",
+          "start": 80.485,
+          "end": 80.969
+        },
+        {
+          "text": "tu",
+          "start": 80.969,
+          "end": 81.107
+        },
+        {
+          "text": "mente",
+          "start": 81.107,
+          "end": 81.453
+        },
+        {
+          "text": "concluye:",
+          "start": 81.453,
+          "end": 82.075
+        },
+        {
+          "text": "seguramente",
+          "start": 82.075,
+          "end": 82.835
+        },
+        {
+          "text": "me",
+          "start": 82.835,
+          "end": 82.974
+        },
+        {
+          "text": "atrae",
+          "start": 82.974,
+          "end": 83.319
+        },
+        {
+          "text": "esta",
+          "start": 83.319,
+          "end": 83.596
+        },
+        {
+          "text": "persona.",
+          "start": 83.596,
+          "end": 84.149
+        },
+        {
+          "text": "El",
+          "start": 84.149,
+          "end": 84.287
+        },
+        {
+          "text": "mismo",
+          "start": 84.287,
+          "end": 84.632
+        },
+        {
+          "text": "impulso",
+          "start": 84.632,
+          "end": 85.116
+        },
+        {
+          "text": "fisiológico",
+          "start": 85.116,
+          "end": 85.876
+        },
+        {
+          "text": "se",
+          "start": 85.876,
+          "end": 86.015
+        },
+        {
+          "text": "convierte",
+          "start": 86.015,
+          "end": 86.637
+        },
+        {
+          "text": "en",
+          "start": 86.637,
+          "end": 86.775
+        },
+        {
+          "text": "química",
+          "start": 86.775,
+          "end": 87.259
+        },
+        {
+          "text": "percibida.",
+          "start": 87.259,
+          "end": 87.95
+        }
+      ]
+    },
+    {
+      "id": "e09",
+      "personaje": "narrador",
+      "acto": "s04",
+      "voz": "Charon",
+      "modelo": "gemini-3.8-flash-tts",
+      "locucion": "Ahora mira lo que casi nadie aplica fuera del laboratorio. Cada uno está en su casa planeando la primera cita. Uno va a lo seguro y aburrido: sentarse frente a frente a repetir la entrevista de siempre.",
+      "start": 88.25,
+      "end": 98.89,
+      "duration": 10.64,
+      "pausa_despues": 0.3,
+      "palabras_clave": [],
+      "words": [
+        {
+          "text": "Ahora",
+          "start": 88.25,
+          "end": 88.563
+        },
+        {
+          "text": "mira",
+          "start": 88.563,
+          "end": 88.813
+        },
+        {
+          "text": "lo",
+          "start": 88.813,
+          "end": 88.938
+        },
+        {
+          "text": "que",
+          "start": 88.938,
+          "end": 89.126
+        },
+        {
+          "text": "casi",
+          "start": 89.126,
+          "end": 89.377
+        },
+        {
+          "text": "nadie",
+          "start": 89.377,
+          "end": 89.69
+        },
+        {
+          "text": "aplica",
+          "start": 89.69,
+          "end": 90.065
+        },
+        {
+          "text": "fuera",
+          "start": 90.065,
+          "end": 90.378
+        },
+        {
+          "text": "del",
+          "start": 90.378,
+          "end": 90.566
+        },
+        {
+          "text": "laboratorio.",
+          "start": 90.566,
+          "end": 91.317
+        },
+        {
+          "text": "Cada",
+          "start": 91.317,
+          "end": 91.567
+        },
+        {
+          "text": "uno",
+          "start": 91.567,
+          "end": 91.755
+        },
+        {
+          "text": "está",
+          "start": 91.755,
+          "end": 92.005
+        },
+        {
+          "text": "en",
+          "start": 92.005,
+          "end": 92.13
+        },
+        {
+          "text": "su",
+          "start": 92.13,
+          "end": 92.256
+        },
+        {
+          "text": "casa",
+          "start": 92.256,
+          "end": 92.506
+        },
+        {
+          "text": "planeando",
+          "start": 92.506,
+          "end": 93.069
+        },
+        {
+          "text": "la",
+          "start": 93.069,
+          "end": 93.194
+        },
+        {
+          "text": "primera",
+          "start": 93.194,
+          "end": 93.633
+        },
+        {
+          "text": "cita.",
+          "start": 93.633,
+          "end": 93.946
+        },
+        {
+          "text": "Uno",
+          "start": 93.946,
+          "end": 94.133
+        },
+        {
+          "text": "va",
+          "start": 94.133,
+          "end": 94.258
+        },
+        {
+          "text": "a",
+          "start": 94.258,
+          "end": 94.384
+        },
+        {
+          "text": "lo",
+          "start": 94.384,
+          "end": 94.509
+        },
+        {
+          "text": "seguro",
+          "start": 94.509,
+          "end": 94.884
+        },
+        {
+          "text": "y",
+          "start": 94.884,
+          "end": 95.01
+        },
+        {
+          "text": "aburrido:",
+          "start": 95.01,
+          "end": 95.573
+        },
+        {
+          "text": "sentarse",
+          "start": 95.573,
+          "end": 96.074
+        },
+        {
+          "text": "frente",
+          "start": 96.074,
+          "end": 96.449
+        },
+        {
+          "text": "a",
+          "start": 96.449,
+          "end": 96.574
+        },
+        {
+          "text": "frente",
+          "start": 96.574,
+          "end": 96.95
+        },
+        {
+          "text": "a",
+          "start": 96.95,
+          "end": 97.075
+        },
+        {
+          "text": "repetir",
+          "start": 97.075,
+          "end": 97.513
+        },
+        {
+          "text": "la",
+          "start": 97.513,
+          "end": 97.638
+        },
+        {
+          "text": "entrevista",
+          "start": 97.638,
+          "end": 98.264
+        },
+        {
+          "text": "de",
+          "start": 98.264,
+          "end": 98.389
+        },
+        {
+          "text": "siempre.",
+          "start": 98.389,
+          "end": 98.89
+        }
+      ]
+    },
+    {
+      "id": "e10",
+      "personaje": "diego",
+      "acto": "s04",
+      "voz": "Algenib",
+      "modelo": "gemini-3.8-flash-tts",
+      "locucion": "Bueno, si quieres nos vemos en algún café tranquilo y ahí platicamos de qué hacemos y ya vemos.",
+      "start": 99.19,
+      "end": 104.61,
+      "duration": 5.42,
+      "pausa_despues": 0.26,
+      "palabras_clave": [],
+      "words": [
+        {
+          "text": "Bueno,",
+          "start": 99.19,
+          "end": 99.597
+        },
+        {
+          "text": "si",
+          "start": 99.597,
+          "end": 99.732
+        },
+        {
+          "text": "quieres",
+          "start": 99.732,
+          "end": 100.206
+        },
+        {
+          "text": "nos",
+          "start": 100.206,
+          "end": 100.409
+        },
+        {
+          "text": "vemos",
+          "start": 100.409,
+          "end": 100.748
+        },
+        {
+          "text": "en",
+          "start": 100.748,
+          "end": 100.884
+        },
+        {
+          "text": "algún",
+          "start": 100.884,
+          "end": 101.222
+        },
+        {
+          "text": "café",
+          "start": 101.222,
+          "end": 101.494
+        },
+        {
+          "text": "tranquilo",
+          "start": 101.494,
+          "end": 102.103
+        },
+        {
+          "text": "y",
+          "start": 102.103,
+          "end": 102.239
+        },
+        {
+          "text": "ahí",
+          "start": 102.239,
+          "end": 102.442
+        },
+        {
+          "text": "platicamos",
+          "start": 102.442,
+          "end": 103.119
+        },
+        {
+          "text": "de",
+          "start": 103.119,
+          "end": 103.255
+        },
+        {
+          "text": "qué",
+          "start": 103.255,
+          "end": 103.458
+        },
+        {
+          "text": "hacemos",
+          "start": 103.458,
+          "end": 103.932
+        },
+        {
+          "text": "y",
+          "start": 103.932,
+          "end": 104.068
+        },
+        {
+          "text": "ya",
+          "start": 104.068,
+          "end": 104.203
+        },
+        {
+          "text": "vemos.",
+          "start": 104.203,
+          "end": 104.61
+        }
+      ]
+    },
+    {
+      "id": "e11",
+      "personaje": "mateo",
+      "acto": "s04",
+      "voz": "Achird",
+      "modelo": "gemini-3.8-flash-tts",
+      "locucion": "El jueves te tengo un plan distinto: mirador al atardecer y feria del parque. ¿Te atreves?",
+      "start": 104.87,
+      "end": 110.16,
+      "duration": 5.29,
+      "pausa_despues": 0.26,
+      "palabras_clave": [],
+      "words": [
+        {
+          "text": "El",
+          "start": 104.87,
+          "end": 105.009
+        },
+        {
+          "text": "jueves",
+          "start": 105.009,
+          "end": 105.427
+        },
+        {
+          "text": "te",
+          "start": 105.427,
+          "end": 105.566
+        },
+        {
+          "text": "tengo",
+          "start": 105.566,
+          "end": 105.914
+        },
+        {
+          "text": "un",
+          "start": 105.914,
+          "end": 106.053
+        },
+        {
+          "text": "plan",
+          "start": 106.053,
+          "end": 106.332
+        },
+        {
+          "text": "distinto:",
+          "start": 106.332,
+          "end": 106.958
+        },
+        {
+          "text": "mirador",
+          "start": 106.958,
+          "end": 107.445
+        },
+        {
+          "text": "al",
+          "start": 107.445,
+          "end": 107.585
+        },
+        {
+          "text": "atardecer",
+          "start": 107.585,
+          "end": 108.211
+        },
+        {
+          "text": "y",
+          "start": 108.211,
+          "end": 108.35
+        },
+        {
+          "text": "feria",
+          "start": 108.35,
+          "end": 108.698
+        },
+        {
+          "text": "del",
+          "start": 108.698,
+          "end": 108.907
+        },
+        {
+          "text": "parque.",
+          "start": 108.907,
+          "end": 109.394
+        },
+        {
+          "text": "¿Te",
+          "start": 109.394,
+          "end": 109.603
+        },
+        {
+          "text": "atreves?",
+          "start": 109.603,
+          "end": 110.16
+        }
+      ]
+    },
+    {
+      "id": "e12",
+      "personaje": "narrador",
+      "acto": "s05",
+      "voz": "Charon",
+      "modelo": "gemini-3.8-flash-tts",
+      "locucion": "No se trata de asustar a nadie ni de manipular emociones. Se trata de sacar la cita del piloto automático. Cuando comparten movimiento, altura o novedad, el cerebro deja de analizar y empieza a sentir.",
+      "start": 110.42,
+      "end": 121.31,
+      "duration": 10.89,
+      "pausa_despues": 0.3,
+      "palabras_clave": [],
+      "words": [
+        {
+          "text": "No",
+          "start": 110.42,
+          "end": 110.547
+        },
+        {
+          "text": "se",
+          "start": 110.547,
+          "end": 110.675
+        },
+        {
+          "text": "trata",
+          "start": 110.675,
+          "end": 110.993
+        },
+        {
+          "text": "de",
+          "start": 110.993,
+          "end": 111.121
+        },
+        {
+          "text": "asustar",
+          "start": 111.121,
+          "end": 111.566
+        },
+        {
+          "text": "a",
+          "start": 111.566,
+          "end": 111.694
+        },
+        {
+          "text": "nadie",
+          "start": 111.694,
+          "end": 112.012
+        },
+        {
+          "text": "ni",
+          "start": 112.012,
+          "end": 112.139
+        },
+        {
+          "text": "de",
+          "start": 112.139,
+          "end": 112.267
+        },
+        {
+          "text": "manipular",
+          "start": 112.267,
+          "end": 112.84
+        },
+        {
+          "text": "emociones.",
+          "start": 112.84,
+          "end": 113.477
+        },
+        {
+          "text": "Se",
+          "start": 113.477,
+          "end": 113.604
+        },
+        {
+          "text": "trata",
+          "start": 113.604,
+          "end": 113.923
+        },
+        {
+          "text": "de",
+          "start": 113.923,
+          "end": 114.05
+        },
+        {
+          "text": "sacar",
+          "start": 114.05,
+          "end": 114.368
+        },
+        {
+          "text": "la",
+          "start": 114.368,
+          "end": 114.496
+        },
+        {
+          "text": "cita",
+          "start": 114.496,
+          "end": 114.751
+        },
+        {
+          "text": "del",
+          "start": 114.751,
+          "end": 114.942
+        },
+        {
+          "text": "piloto",
+          "start": 114.942,
+          "end": 115.324
+        },
+        {
+          "text": "automático.",
+          "start": 115.324,
+          "end": 116.024
+        },
+        {
+          "text": "Cuando",
+          "start": 116.024,
+          "end": 116.406
+        },
+        {
+          "text": "comparten",
+          "start": 116.406,
+          "end": 116.979
+        },
+        {
+          "text": "movimiento,",
+          "start": 116.979,
+          "end": 117.68
+        },
+        {
+          "text": "altura",
+          "start": 117.68,
+          "end": 118.062
+        },
+        {
+          "text": "o",
+          "start": 118.062,
+          "end": 118.189
+        },
+        {
+          "text": "novedad,",
+          "start": 118.189,
+          "end": 118.699
+        },
+        {
+          "text": "el",
+          "start": 118.699,
+          "end": 118.826
+        },
+        {
+          "text": "cerebro",
+          "start": 118.826,
+          "end": 119.272
+        },
+        {
+          "text": "deja",
+          "start": 119.272,
+          "end": 119.527
+        },
+        {
+          "text": "de",
+          "start": 119.527,
+          "end": 119.654
+        },
+        {
+          "text": "analizar",
+          "start": 119.654,
+          "end": 120.164
+        },
+        {
+          "text": "y",
+          "start": 120.164,
+          "end": 120.291
+        },
+        {
+          "text": "empieza",
+          "start": 120.291,
+          "end": 120.737
+        },
+        {
+          "text": "a",
+          "start": 120.737,
+          "end": 120.864
+        },
+        {
+          "text": "sentir.",
+          "start": 120.864,
+          "end": 121.31
+        }
+      ]
+    },
+    {
+      "id": "e13",
+      "personaje": "sofia",
+      "acto": "s05",
+      "voz": "Sulafat",
+      "modelo": "gemini-3.8-flash-tts",
+      "locucion": "La verdad ni me di cuenta de cuánto tiempo pasó… salimos riéndonos y con la sensación de haber vivido una historia.",
+      "start": 121.61,
+      "end": 129.87,
+      "duration": 8.26,
+      "pausa_despues": 0.26,
+      "palabras_clave": [],
+      "words": [
+        {
+          "text": "La",
+          "start": 121.61,
+          "end": 121.782
+        },
+        {
+          "text": "verdad",
+          "start": 121.782,
+          "end": 122.298
+        },
+        {
+          "text": "ni",
+          "start": 122.298,
+          "end": 122.47
+        },
+        {
+          "text": "me",
+          "start": 122.47,
+          "end": 122.643
+        },
+        {
+          "text": "di",
+          "start": 122.643,
+          "end": 122.815
+        },
+        {
+          "text": "cuenta",
+          "start": 122.815,
+          "end": 123.331
+        },
+        {
+          "text": "de",
+          "start": 123.331,
+          "end": 123.503
+        },
+        {
+          "text": "cuánto",
+          "start": 123.503,
+          "end": 124.019
+        },
+        {
+          "text": "tiempo",
+          "start": 124.019,
+          "end": 124.535
+        },
+        {
+          "text": "pasó…",
+          "start": 124.535,
+          "end": 124.966
+        },
+        {
+          "text": "salimos",
+          "start": 124.966,
+          "end": 125.568
+        },
+        {
+          "text": "riéndonos",
+          "start": 125.568,
+          "end": 126.342
+        },
+        {
+          "text": "y",
+          "start": 126.342,
+          "end": 126.514
+        },
+        {
+          "text": "con",
+          "start": 126.514,
+          "end": 126.773
+        },
+        {
+          "text": "la",
+          "start": 126.773,
+          "end": 126.945
+        },
+        {
+          "text": "sensación",
+          "start": 126.945,
+          "end": 127.719
+        },
+        {
+          "text": "de",
+          "start": 127.719,
+          "end": 127.891
+        },
+        {
+          "text": "haber",
+          "start": 127.891,
+          "end": 128.321
+        },
+        {
+          "text": "vivido",
+          "start": 128.321,
+          "end": 128.838
+        },
+        {
+          "text": "una",
+          "start": 128.838,
+          "end": 129.096
+        },
+        {
+          "text": "historia.",
+          "start": 129.096,
+          "end": 129.87
+        }
+      ]
+    },
+    {
+      "id": "e14",
+      "personaje": "narrador",
+      "acto": "s06",
+      "voz": "Charon",
+      "modelo": "gemini-3.8-flash-tts",
+      "locucion": "Así funciona el efecto del puente colgante: emoción compartida, entorno vivo y presencia real. La próxima vez no te quedes encerrado en la misma mesa. Cambia el escenario… y cambia la química.",
+      "start": 130.13,
+      "end": 141.77,
+      "duration": 11.64,
+      "pausa_despues": 0.6,
+      "palabras_clave": [],
+      "words": [
+        {
+          "text": "Así",
+          "start": 130.13,
+          "end": 130.344
+        },
+        {
+          "text": "funciona",
+          "start": 130.344,
+          "end": 130.916
+        },
+        {
+          "text": "el",
+          "start": 130.916,
+          "end": 131.058
+        },
+        {
+          "text": "efecto",
+          "start": 131.058,
+          "end": 131.487
+        },
+        {
+          "text": "del",
+          "start": 131.487,
+          "end": 131.701
+        },
+        {
+          "text": "puente",
+          "start": 131.701,
+          "end": 132.13
+        },
+        {
+          "text": "colgante:",
+          "start": 132.13,
+          "end": 132.772
+        },
+        {
+          "text": "emoción",
+          "start": 132.772,
+          "end": 133.272
+        },
+        {
+          "text": "compartida,",
+          "start": 133.272,
+          "end": 134.058
+        },
+        {
+          "text": "entorno",
+          "start": 134.058,
+          "end": 134.557
+        },
+        {
+          "text": "vivo",
+          "start": 134.557,
+          "end": 134.843
+        },
+        {
+          "text": "y",
+          "start": 134.843,
+          "end": 134.986
+        },
+        {
+          "text": "presencia",
+          "start": 134.986,
+          "end": 135.629
+        },
+        {
+          "text": "real.",
+          "start": 135.629,
+          "end": 135.986
+        },
+        {
+          "text": "La",
+          "start": 135.986,
+          "end": 136.129
+        },
+        {
+          "text": "próxima",
+          "start": 136.129,
+          "end": 136.628
+        },
+        {
+          "text": "vez",
+          "start": 136.628,
+          "end": 136.843
+        },
+        {
+          "text": "no",
+          "start": 136.843,
+          "end": 136.985
+        },
+        {
+          "text": "te",
+          "start": 136.985,
+          "end": 137.128
+        },
+        {
+          "text": "quedes",
+          "start": 137.128,
+          "end": 137.557
+        },
+        {
+          "text": "encerrado",
+          "start": 137.557,
+          "end": 138.199
+        },
+        {
+          "text": "en",
+          "start": 138.199,
+          "end": 138.342
+        },
+        {
+          "text": "la",
+          "start": 138.342,
+          "end": 138.485
+        },
+        {
+          "text": "misma",
+          "start": 138.485,
+          "end": 138.842
+        },
+        {
+          "text": "mesa.",
+          "start": 138.842,
+          "end": 139.199
+        },
+        {
+          "text": "Cambia",
+          "start": 139.199,
+          "end": 139.628
+        },
+        {
+          "text": "el",
+          "start": 139.628,
+          "end": 139.77
+        },
+        {
+          "text": "escenario…",
+          "start": 139.77,
+          "end": 140.485
+        },
+        {
+          "text": "y",
+          "start": 140.485,
+          "end": 140.627
+        },
+        {
+          "text": "cambia",
+          "start": 140.627,
+          "end": 141.056
+        },
+        {
+          "text": "la",
+          "start": 141.056,
+          "end": 141.199
+        },
+        {
+          "text": "química.",
+          "start": 141.199,
+          "end": 141.77
+        }
+      ]
+    }
+  ],
+  "interactive_pause_added": true
+}

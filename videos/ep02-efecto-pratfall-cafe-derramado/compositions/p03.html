@@ -1,0 +1,17 @@
+<template><style>
+      #root{position:absolute;inset:0;overflow:hidden;background:#0f1428;font-family:"Outfit",sans-serif;color:#f8fafc;}
+      .card{position:absolute;left:54px;right:54px;border-radius:26px;padding:24px 28px;display:flex;align-items:center;justify-content:space-between;}
+      #c1{top:160px;background:linear-gradient(90deg,#172e4c,#1e3a5f);border:3px solid #60a5fa;}
+      #c2{top:405px;background:linear-gradient(90deg,#242430,#1b1b24);border:3px solid #64748b;}
+      .num{font-family:"JetBrains Mono",monospace;font-size:66px;font-weight:900;}
+      .t{font-size:28px;font-weight:800;}.s{font-size:19px;color:#cbd5e1;margin-top:4px;}
+      #chk{display:flex;gap:8px;margin-top:10px;}
+    </style><div id="root" data-composition-id="p03" data-width="720" data-height="1280">
+      <div id="c1" class="card" data-layout-ignore><div><div class="t">BRILLANTE</div><div class="s">Responde casi todo bien</div><div id="chk"><img src="assets/stickers/check.png" width="34" height="34" alt="" style="display:block;width:34px;height:34px;object-fit:contain;filter:drop-shadow(0 12px 24px rgba(0,0,0,0.46));"/><img src="assets/stickers/check.png" width="34" height="34" alt="" style="display:block;width:34px;height:34px;object-fit:contain;filter:drop-shadow(0 12px 24px rgba(0,0,0,0.46));"/><img src="assets/stickers/check.png" width="34" height="34" alt="" style="display:block;width:34px;height:34px;object-fit:contain;filter:drop-shadow(0 12px 24px rgba(0,0,0,0.46));"/><img src="assets/stickers/check.png" width="34" height="34" alt="" style="display:block;width:34px;height:34px;object-fit:contain;filter:drop-shadow(0 12px 24px rgba(0,0,0,0.46));"/></div></div><div id="n1" class="num" style="color:#7dd3fc;">92%</div></div>
+      <div id="c2" class="card" data-layout-ignore><div><div class="t">PROMEDIO</div><div class="s">Duda y acierta poco</div></div><div id="n2" class="num" style="color:#94a3b8;">30%</div></div>
+    </div><script>
+      const tl=gsap.timeline({paused:true});
+      tl.fromTo("#c1",{x:-80,opacity:0},{x:0,opacity:1,duration:0.6,ease:"expo.out"},0.2);
+      tl.fromTo("#c2",{x:80,opacity:0},{x:0,opacity:1,duration:0.6,ease:"expo.out"},1.4);
+      window.__timelines["p03"]=tl;tl.seek(0);
+    </script></template>

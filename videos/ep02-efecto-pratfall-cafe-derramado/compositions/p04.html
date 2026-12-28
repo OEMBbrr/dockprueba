@@ -1,0 +1,17 @@
+<template><style>
+      #root{position:absolute;inset:0;overflow:hidden;background:#f7efe3;font-family:"Outfit",sans-serif;color:#1c120d;}
+      #bam{position:absolute;left:0;right:0;top:115px;text-align:center;font-size:66px;font-weight:900;color:#b91c1c;letter-spacing:-0.03em;}
+      #cup{position:absolute;left:50%;top:270px;margin-left:-90px;z-index:6;}
+      #sub{position:absolute;left:54px;right:54px;top:590px;text-align:center;font-size:28px;font-weight:800;color:#451a03;}
+    </style><div id="root" data-composition-id="p04" data-width="720" data-height="1280">
+      <div id="bam" data-layout-ignore>¡SPLASH!</div>
+      <div id="cup" data-layout-ignore><img src="assets/stickers/coffee.png" width="180" height="180" alt="" style="display:block;width:180px;height:180px;object-fit:contain;filter:drop-shadow(0 12px 24px rgba(0,0,0,0.46));"/></div>
+      <svg viewBox="0 0 720 760" width="720" height="760" style="position:absolute;top:0;left:0;" data-layout-ignore><circle id="dr0" cx="244" cy="482" r="10" fill="#5c3420"/><circle id="dr1" cx="276" cy="468" r="16" fill="#5c3420"/><circle id="dr2" cx="308" cy="454" r="22" fill="#5c3420"/><circle id="dr3" cx="340" cy="440" r="10" fill="#5c3420"/><circle id="dr4" cx="372" cy="454" r="16" fill="#5c3420"/><circle id="dr5" cx="404" cy="468" r="22" fill="#5c3420"/><circle id="dr6" cx="436" cy="482" r="10" fill="#5c3420"/></svg>
+      <div id="sub" data-layout-ignore>Un accidente real en plena grabación</div>
+    </div><script>
+      const tl=gsap.timeline({paused:true});
+      tl.fromTo("#cup",{rotation:0,y:-30},{rotation:58,y:25,duration:0.8,ease:"bounce.out"},0.3);
+      tl.fromTo("#bam",{scale:2.2,opacity:0},{scale:1,opacity:1,duration:0.38,ease:"back.out(1.7)"},0.55);
+      for(let i=0;i<7;i++){tl.fromTo("#dr"+i,{y:-30,opacity:0,scale:0.3},{y:70+(i%3)*26,opacity:0.95,scale:1.1,duration:0.9,ease:"power2.out",immediateRender:false},0.75+i*0.08);}
+      window.__timelines["p04"]=tl;tl.seek(0);
+    </script></template>

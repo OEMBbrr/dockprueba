@@ -1,0 +1,31 @@
+<template><style>
+      #root{position:absolute;inset:0;overflow:hidden;background:#0d141b;font-family:"Outfit",sans-serif;color:#f8fafc;}
+      #d-top{position:absolute;inset:0;clip-path:polygon(0 0,100% 0,100% 38%,0 66%);}
+      #d-bot{position:absolute;inset:0;clip-path:polygon(0 66%,100% 38%,100% 100%,0 100%);}
+      #slash-svg{position:absolute;inset:0;width:720px;height:1280px;pointer-events:none;z-index:8;}
+      .chip{position:absolute;padding:12px 22px;border-radius:18px;background:rgba(9,13,20,0.86);z-index:9;}
+      #c1{left:38px;top:96px;border:2px solid #94a3b8;}
+      #c2{right:38px;top:940px;border:2px solid #f87171;}
+      .ck{font-size:17px;font-weight:800;letter-spacing:0.06em;color:#cbd5e1;}
+      .cv{font-family:"JetBrains Mono",monospace;font-size:42px;font-weight:900;}
+    </style><div id="root" data-composition-id="b04" data-width="720" data-height="1280">
+      <div id="d-top"><svg id="b4a" viewBox="0 0 720 1280" width="720" height="1280"></svg></div>
+      <div id="d-bot"><svg id="b4b" viewBox="0 0 720 1280" width="720" height="1280"></svg></div>
+      <svg id="slash-svg" viewBox="0 0 720 1280" width="720" height="1280" data-layout-ignore>
+        <line x1="-10" y1="849.8" x2="730" y2="481.4" stroke="rgba(251,191,36,0.35)" stroke-width="20"/>
+        <line x1="-10" y1="849.8" x2="730" y2="481.4" stroke="#fbbf24" stroke-width="7"/>
+      </svg>
+      <div id="c1" class="chip" data-layout-ignore><div class="ck">PUENTE BAJO</div><div class="cv" style="color:#94a3b8;">64 BPM</div></div>
+      <div id="c2" class="chip" data-layout-ignore><div class="ck">PUENTE ALTO</div><div class="cv" style="color:#f87171;">118 BPM</div></div>
+    </div><script>
+      document.getElementById("b4a").innerHTML=window.Sets.svgParkBridge("b4a")+window.Rig.svgCharacter("b4d","diego",{x:120,y:682,facing:1,scale:0.72});
+      document.getElementById("b4b").innerHTML=window.Sets.svgCanyonBridge("b4b");
+      const tl=gsap.timeline({paused:true});
+      tl.fromTo("#d-top",{x:-50},{x:0,duration:0.7,ease:"expo.out"},0);
+      tl.fromTo("#d-bot",{x:50},{x:0,duration:0.7,ease:"expo.out"},0);
+      tl.fromTo("#c1",{scale:0.7,opacity:0},{scale:1,opacity:1,duration:0.5,ease:"back.out(1.6)"},0.5);
+      tl.fromTo("#c2",{scale:0.7,opacity:0},{scale:1,opacity:1,duration:0.5,ease:"back.out(1.6)"},1.3);
+      tl.to("#b4b-bridge",{rotation:2,duration:2.0,ease:"sine.inOut",svgOrigin:"360 720"},1.0);
+      tl.to("#b4b-bridge",{rotation:-2,duration:2.0,ease:"sine.inOut",svgOrigin:"360 720"},3.0);
+      window.__timelines["b04"]=tl;tl.seek(0);
+    </script></template>

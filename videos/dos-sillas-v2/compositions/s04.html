@@ -1,0 +1,260 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #090b10; font-family: "Outfit", sans-serif; }
+    
+    .stage-box { position: absolute; inset: 0; width: 720px; height: 1280px; overflow: hidden; }
+    .stage-svg { position: absolute; left: 0; top: 0; width: 720px; height: 1280px; }
+    .gray-world { filter: saturate(0.06) brightness(0.92); }
+    
+    #r2-dark { background: #090d14; }
+    #r2-cafe-wrap { position: absolute; inset: 0; width: 720px; height: 1280px; transform-origin: 28% 58%; }
+    #r2-step { position: absolute; left: 32px; top: 52px; width: 52px; height: 52px; border-radius: 999px; background: linear-gradient(135deg, #fde68a, #d97706); color: #1c120d; font-size: 28px; font-weight: 800; display: flex; align-items: center; justify-content: center; z-index: 12; }
+
+    /* Compact live HUD strip at top (never replaces the animated characters!) */
+    #r2-hud { position: absolute; left: 102px; right: 32px; top: 44px; height: 132px; background: rgba(9, 13, 20, 0.72); border: 1.5px solid rgba(248, 113, 113, 0.35); border-radius: 22px; display: flex; align-items: center; justify-content: space-between; padding: 10px 22px; z-index: 9; }
+    #r2-sw-wrap { display: flex; flex-direction: column; align-items: center; gap: 2px; }
+    #r2-dial-box { display: flex; flex-direction: column; align-items: center; }
+    #r2-dial-wrap { position: relative; width: 138px; height: 84px; }
+    #r2-needle { position: absolute; left: 66px; top: 24px; width: 5px; height: 48px; background: #f8fafc; border-radius: 99px; transform-origin: 50% 100%; z-index: 2; }
+    #r2-dial-cap { position: absolute; left: 61px; top: 64px; width: 15px; height: 15px; border-radius: 999px; background: #ef4444; z-index: 3; }
+    #r2-dial-val { font-family: "JetBrains Mono", monospace; font-size: 22px; font-weight: 800; color: #f87171; line-height: 1; margin-top: 2px; }
+    #r2-ecg-box { width: 220px; height: 74px; overflow: hidden; }
+    #r2-ecg-svg { width: 440px; height: 74px; }
+
+    /* Floating 3D Fluent sticker reactions & bragging cards */
+    .r2-fx { position: absolute; z-index: 9; opacity: 0; pointer-events: none; }
+    #r2-sweat { left: 102px; top: 585px; }
+    #r2-anxious { left: 82px; top: 445px; }
+    #r2-phone-pop { left: 266px; top: 455px; display: flex; align-items: center; gap: 6px; }
+    #r2-bell-wrap { position: relative; }
+    #r2-ping-badge { position: absolute; right: -6px; top: -8px; background: #ef4444; color: #ffffff; font-size: 18px; font-weight: 800; border-radius: 999px; padding: 2px 8px; border: 2px solid #0f172a; }
+    #r2-roll { left: 538px; top: 472px; }
+
+    /* e09 bragging 3D sticker cards bursting around cocky Diego */
+    .r2-brag { position: absolute; z-index: 9; opacity: 0; pointer-events: none; display: flex; align-items: center; gap: 8px; padding: 10px 14px; border-radius: 999px; background: rgba(15, 23, 42, 0.88); border: 2px solid rgba(251, 191, 36, 0.65); box-shadow: 0 14px 32px rgba(0,0,0,0.5); }
+    #r2-b-psi { left: 28px; top: 235px; }
+    #r2-b-neg { left: 190px; top: 375px; }
+    #r2-b-neg-x2 { font-size: 32px; font-weight: 900; color: #fde68a; margin-left: 2px; }
+    #r2-b-int { right: 28px; top: 225px; border-color: rgba(248, 113, 113, 0.8); }
+    #r2-ego-ring { position: absolute; left: 48px; top: 490px; width: 320px; height: 320px; border-radius: 999px; border: 5px solid rgba(239, 68, 68, 0.55); opacity: 0; z-index: 7; pointer-events: none; }
+
+    /* Polarity break: full-bleed warm ivory/cream canvas (ref_04 / ref_11!) */
+    #r2-cream { position: absolute; inset: 0; width: 720px; height: 1280px; background: #f6efe4; opacity: 0; z-index: 10; overflow: hidden; }
+    #r2-cream-svg { position: absolute; inset: 0; width: 720px; height: 1280px; }
+    #r2-cream-beam { position: absolute; left: 222px; top: 635px; width: 276px; height: 24px; z-index: 11; opacity: 0; }
+    #r2-3s-badge { position: absolute; left: 0; right: 0; top: 175px; display: flex; flex-direction: column; align-items: center; z-index: 11; opacity: 0; }
+    #r2-3s-num { font-size: 56px; font-weight: 800; color: #1c120d; margin-top: 8px; letter-spacing: -0.03em; }
+  </style>
+  <div id="root" data-composition-id="s04" data-width="720" data-height="1280">
+    <div id="r2-dark" class="stage-box">
+      <div id="r2-cafe-wrap" class="gray-world">
+        <svg id="r2-svg-cafe" class="stage-svg" viewBox="0 0 720 1280"></svg>
+      </div>
+
+      <div id="r2-ego-ring" data-layout-ignore></div>
+
+      <div id="r2-hud" data-layout-ignore>
+        <div id="r2-sw-wrap"><div id="r2-sw"></div></div>
+        <div id="r2-dial-box">
+          <div id="r2-dial-wrap">
+            <svg viewBox="0 0 138 84" width="138" height="84">
+              <path d="M16,72 A53,53 0 0,1 122,72" fill="none" stroke="rgba(255,255,255,0.16)" stroke-width="12" stroke-linecap="round"/>
+              <path id="r2-dial-arc" d="M16,72 A53,53 0 0,1 122,72" fill="none" stroke="#ef4444" stroke-width="12" stroke-linecap="round" pathLength="100" stroke-dasharray="100 120" stroke-dashoffset="100"/>
+            </svg>
+            <div id="r2-needle"></div>
+            <div id="r2-dial-cap"></div>
+          </div>
+          <div id="r2-dial-val">22%</div>
+        </div>
+        <div id="r2-ecg-box">
+          <svg id="r2-ecg-svg" viewBox="0 0 440 74">
+            <path fill="none" stroke="#ef4444" stroke-width="4.5" stroke-linejoin="round"
+                  d="M0,38 L22,38 L34,8 L46,66 L58,18 L70,56 L82,38 L110,38 L122,8 L134,66 L146,18 L158,56 L170,38 L198,38 L210,8 L222,66 L234,18 L246,56 L258,38 L286,38 L298,8 L310,66 L322,18 L334,56 L346,38 L374,38 L386,8 L398,66 L410,18 L422,56 L440,38"/>
+          </svg>
+        </div>
+      </div>
+
+      <!-- e08 live 3D reaction stickers -->
+      <div id="r2-sweat" class="r2-fx" data-layout-ignore></div>
+      <div id="r2-anxious" class="r2-fx" data-layout-ignore></div>
+      <div id="r2-phone-pop" class="r2-fx" data-layout-ignore>
+        <div id="r2-ph-img"></div>
+        <div id="r2-bell-wrap"><div id="r2-bell-img"></div><div id="r2-ping-badge">+3</div></div>
+      </div>
+      <div id="r2-roll" class="r2-fx" data-layout-ignore></div>
+
+      <!-- e09 bragging 3D sticker cards -->
+      <div id="r2-b-psi" class="r2-brag" data-layout-ignore><div id="r2-ic-brain"></div><div id="r2-ic-books"></div></div>
+      <div id="r2-b-neg" class="r2-brag" data-layout-ignore><div id="r2-ic-brief"></div><div id="r2-ic-chart"></div><span id="r2-b-neg-x2">×2</span></div>
+      <div id="r2-b-int" class="r2-brag" data-layout-ignore><div id="r2-ic-bolt"></div><div id="r2-ic-fire"></div><div id="r2-ic-sun"></div></div>
+    </div>
+
+    <div id="r2-cream">
+      <svg id="r2-cream-svg" viewBox="0 0 720 1280"></svg>
+      <div id="r2-3s-badge" data-layout-ignore>
+        <svg viewBox="0 0 110 110" width="104" height="104">
+          <circle cx="55" cy="55" r="46" fill="none" stroke="rgba(28,18,13,0.14)" stroke-width="8"/>
+          <circle id="r2-3s-arc" cx="55" cy="55" r="46" fill="none" stroke="#d97706" stroke-width="8" stroke-linecap="round" pathLength="100" stroke-dasharray="100 120" stroke-dashoffset="102" transform="rotate(-90 55 55)"/>
+          <circle cx="55" cy="55" r="10" fill="#d97706"/>
+        </svg>
+        <div id="r2-3s-num">3 s</div>
+      </div>
+      <svg id="r2-cream-beam" viewBox="0 0 276 24" data-layout-ignore>
+        <line id="r2-beam-l" x1="0" y1="12" x2="276" y2="12" stroke="#d97706" stroke-width="4" stroke-dasharray="10 8"/>
+        <circle cx="0" cy="12" r="6" fill="#d97706"/><circle cx="276" cy="12" r="6" fill="#d97706"/>
+      </svg>
+    </div>
+
+    <div id="r2-step">2</div>
+  </div>
+  <script>
+    (function () {
+      const R = window.Rig;
+      document.getElementById("r2-svg-cafe").innerHTML =
+        R.svgCafeSceneV("s4c", "cold", { floorY: 1006 }) +
+        R.svgCharacter("s4-diego", "diego", { x: 185, y: 910, facing: 1, scale: 0.94 }) +
+        R.svgCharacter("s4-sofia-c", "sofia", { x: 535, y: 910, facing: -1, scale: 0.94, prop: "cup" }) +
+        R.svgTableAndPropsV("s4c", "cold", { floorY: 1006, book: true });
+
+      document.getElementById("r2-sw").innerHTML = R.ICONS.stopwatch;
+      document.getElementById("r2-sweat").innerHTML = R.ICONS.sweat;
+      document.getElementById("r2-anxious").innerHTML = R.ICONS.anxious;
+      document.getElementById("r2-ph-img").innerHTML = R.ICONS.phoneIcon;
+      document.getElementById("r2-bell-img").innerHTML = R.ICONS.bell;
+      document.getElementById("r2-roll").innerHTML = R.ICONS.rollingEyes;
+      document.getElementById("r2-ic-brain").innerHTML = R.ICONS.brain;
+      document.getElementById("r2-ic-books").innerHTML = R.ICONS.books;
+      document.getElementById("r2-ic-brief").innerHTML = R.ICONS.briefcase;
+      document.getElementById("r2-ic-chart").innerHTML = R.ICONS.chart;
+      document.getElementById("r2-ic-bolt").innerHTML = R.ICONS.bolt;
+      document.getElementById("r2-ic-fire").innerHTML = R.ICONS.fire;
+      document.getElementById("r2-ic-sun").innerHTML = R.ICONS.sunglasses;
+
+      // Full-bleed cream break stage: Mateo & Sofia warm minimalist silhouettes in calm presence!
+      document.getElementById("r2-cream-svg").innerHTML =
+        `<rect width="720" height="1280" fill="#f6efe4"/>
+         <circle cx="360" cy="640" r="320" fill="rgba(251,191,36,0.16)"/>
+         <rect x="0" y="948" width="720" height="332" fill="#e8ddd0"/>` +
+        R.svgCharacter("s4-mateo", "mateo", { x: 185, y: 865, facing: 1, scale: 0.98 }) +
+        R.svgCharacter("s4-sofia", "sofia", { x: 535, y: 865, facing: -1, scale: 0.98 });
+
+      const tl = gsap.timeline({ paused: true });
+      const valObj = { v: 22 };
+      const valEl = document.getElementById("r2-dial-val");
+
+      // Continuous café life + fast anxious dial/stopwatch/scrolling ECG across ALL 14.7s!
+      R.addBreath(tl, "s4-diego", 0, 14.686, 1.35, 0.025);
+      R.addBreath(tl, "s4-sofia-c", 0, 14.686, 2.8, 0.015);
+      R.addBlinks(tl, "s4-diego", [0.7, 2.0, 3.3, 4.9, 6.2, 8.1, 9.6, 11.4, 13.0]);
+      R.addBlinks(tl, "s4-sofia-c", [1.5, 4.6, 7.8, 11.0]);
+      R.addSteam(tl, "s4c", 0, 14.686, 1.05);
+      R.addRain(tl, "s4c", 0, 14.686);
+
+      tl.fromTo("#r2-needle", { rotation: -78 }, { rotation: 78, duration: 3.4, ease: "power2.inOut" }, 0.0);
+      tl.to("#r2-dial-arc", { strokeDashoffset: 4, autoRound: false, duration: 3.4, ease: "power2.inOut" }, 0.0);
+      tl.to(valObj, { v: 98, duration: 3.4, ease: "power2.inOut", onUpdate: () => { valEl.textContent = Math.round(valObj.v) + "%"; } }, 0.0);
+      // Dial jitter stays live instead of freezing!
+      for (let j = 0; j < 18; j++) {
+        const jt = 3.5 + j * 0.6;
+        if (jt + 0.55 < 14.686) {
+          tl.to("#r2-needle", { rotation: j % 2 === 0 ? 64 : 80, duration: 0.3, ease: "sine.inOut" }, jt);
+        }
+      }
+      // Stopwatch wobbles continuously across e08-e09
+      for (let k = 0; k < 24; k++) {
+        const kt = k * 0.6;
+        if (kt + 0.55 < 14.686) {
+          tl.to("#r2-sw", { rotation: k % 2 === 0 ? 12 : -12, scale: k % 2 === 0 ? 1.08 : 0.96, duration: 0.3, ease: "sine.inOut" }, kt);
+        }
+      }
+      // ECG scrolls endlessly left-to-right across the entire dark segment!
+      for (let e = 0; e < 7; e++) {
+        const et = e * 2.1;
+        if (et < 14.686) {
+          tl.fromTo("#r2-ecg-svg", { x: 0 }, { x: -220, duration: 2.1, ease: "none", immediateRender: false }, et);
+        }
+      }
+
+      // e08: Diego speeds up, talks nonstop, gestures wildly, sweats, panics at silence, checks buzzing phone!
+      R.setMood(tl, "s4-diego", 0.05, "nervous");
+      R.setMood(tl, "s4-sofia-c", 0.05, "neutral");
+      R.addLipSync(tl, "s4-diego", [{"text": "Minuto", "start": 46.487, "end": 46.858}, {"text": "tres.", "start": 46.858, "end": 47.23}, {"text": "Diego", "start": 47.23, "end": 47.602}, {"text": "acelera:", "start": 47.602, "end": 47.973}, {"text": "gesticula", "start": 47.973, "end": 48.345}, {"text": "demasiado,", "start": 48.345, "end": 48.716}, {"text": "le", "start": 48.716, "end": 49.087}, {"text": "teme", "start": 49.087, "end": 49.459}, {"text": "al", "start": 49.459, "end": 49.831}, {"text": "silencio", "start": 49.831, "end": 50.202}, {"text": "y", "start": 50.202, "end": 50.574}, {"text": "revisa", "start": 50.574, "end": 50.945}, {"text": "el", "start": 50.945, "end": 51.317}, {"text": "celular", "start": 51.317, "end": 51.688}, {"text": "cada", "start": 51.688, "end": 52.059}, {"text": "diez", "start": 52.059, "end": 52.431}, {"text": "segundos", "start": 52.431, "end": 52.803}, {"text": "para", "start": 52.803, "end": 53.174}, {"text": "parecer", "start": 53.174, "end": 53.546}, {"text": "importante.", "start": 53.546, "end": 53.917}], 46.487, "talk");
+      for (let g = 0; g < 9; g++) {
+        const gt = 0.2 + g * 0.42;
+        if (gt + 0.38 < 4.83) {
+          tl.to("#s4-diego-arm-front", { rotation: g % 2 === 0 ? -34 : 14, duration: 0.21, ease: "power2.inOut", svgOrigin: "-14 -130" }, gt);
+          tl.to("#s4-diego-torso", { rotation: g % 2 === 0 ? 10 : -3, duration: 0.21, ease: "sine.inOut", svgOrigin: "0 0" }, gt);
+        }
+      }
+      // Looping sweat droplets off Diego's temple
+      for (let s = 0; s < 5; s++) {
+        const st = 0.5 + s * 1.4;
+        if (st + 1.1 < 7.71) {
+          tl.fromTo("#r2-sweat", { opacity: 0, y: 0, scale: 0.6 }, { opacity: 0.95, y: 36, scale: 1.05, duration: 0.85, ease: "power1.in", immediateRender: false }, st);
+          tl.to("#r2-sweat", { opacity: 0, duration: 0.2 }, st + 0.88);
+        }
+      }
+      // Anxious face sticker pops on "silencio" and bobs!
+      tl.fromTo("#r2-anxious", { opacity: 0, scale: 0.3, y: 20 }, { opacity: 1, scale: 1, y: 0, duration: 0.32, ease: "back.out(1.7)", immediateRender: false }, 3.344);
+      tl.to("#r2-anxious", { y: -12, duration: 0.7, ease: "sine.inOut" }, 3.694);
+      tl.to("#r2-anxious", { y: 4, duration: 0.7, ease: "sine.inOut" }, 4.394);
+      R.setMood(tl, "s4-sofia-c", 1.8, "skeptical");
+
+      // Phone check beat: Diego raises phone right to his face, phone + bell +3 vibrate frantically!
+      tl.to("#s4-diego-arm-front", { rotation: -56, duration: 0.32, ease: "back.out(1.6)", svgOrigin: "-14 -130" }, 4.83);
+      tl.to("#s4-diego-head", { rotation: 16, y: 8, duration: 0.28, svgOrigin: "0 -168" }, 4.83);
+      tl.fromTo("#r2-phone-pop", { opacity: 0, scale: 0.3, y: 35 }, { opacity: 1, scale: 1.05, y: 0, duration: 0.3, ease: "back.out(1.7)", immediateRender: false }, 4.83);
+      for (let v = 0; v < 8; v++) {
+        const vt = 5.15 + v * 0.22;
+        if (vt + 0.18 < 7.71) {
+          tl.to("#r2-phone-pop", { rotation: v % 2 === 0 ? 11 : -11, x: v % 2 === 0 ? 6 : -6, duration: 0.11 }, vt);
+        }
+      }
+      R.setMood(tl, "s4-sofia-c", 7.059, "closed");
+      tl.fromTo("#r2-roll", { opacity: 0, scale: 0.3, y: 20 }, { opacity: 1, scale: 1, y: 0, duration: 0.35, ease: "back.out(1.7)", immediateRender: false }, 7.059);
+      tl.to("#r2-roll", { y: -10, duration: 0.8, ease: "sine.inOut" }, 7.419);
+
+      // e09: Push-in camera cut to cocky Diego + word-synced 3D bragging sticker cards bursting & floating!
+      tl.to("#r2-phone-pop, #r2-anxious, #r2-sweat, #r2-roll", { opacity: 0, scale: 0.6, duration: 0.22 }, 7.59);
+      tl.to("#r2-cafe-wrap", { scale: 1.10, x: 16, y: 8, duration: 0.58, ease: "expo.out" }, 7.71);
+      R.setMood(tl, "s4-diego", 7.71, "cocky");
+      R.addLipSync(tl, "s4-diego", [{"text": "Es", "start": 54.197, "end": 54.591}, {"text": "que", "start": 54.591, "end": 54.985}, {"text": "yo", "start": 54.985, "end": 55.379}, {"text": "estudio", "start": 55.379, "end": 55.773}, {"text": "psicología,", "start": 55.773, "end": 56.166}, {"text": "tengo", "start": 56.166, "end": 56.56}, {"text": "dos", "start": 56.56, "end": 56.954}, {"text": "negocios", "start": 56.954, "end": 57.348}, {"text": "y", "start": 57.348, "end": 57.742}, {"text": "todos", "start": 57.742, "end": 58.136}, {"text": "me", "start": 58.136, "end": 58.53}, {"text": "dicen", "start": 58.53, "end": 58.924}, {"text": "que", "start": 58.924, "end": 59.317}, {"text": "soy", "start": 59.317, "end": 59.711}, {"text": "intenso", "start": 59.711, "end": 60.105}, {"text": "pero", "start": 60.105, "end": 60.499}, {"text": "inolvidable.", "start": 60.499, "end": 60.893}], 46.487, "smile");
+      for (let g = 0; g < 8; g++) {
+        const gt = 7.91 + g * 0.72;
+        if (gt + 0.6 < 14.686) {
+          tl.to("#s4-diego-arm-front", { rotation: g % 2 === 0 ? -42 : -6, duration: 0.36, ease: "power2.inOut", svgOrigin: "-14 -130" }, gt);
+        }
+      }
+      tl.fromTo("#r2-b-psi", { opacity: 0, scale: 0.3, rotation: -14, y: 30 }, { opacity: 1, scale: 1, rotation: -4, y: 0, duration: 0.36, ease: "back.out(1.7)", immediateRender: false }, 9.286);
+      tl.to("#r2-b-psi", { y: -12, rotation: -1, duration: 1.6, ease: "sine.inOut" }, 9.686);
+      tl.to("#r2-b-psi", { y: 2, rotation: -6, duration: 1.6, ease: "sine.inOut" }, 11.286);
+
+      tl.fromTo("#r2-b-neg", { opacity: 0, scale: 0.3, rotation: 10, y: 30 }, { opacity: 1, scale: 1, rotation: 3, y: 0, duration: 0.36, ease: "back.out(1.7)", immediateRender: false }, 10.467);
+      tl.to("#r2-b-neg", { y: -14, rotation: 0, duration: 1.5, ease: "sine.inOut" }, 10.867);
+      tl.to("#r2-b-neg", { y: 4, rotation: 5, duration: 1.5, ease: "sine.inOut" }, 12.367);
+
+      tl.fromTo("#r2-b-int", { opacity: 0, scale: 0.3, rotation: 14, y: 30 }, { opacity: 1, scale: 1.04, rotation: 4, y: 0, duration: 0.36, ease: "back.out(1.8)", immediateRender: false }, 13.224);
+      tl.to("#r2-b-int", { scale: 1.12, y: -10, duration: 0.9, ease: "sine.inOut" }, 13.624);
+      tl.fromTo("#r2-ego-ring", { opacity: 0.9, scale: 0.4 }, { opacity: 0, scale: 1.85, duration: 1.1, ease: "power2.out", immediateRender: false }, 13.224);
+      tl.to("#r2-ego-ring", { opacity: 0.75, scale: 0.5, duration: 0.01 }, 14.374);
+      tl.to("#r2-ego-ring", { opacity: 0, scale: 1.95, duration: 1.0, ease: "power2.out" }, 14.384);
+
+      // Corte sólido crema (clipPath sin transparencia = cero frame fantasma al entrar y al salir!)
+      tl.set("#r2-b-psi, #r2-b-neg, #r2-b-int, #r2-hud", { opacity: 0 }, 14.686);
+      tl.set("#r2-cream", { opacity: 1 }, 14.686);
+      tl.fromTo("#r2-cream", { clipPath: "inset(0 0 100% 0)" }, { clipPath: "inset(0 0 0% 0)", duration: 0.45, ease: "expo.out", immediateRender: false }, 14.686);
+      R.addBreath(tl, "s4-mateo", 14.686, 22.936, 3.4, 0.015);
+      R.addBreath(tl, "s4-sofia", 14.686, 22.936, 3.2, 0.015);
+      R.addBlinks(tl, "s4-mateo", [16.486, 19.486]);
+      R.addBlinks(tl, "s4-sofia", [17.086, 20.086]);
+      R.setMood(tl, "s4-mateo", 14.686, "calm");
+      R.setMood(tl, "s4-sofia", 14.686, "engaged");
+      tl.fromTo("#r2-3s-badge", { opacity: 0, y: -16 }, { opacity: 1, y: 0, duration: 0.35, ease: "expo.out", immediateRender: false }, 14.886);
+      tl.to("#r2-3s-arc", { strokeDashoffset: 0, autoRound: false, duration: 3.0, ease: "none" }, 15.186);
+      tl.fromTo("#r2-cream-beam", { opacity: 0, scaleX: 0, transformOrigin: "left center" }, { opacity: 0.95, scaleX: 1, duration: 0.65, ease: "power3.out", immediateRender: false }, 15.386);
+      tl.to("#r2-beam-l", { strokeDashoffset: -110, duration: 4.5, ease: "none" }, 15.686);
+      window.__timelines["s04"] = tl;
+      tl.seek(0);
+    })();
+  </script>
+</template>

@@ -1,0 +1,20 @@
+<template><style>
+      #root{position:absolute;inset:0;overflow:hidden;background:linear-gradient(180deg,#1a1614,#0c0a09);font-family:"Outfit",sans-serif;color:#f8fafc;}
+      #deck{position:absolute;left:56px;right:56px;top:160px;height:560px;border-radius:30px;background:#262320;border:5px solid #57534e;box-shadow:0 36px 72px rgba(0,0,0,0.65);}
+      #lbl{position:absolute;left:0;right:0;top:92px;text-align:center;font-family:"JetBrains Mono",monospace;font-size:24px;font-weight:800;color:#fde68a;letter-spacing:0.12em;}
+    </style><div id="root" data-composition-id="p02" data-width="720" data-height="1280">
+      <div id="lbl" data-layout-ignore>ELLIOT ARONSON · CINTA 1966</div>
+      <div id="deck" data-layout-ignore>
+        <svg viewBox="0 0 608 560" width="608" height="560">
+          <g id="rl1"><circle cx="168" cy="245" r="105" fill="#1e293b" stroke="#cbd5e1" stroke-width="8"/><circle cx="168" cy="245" r="68" fill="#0f172a"/><line x1="82" y1="245" x2="254" y2="245" stroke="#94a3b8" stroke-width="10"/><line x1="168" y1="159" x2="168" y2="331" stroke="#94a3b8" stroke-width="10"/><circle cx="168" cy="245" r="22" fill="#fbbf24"/></g><g id="rl2"><circle cx="440" cy="245" r="105" fill="#1e293b" stroke="#cbd5e1" stroke-width="8"/><circle cx="440" cy="245" r="68" fill="#0f172a"/><line x1="354" y1="245" x2="526" y2="245" stroke="#94a3b8" stroke-width="10"/><line x1="440" y1="159" x2="440" y2="331" stroke="#94a3b8" stroke-width="10"/><circle cx="440" cy="245" r="22" fill="#fbbf24"/></g>
+          <rect x="78" y="388" width="452" height="12" rx="6" fill="#09090b"/>
+        </svg>
+      </div>
+      <svg viewBox="0 0 720 680" width="720" height="680" style="position:absolute;top:0;left:0;" data-layout-ignore><rect id="vu0" x="118" y="585" width="26" height="58" rx="6" fill="#34d399"/><rect id="vu1" x="156" y="585" width="26" height="58" rx="6" fill="#34d399"/><rect id="vu2" x="194" y="585" width="26" height="58" rx="6" fill="#34d399"/><rect id="vu3" x="232" y="585" width="26" height="58" rx="6" fill="#34d399"/><rect id="vu4" x="270" y="585" width="26" height="58" rx="6" fill="#34d399"/><rect id="vu5" x="308" y="585" width="26" height="58" rx="6" fill="#34d399"/><rect id="vu6" x="346" y="585" width="26" height="58" rx="6" fill="#34d399"/><rect id="vu7" x="384" y="585" width="26" height="58" rx="6" fill="#fbbf24"/><rect id="vu8" x="422" y="585" width="26" height="58" rx="6" fill="#fbbf24"/><rect id="vu9" x="460" y="585" width="26" height="58" rx="6" fill="#fbbf24"/><rect id="vu10" x="498" y="585" width="26" height="58" rx="6" fill="#ef4444"/><rect id="vu11" x="536" y="585" width="26" height="58" rx="6" fill="#ef4444"/><rect id="vu12" x="574" y="585" width="26" height="58" rx="6" fill="#ef4444"/></svg>
+    </div><script>
+      const tl=gsap.timeline({paused:true});
+      tl.to("#rl1",{rotation:540,duration:10.35,ease:"none",svgOrigin:"168 245"},0);
+      tl.to("#rl2",{rotation:540,duration:10.35,ease:"none",svgOrigin:"440 245"},0);
+      for(let k=0;k<12;k++){for(let i=0;i<13;i++){const h=0.2+((k*7+i*5)%9)*0.1;tl.to("#vu"+i,{scaleY:h,transformOrigin:"bottom center",duration:0.35},k*0.72);}}
+      window.__timelines["p02"]=tl;tl.seek(0);
+    </script></template>

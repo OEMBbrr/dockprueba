@@ -1,0 +1,1965 @@
+{
+  "titulo": "Dos sillas, misma noche",
+  "formato": "9:16",
+  "fps": 24,
+  "total_duration": 117.535,
+  "escenas": [
+    {
+      "id": "e01",
+      "personaje": "narrador",
+      "acto": "acto1",
+      "locucion": "Misma cafetería. Misma noche. La misma mesa junto a la ventana. Dos hombres con exactamente el mismo objetivo… y dos resultados opuestos.",
+      "start": 0.0,
+      "end": 10.25,
+      "duration": 10.25,
+      "pausa_despues": 0.28,
+      "palabras_clave": [
+        "misma",
+        "opuestos"
+      ],
+      "words": [
+        {
+          "text": "Misma",
+          "start": 0.04,
+          "end": 0.49
+        },
+        {
+          "text": "cafetería.",
+          "start": 0.49,
+          "end": 1.44
+        },
+        {
+          "text": "Misma",
+          "start": 1.44,
+          "end": 1.93
+        },
+        {
+          "text": "noche.",
+          "start": 1.93,
+          "end": 2.66
+        },
+        {
+          "text": "La",
+          "start": 2.66,
+          "end": 2.8
+        },
+        {
+          "text": "misma",
+          "start": 2.8,
+          "end": 3.17
+        },
+        {
+          "text": "mesa",
+          "start": 3.17,
+          "end": 3.46
+        },
+        {
+          "text": "junto",
+          "start": 3.46,
+          "end": 3.9
+        },
+        {
+          "text": "a",
+          "start": 3.9,
+          "end": 3.94
+        },
+        {
+          "text": "la",
+          "start": 3.94,
+          "end": 4.05
+        },
+        {
+          "text": "ventana.",
+          "start": 4.05,
+          "end": 4.6
+        },
+        {
+          "text": "Dos",
+          "start": 4.6,
+          "end": 4.87
+        },
+        {
+          "text": "hombres",
+          "start": 4.87,
+          "end": 5.5
+        },
+        {
+          "text": "con",
+          "start": 5.5,
+          "end": 6.04
+        },
+        {
+          "text": "exactamente",
+          "start": 6.04,
+          "end": 6.82
+        },
+        {
+          "text": "el",
+          "start": 6.82,
+          "end": 7.24
+        },
+        {
+          "text": "mismo",
+          "start": 7.24,
+          "end": 7.44
+        },
+        {
+          "text": "objetivo…",
+          "start": 7.44,
+          "end": 8.24
+        },
+        {
+          "text": "y",
+          "start": 8.24,
+          "end": 8.29
+        },
+        {
+          "text": "dos",
+          "start": 8.29,
+          "end": 8.55
+        },
+        {
+          "text": "resultados",
+          "start": 8.55,
+          "end": 9.41
+        },
+        {
+          "text": "opuestos.",
+          "start": 9.41,
+          "end": 10.35
+        }
+      ],
+      "whisper_sim": 1.0
+    },
+    {
+      "id": "e02",
+      "personaje": "narrador",
+      "acto": "acto1",
+      "locucion": "Uno memorizó frases de internet para impresionar. El otro solo trajo algo que casi nadie entrena: presencia real.",
+      "start": 10.53,
+      "end": 17.47,
+      "duration": 6.94,
+      "pausa_despues": 0.28,
+      "palabras_clave": [
+        "frases",
+        "presencia"
+      ],
+      "words": [
+        {
+          "text": "Uno",
+          "start": 10.56,
+          "end": 10.88
+        },
+        {
+          "text": "memorizó",
+          "start": 10.88,
+          "end": 11.37
+        },
+        {
+          "text": "frases",
+          "start": 11.37,
+          "end": 11.74
+        },
+        {
+          "text": "de",
+          "start": 11.74,
+          "end": 12.0
+        },
+        {
+          "text": "internet",
+          "start": 12.0,
+          "end": 12.37
+        },
+        {
+          "text": "para",
+          "start": 12.37,
+          "end": 12.6
+        },
+        {
+          "text": "impresionar.",
+          "start": 12.6,
+          "end": 13.56
+        },
+        {
+          "text": "El",
+          "start": 13.56,
+          "end": 13.7
+        },
+        {
+          "text": "otro",
+          "start": 13.7,
+          "end": 13.98
+        },
+        {
+          "text": "solo",
+          "start": 13.98,
+          "end": 14.28
+        },
+        {
+          "text": "trajo",
+          "start": 14.28,
+          "end": 14.93
+        },
+        {
+          "text": "algo",
+          "start": 14.93,
+          "end": 15.0
+        },
+        {
+          "text": "que",
+          "start": 15.0,
+          "end": 15.15
+        },
+        {
+          "text": "casi",
+          "start": 15.15,
+          "end": 15.44
+        },
+        {
+          "text": "nadie",
+          "start": 15.44,
+          "end": 16.19
+        },
+        {
+          "text": "entrena:",
+          "start": 16.19,
+          "end": 16.6
+        },
+        {
+          "text": "presencia",
+          "start": 16.6,
+          "end": 17.25
+        },
+        {
+          "text": "real.",
+          "start": 17.25,
+          "end": 17.57
+        }
+      ],
+      "whisper_sim": 0.944
+    },
+    {
+      "id": "e03",
+      "personaje": "narrador",
+      "acto": "acto1",
+      "locucion": "Mira paso a paso lo que separa al truco… de la conexión.",
+      "start": 17.75,
+      "end": 21.41,
+      "duration": 3.66,
+      "pausa_despues": 0.28,
+      "palabras_clave": [
+        "truco",
+        "conexión"
+      ],
+      "words": [
+        {
+          "text": "Mira",
+          "start": 17.76,
+          "end": 18.15
+        },
+        {
+          "text": "paso",
+          "start": 18.15,
+          "end": 18.54
+        },
+        {
+          "text": "a",
+          "start": 18.54,
+          "end": 18.63
+        },
+        {
+          "text": "paso",
+          "start": 18.63,
+          "end": 19.24
+        },
+        {
+          "text": "lo",
+          "start": 19.24,
+          "end": 19.4
+        },
+        {
+          "text": "que",
+          "start": 19.4,
+          "end": 19.62
+        },
+        {
+          "text": "separa",
+          "start": 19.62,
+          "end": 20.06
+        },
+        {
+          "text": "al",
+          "start": 20.06,
+          "end": 20.37
+        },
+        {
+          "text": "truco…",
+          "start": 20.37,
+          "end": 20.59
+        },
+        {
+          "text": "de",
+          "start": 20.59,
+          "end": 20.74
+        },
+        {
+          "text": "la",
+          "start": 20.74,
+          "end": 20.94
+        },
+        {
+          "text": "conexión.",
+          "start": 20.94,
+          "end": 21.51
+        }
+      ],
+      "whisper_sim": 0.96
+    },
+    {
+      "id": "e04",
+      "personaje": "diego",
+      "acto": "ronda1",
+      "locucion": "Oye, ¿te dolió mucho? Porque seguro te caíste del cielo directa a esta mesa.",
+      "start": 21.69,
+      "end": 26.734,
+      "duration": 5.044,
+      "pausa_despues": 0.28,
+      "palabras_clave": [
+        "dolió",
+        "cielo"
+      ],
+      "words": [
+        {
+          "text": "Oye,",
+          "start": 21.69,
+          "end": 22.05
+        },
+        {
+          "text": "¿te",
+          "start": 22.05,
+          "end": 22.25
+        },
+        {
+          "text": "dolió",
+          "start": 22.25,
+          "end": 22.65
+        },
+        {
+          "text": "mucho?",
+          "start": 22.65,
+          "end": 23.08
+        },
+        {
+          "text": "Porque",
+          "start": 23.08,
+          "end": 23.65
+        },
+        {
+          "text": "seguro",
+          "start": 23.65,
+          "end": 24.27
+        },
+        {
+          "text": "te",
+          "start": 24.27,
+          "end": 24.31
+        },
+        {
+          "text": "caíste",
+          "start": 24.3,
+          "end": 24.81
+        },
+        {
+          "text": "del",
+          "start": 24.81,
+          "end": 25.06
+        },
+        {
+          "text": "cielo",
+          "start": 25.06,
+          "end": 25.56
+        },
+        {
+          "text": "directa",
+          "start": 25.56,
+          "end": 26.12
+        },
+        {
+          "text": "a",
+          "start": 26.12,
+          "end": 26.18
+        },
+        {
+          "text": "esta",
+          "start": 26.18,
+          "end": 26.61
+        },
+        {
+          "text": "mesa.",
+          "start": 26.61,
+          "end": 26.834
+        }
+      ],
+      "whisper_sim": 0.929
+    },
+    {
+      "id": "e05",
+      "personaje": "narrador",
+      "acto": "ronda1",
+      "locucion": "Error uno: actuar con guion prestado. Cuando tu primera frase busca efecto en vez de contacto, ella nota el disfraz antes de que termines.",
+      "start": 27.014,
+      "end": 34.404,
+      "duration": 7.39,
+      "pausa_despues": 0.28,
+      "palabras_clave": [
+        "guion",
+        "disfraz"
+      ],
+      "words": [
+        {
+          "text": "Error",
+          "start": 27.08,
+          "end": 27.45
+        },
+        {
+          "text": "uno:",
+          "start": 27.45,
+          "end": 27.86
+        },
+        {
+          "text": "actuar",
+          "start": 27.86,
+          "end": 28.47
+        },
+        {
+          "text": "con",
+          "start": 28.47,
+          "end": 28.61
+        },
+        {
+          "text": "guion",
+          "start": 28.61,
+          "end": 29.05
+        },
+        {
+          "text": "prestado.",
+          "start": 29.05,
+          "end": 30.0
+        },
+        {
+          "text": "Cuando",
+          "start": 30.0,
+          "end": 30.35
+        },
+        {
+          "text": "tu",
+          "start": 30.35,
+          "end": 30.49
+        },
+        {
+          "text": "primera",
+          "start": 30.49,
+          "end": 30.87
+        },
+        {
+          "text": "frase",
+          "start": 30.87,
+          "end": 31.16
+        },
+        {
+          "text": "busca",
+          "start": 31.16,
+          "end": 31.5
+        },
+        {
+          "text": "efecto",
+          "start": 31.5,
+          "end": 31.85
+        },
+        {
+          "text": "en",
+          "start": 31.85,
+          "end": 32.01
+        },
+        {
+          "text": "vez",
+          "start": 32.01,
+          "end": 32.1
+        },
+        {
+          "text": "de",
+          "start": 32.1,
+          "end": 32.63
+        },
+        {
+          "text": "contacto,",
+          "start": 32.63,
+          "end": 32.76
+        },
+        {
+          "text": "ella",
+          "start": 32.76,
+          "end": 32.94
+        },
+        {
+          "text": "nota",
+          "start": 32.94,
+          "end": 33.163
+        },
+        {
+          "text": "el",
+          "start": 33.163,
+          "end": 33.387
+        },
+        {
+          "text": "disfraz",
+          "start": 33.387,
+          "end": 33.61
+        },
+        {
+          "text": "antes",
+          "start": 33.61,
+          "end": 33.94
+        },
+        {
+          "text": "de",
+          "start": 33.94,
+          "end": 33.98
+        },
+        {
+          "text": "que",
+          "start": 33.98,
+          "end": 34.2
+        },
+        {
+          "text": "termines.",
+          "start": 34.2,
+          "end": 34.504
+        }
+      ],
+      "whisper_sim": 0.76
+    },
+    {
+      "id": "e06",
+      "personaje": "mateo",
+      "acto": "ronda1",
+      "locucion": "Perdona, ¿ese libro vale la pena? Llevo media hora viéndote pelear con la misma página.",
+      "start": 34.684,
+      "end": 39.914,
+      "duration": 5.23,
+      "pausa_despues": 0.28,
+      "palabras_clave": [
+        "libro",
+        "pelear"
+      ],
+      "words": [
+        {
+          "text": "Perdona,",
+          "start": 34.684,
+          "end": 35.36
+        },
+        {
+          "text": "¿ese",
+          "start": 35.36,
+          "end": 36.07
+        },
+        {
+          "text": "libro",
+          "start": 36.07,
+          "end": 36.11
+        },
+        {
+          "text": "vale",
+          "start": 36.11,
+          "end": 36.4
+        },
+        {
+          "text": "la",
+          "start": 36.4,
+          "end": 36.56
+        },
+        {
+          "text": "pena?",
+          "start": 36.56,
+          "end": 37.16
+        },
+        {
+          "text": "Llevo",
+          "start": 37.16,
+          "end": 37.53
+        },
+        {
+          "text": "media",
+          "start": 37.53,
+          "end": 37.9
+        },
+        {
+          "text": "hora",
+          "start": 37.9,
+          "end": 38.385
+        },
+        {
+          "text": "viéndote",
+          "start": 38.385,
+          "end": 38.87
+        },
+        {
+          "text": "pelear",
+          "start": 38.87,
+          "end": 39.54
+        },
+        {
+          "text": "con",
+          "start": 39.54,
+          "end": 39.58
+        },
+        {
+          "text": "la",
+          "start": 39.56,
+          "end": 39.8
+        },
+        {
+          "text": "misma",
+          "start": 39.8,
+          "end": 40.014
+        },
+        {
+          "text": "página.",
+          "start": 40.06,
+          "end": 40.1
+        }
+      ],
+      "whisper_sim": 0.688
+    },
+    {
+      "id": "e07",
+      "personaje": "sofia",
+      "acto": "ronda1",
+      "locucion": "Jajaja, me atrapaste. El autor promete respuestas y lleva tres capítulos dando vueltas.",
+      "start": 40.194,
+      "end": 46.207,
+      "duration": 6.013,
+      "pausa_despues": 0.28,
+      "palabras_clave": [
+        "atrapaste",
+        "vueltas"
+      ],
+      "words": [
+        {
+          "text": "Jajaja,",
+          "start": 40.55,
+          "end": 40.8
+        },
+        {
+          "text": "me",
+          "start": 40.8,
+          "end": 41.0
+        },
+        {
+          "text": "atrapaste.",
+          "start": 41.0,
+          "end": 42.24
+        },
+        {
+          "text": "El",
+          "start": 42.24,
+          "end": 42.39
+        },
+        {
+          "text": "autor",
+          "start": 42.39,
+          "end": 42.77
+        },
+        {
+          "text": "promete",
+          "start": 42.77,
+          "end": 43.6
+        },
+        {
+          "text": "respuestas",
+          "start": 43.6,
+          "end": 44.08
+        },
+        {
+          "text": "y",
+          "start": 44.08,
+          "end": 44.15
+        },
+        {
+          "text": "lleva",
+          "start": 44.15,
+          "end": 44.66
+        },
+        {
+          "text": "tres",
+          "start": 44.66,
+          "end": 44.88
+        },
+        {
+          "text": "capítulos",
+          "start": 44.88,
+          "end": 45.41
+        },
+        {
+          "text": "dando",
+          "start": 45.41,
+          "end": 45.76
+        },
+        {
+          "text": "vueltas.",
+          "start": 45.76,
+          "end": 46.307
+        }
+      ],
+      "whisper_sim": 0.889
+    },
+    {
+      "id": "e08",
+      "personaje": "narrador",
+      "acto": "ronda2",
+      "locucion": "Minuto tres. Diego acelera: gesticula demasiado, le teme al silencio y revisa el celular cada diez segundos para parecer importante.",
+      "start": 46.487,
+      "end": 53.917,
+      "duration": 7.43,
+      "pausa_despues": 0.28,
+      "palabras_clave": [
+        "acelera",
+        "celular"
+      ],
+      "words": [
+        {
+          "text": "Minuto",
+          "start": 46.52,
+          "end": 47.04
+        },
+        {
+          "text": "tres.",
+          "start": 47.04,
+          "end": 47.46
+        },
+        {
+          "text": "Diego",
+          "start": 47.46,
+          "end": 47.96
+        },
+        {
+          "text": "acelera:",
+          "start": 47.96,
+          "end": 48.74
+        },
+        {
+          "text": "gesticula",
+          "start": 48.74,
+          "end": 49.32
+        },
+        {
+          "text": "demasiado,",
+          "start": 49.32,
+          "end": 50.08
+        },
+        {
+          "text": "le",
+          "start": 50.08,
+          "end": 50.2
+        },
+        {
+          "text": "teme",
+          "start": 50.2,
+          "end": 50.43
+        },
+        {
+          "text": "al",
+          "start": 50.43,
+          "end": 50.57
+        },
+        {
+          "text": "silencio",
+          "start": 50.57,
+          "end": 51.01
+        },
+        {
+          "text": "y",
+          "start": 51.01,
+          "end": 51.07
+        },
+        {
+          "text": "revisa",
+          "start": 51.07,
+          "end": 51.52
+        },
+        {
+          "text": "el",
+          "start": 51.52,
+          "end": 51.56
+        },
+        {
+          "text": "celular",
+          "start": 51.55,
+          "end": 52.0
+        },
+        {
+          "text": "cada",
+          "start": 52.0,
+          "end": 52.18
+        },
+        {
+          "text": "diez",
+          "start": 52.18,
+          "end": 52.73
+        },
+        {
+          "text": "segundos",
+          "start": 52.73,
+          "end": 53.04
+        },
+        {
+          "text": "para",
+          "start": 53.04,
+          "end": 53.25
+        },
+        {
+          "text": "parecer",
+          "start": 53.25,
+          "end": 53.59
+        },
+        {
+          "text": "importante.",
+          "start": 53.59,
+          "end": 54.017
+        }
+      ],
+      "whisper_sim": 0.829
+    },
+    {
+      "id": "e09",
+      "personaje": "diego",
+      "acto": "ronda2",
+      "locucion": "Es que yo estudio psicología, tengo dos negocios y todos me dicen que soy intenso pero inolvidable.",
+      "start": 54.197,
+      "end": 60.893,
+      "duration": 6.696,
+      "pausa_despues": 0.28,
+      "palabras_clave": [
+        "negocios",
+        "inolvidable"
+      ],
+      "words": [
+        {
+          "text": "Es",
+          "start": 54.28,
+          "end": 54.4
+        },
+        {
+          "text": "que",
+          "start": 54.4,
+          "end": 54.64
+        },
+        {
+          "text": "yo",
+          "start": 54.64,
+          "end": 54.82
+        },
+        {
+          "text": "estudio",
+          "start": 54.82,
+          "end": 55.67
+        },
+        {
+          "text": "psicología,",
+          "start": 55.67,
+          "end": 56.34
+        },
+        {
+          "text": "tengo",
+          "start": 56.34,
+          "end": 56.88
+        },
+        {
+          "text": "dos",
+          "start": 56.88,
+          "end": 57.0
+        },
+        {
+          "text": "negocios",
+          "start": 57.0,
+          "end": 57.72
+        },
+        {
+          "text": "y",
+          "start": 57.72,
+          "end": 57.78
+        },
+        {
+          "text": "todos",
+          "start": 57.78,
+          "end": 58.13
+        },
+        {
+          "text": "me",
+          "start": 58.13,
+          "end": 58.33
+        },
+        {
+          "text": "dicen",
+          "start": 58.33,
+          "end": 58.61
+        },
+        {
+          "text": "que",
+          "start": 58.61,
+          "end": 58.85
+        },
+        {
+          "text": "soy",
+          "start": 58.85,
+          "end": 59.16
+        },
+        {
+          "text": "intenso",
+          "start": 59.16,
+          "end": 59.73
+        },
+        {
+          "text": "pero",
+          "start": 59.73,
+          "end": 60.0
+        },
+        {
+          "text": "inolvidable.",
+          "start": 60.0,
+          "end": 60.993
+        }
+      ],
+      "whisper_sim": 0.971
+    },
+    {
+      "id": "e10",
+      "personaje": "narrador",
+      "acto": "ronda2",
+      "locucion": "Mateo hace justo lo opuesto: baja la velocidad, sostiene la mirada sin invadir, deja respirar la pausa y orienta los hombros hacia ella.",
+      "start": 61.173,
+      "end": 69.143,
+      "duration": 7.97,
+      "pausa_despues": 0.28,
+      "palabras_clave": [
+        "velocidad",
+        "mirada",
+        "pausa"
+      ],
+      "words": [
+        {
+          "text": "Mateo",
+          "start": 61.2,
+          "end": 61.58
+        },
+        {
+          "text": "hace",
+          "start": 61.58,
+          "end": 61.92
+        },
+        {
+          "text": "justo",
+          "start": 61.92,
+          "end": 62.43
+        },
+        {
+          "text": "lo",
+          "start": 62.43,
+          "end": 62.58
+        },
+        {
+          "text": "opuesto:",
+          "start": 62.58,
+          "end": 63.24
+        },
+        {
+          "text": "baja",
+          "start": 63.24,
+          "end": 63.49
+        },
+        {
+          "text": "la",
+          "start": 63.49,
+          "end": 63.62
+        },
+        {
+          "text": "velocidad,",
+          "start": 63.62,
+          "end": 64.57
+        },
+        {
+          "text": "sostiene",
+          "start": 64.57,
+          "end": 64.82
+        },
+        {
+          "text": "la",
+          "start": 64.82,
+          "end": 64.95
+        },
+        {
+          "text": "mirada",
+          "start": 64.95,
+          "end": 65.32
+        },
+        {
+          "text": "sin",
+          "start": 65.32,
+          "end": 65.52
+        },
+        {
+          "text": "invadir,",
+          "start": 65.52,
+          "end": 66.16
+        },
+        {
+          "text": "deja",
+          "start": 66.16,
+          "end": 66.5
+        },
+        {
+          "text": "respirar",
+          "start": 66.5,
+          "end": 67.15
+        },
+        {
+          "text": "la",
+          "start": 67.15,
+          "end": 67.52
+        },
+        {
+          "text": "pausa",
+          "start": 67.52,
+          "end": 67.8
+        },
+        {
+          "text": "y",
+          "start": 67.8,
+          "end": 67.86
+        },
+        {
+          "text": "orienta",
+          "start": 67.86,
+          "end": 68.23
+        },
+        {
+          "text": "los",
+          "start": 68.23,
+          "end": 68.38
+        },
+        {
+          "text": "hombros",
+          "start": 68.38,
+          "end": 68.81
+        },
+        {
+          "text": "hacia",
+          "start": 68.81,
+          "end": 69.05
+        },
+        {
+          "text": "ella.",
+          "start": 69.05,
+          "end": 69.243
+        }
+      ],
+      "whisper_sim": 0.957
+    },
+    {
+      "id": "e11",
+      "personaje": "sofia",
+      "acto": "ronda3",
+      "locucion": "La verdad es que estoy cambiando de carrera… y me da un poco de vértigo empezar de cero.",
+      "start": 69.423,
+      "end": 74.436,
+      "duration": 5.013,
+      "pausa_despues": 0.28,
+      "palabras_clave": [
+        "carrera",
+        "vértigo"
+      ],
+      "words": [
+        {
+          "text": "La",
+          "start": 69.48,
+          "end": 69.62
+        },
+        {
+          "text": "verdad",
+          "start": 69.62,
+          "end": 70.09
+        },
+        {
+          "text": "es",
+          "start": 70.09,
+          "end": 70.2
+        },
+        {
+          "text": "que",
+          "start": 70.2,
+          "end": 70.38
+        },
+        {
+          "text": "estoy",
+          "start": 70.38,
+          "end": 70.92
+        },
+        {
+          "text": "cambiando",
+          "start": 70.92,
+          "end": 71.37
+        },
+        {
+          "text": "de",
+          "start": 71.37,
+          "end": 71.51
+        },
+        {
+          "text": "carrera…",
+          "start": 71.51,
+          "end": 72.04
+        },
+        {
+          "text": "y",
+          "start": 72.04,
+          "end": 72.1
+        },
+        {
+          "text": "me",
+          "start": 72.1,
+          "end": 72.26
+        },
+        {
+          "text": "da",
+          "start": 72.26,
+          "end": 72.41
+        },
+        {
+          "text": "un",
+          "start": 72.41,
+          "end": 72.56
+        },
+        {
+          "text": "poco",
+          "start": 72.56,
+          "end": 72.86
+        },
+        {
+          "text": "de",
+          "start": 72.86,
+          "end": 73.01
+        },
+        {
+          "text": "vértigo",
+          "start": 73.01,
+          "end": 73.53
+        },
+        {
+          "text": "empezar",
+          "start": 73.53,
+          "end": 74.05
+        },
+        {
+          "text": "de",
+          "start": 74.05,
+          "end": 74.28
+        },
+        {
+          "text": "cero.",
+          "start": 74.28,
+          "end": 74.536
+        }
+      ],
+      "whisper_sim": 0.919
+    },
+    {
+      "id": "e12",
+      "personaje": "diego",
+      "acto": "ronda3",
+      "locucion": "Eso no es nada, a mí me fue mucho peor. Déjame explicarte exactamente cómo lo resolví yo.",
+      "start": 74.716,
+      "end": 79.664,
+      "duration": 4.948,
+      "pausa_despues": 0.28,
+      "palabras_clave": [
+        "peor",
+        "yo"
+      ],
+      "words": [
+        {
+          "text": "Eso",
+          "start": 74.8,
+          "end": 75.02
+        },
+        {
+          "text": "no",
+          "start": 75.02,
+          "end": 75.16
+        },
+        {
+          "text": "es",
+          "start": 75.16,
+          "end": 75.3
+        },
+        {
+          "text": "nada,",
+          "start": 75.3,
+          "end": 75.73
+        },
+        {
+          "text": "a",
+          "start": 75.73,
+          "end": 75.8
+        },
+        {
+          "text": "mí",
+          "start": 75.8,
+          "end": 75.92
+        },
+        {
+          "text": "me",
+          "start": 75.92,
+          "end": 76.23
+        },
+        {
+          "text": "fue",
+          "start": 76.23,
+          "end": 76.3
+        },
+        {
+          "text": "mucho",
+          "start": 76.3,
+          "end": 76.66
+        },
+        {
+          "text": "peor.",
+          "start": 76.66,
+          "end": 77.24
+        },
+        {
+          "text": "Déjame",
+          "start": 77.24,
+          "end": 77.6
+        },
+        {
+          "text": "explicarte",
+          "start": 77.6,
+          "end": 78.19
+        },
+        {
+          "text": "exactamente",
+          "start": 78.19,
+          "end": 78.86
+        },
+        {
+          "text": "cómo",
+          "start": 78.86,
+          "end": 79.1
+        },
+        {
+          "text": "lo",
+          "start": 79.1,
+          "end": 79.25
+        },
+        {
+          "text": "resolví",
+          "start": 79.25,
+          "end": 79.64
+        },
+        {
+          "text": "yo.",
+          "start": 79.64,
+          "end": 79.764
+        }
+      ],
+      "whisper_sim": 0.914
+    },
+    {
+      "id": "e13",
+      "personaje": "mateo",
+      "acto": "ronda3",
+      "locucion": "¿Qué es lo que más miedo te da soltar… y qué te ilusiona encontrar en ese camino?",
+      "start": 79.944,
+      "end": 84.145,
+      "duration": 4.201,
+      "pausa_despues": 0.28,
+      "palabras_clave": [
+        "soltar",
+        "encontrar"
+      ],
+      "words": [
+        {
+          "text": "¿Qué",
+          "start": 79.96,
+          "end": 80.24
+        },
+        {
+          "text": "es",
+          "start": 80.24,
+          "end": 80.35
+        },
+        {
+          "text": "lo",
+          "start": 80.35,
+          "end": 80.48
+        },
+        {
+          "text": "que",
+          "start": 80.48,
+          "end": 80.68
+        },
+        {
+          "text": "más",
+          "start": 80.68,
+          "end": 80.88
+        },
+        {
+          "text": "miedo",
+          "start": 80.88,
+          "end": 81.35
+        },
+        {
+          "text": "te",
+          "start": 81.35,
+          "end": 81.4
+        },
+        {
+          "text": "da",
+          "start": 81.4,
+          "end": 81.48
+        },
+        {
+          "text": "soltar…",
+          "start": 81.54,
+          "end": 82.08
+        },
+        {
+          "text": "y",
+          "start": 82.14,
+          "end": 82.2
+        },
+        {
+          "text": "qué",
+          "start": 82.2,
+          "end": 82.4
+        },
+        {
+          "text": "te",
+          "start": 82.4,
+          "end": 82.5
+        },
+        {
+          "text": "ilusiona",
+          "start": 82.5,
+          "end": 83.01
+        },
+        {
+          "text": "encontrar",
+          "start": 83.01,
+          "end": 83.55
+        },
+        {
+          "text": "en",
+          "start": 83.55,
+          "end": 83.67
+        },
+        {
+          "text": "ese",
+          "start": 83.67,
+          "end": 83.85
+        },
+        {
+          "text": "camino?",
+          "start": 83.85,
+          "end": 84.245
+        }
+      ],
+      "whisper_sim": 0.889
+    },
+    {
+      "id": "e14",
+      "personaje": "narrador",
+      "acto": "ronda3",
+      "locucion": "Seducir no es hablar mejor de ti. Es crear el espacio para que la otra persona se sienta realmente vista.",
+      "start": 84.425,
+      "end": 89.545,
+      "duration": 5.12,
+      "pausa_despues": 0.28,
+      "palabras_clave": [
+        "espacio",
+        "vista"
+      ],
+      "words": [
+        {
+          "text": "Seducir",
+          "start": 84.48,
+          "end": 85.09
+        },
+        {
+          "text": "no",
+          "start": 85.09,
+          "end": 85.2
+        },
+        {
+          "text": "es",
+          "start": 85.2,
+          "end": 85.37
+        },
+        {
+          "text": "hablar",
+          "start": 85.37,
+          "end": 85.92
+        },
+        {
+          "text": "mejor",
+          "start": 85.92,
+          "end": 86.24
+        },
+        {
+          "text": "de",
+          "start": 86.24,
+          "end": 86.4
+        },
+        {
+          "text": "ti.",
+          "start": 86.4,
+          "end": 86.64
+        },
+        {
+          "text": "Es",
+          "start": 86.64,
+          "end": 86.76
+        },
+        {
+          "text": "crear",
+          "start": 86.76,
+          "end": 87.05
+        },
+        {
+          "text": "el",
+          "start": 87.05,
+          "end": 87.17
+        },
+        {
+          "text": "espacio",
+          "start": 87.17,
+          "end": 87.59
+        },
+        {
+          "text": "para",
+          "start": 87.59,
+          "end": 87.77
+        },
+        {
+          "text": "que",
+          "start": 87.77,
+          "end": 87.83
+        },
+        {
+          "text": "la",
+          "start": 87.83,
+          "end": 88.05
+        },
+        {
+          "text": "otra",
+          "start": 88.05,
+          "end": 88.09
+        },
+        {
+          "text": "persona",
+          "start": 88.08,
+          "end": 88.34
+        },
+        {
+          "text": "se",
+          "start": 88.34,
+          "end": 88.44
+        },
+        {
+          "text": "sienta",
+          "start": 88.44,
+          "end": 89.27
+        },
+        {
+          "text": "realmente",
+          "start": 89.27,
+          "end": 89.36
+        },
+        {
+          "text": "vista.",
+          "start": 89.36,
+          "end": 89.645
+        }
+      ],
+      "whisper_sim": 0.976
+    },
+    {
+      "id": "e15",
+      "personaje": "diego",
+      "acto": "ronda4",
+      "locucion": "Bueno… algún día deberíamos salir, si tienes tiempo o cuando tú puedas, avísame, ¿va?",
+      "start": 89.825,
+      "end": 95.174,
+      "duration": 5.349,
+      "pausa_despues": 0.28,
+      "palabras_clave": [
+        "algún",
+        "avísame"
+      ],
+      "words": [
+        {
+          "text": "Bueno…",
+          "start": 89.88,
+          "end": 90.38
+        },
+        {
+          "text": "algún",
+          "start": 90.38,
+          "end": 90.73
+        },
+        {
+          "text": "día",
+          "start": 90.73,
+          "end": 91.31
+        },
+        {
+          "text": "deberíamos",
+          "start": 91.31,
+          "end": 91.68
+        },
+        {
+          "text": "salir,",
+          "start": 91.68,
+          "end": 92.08
+        },
+        {
+          "text": "si",
+          "start": 92.08,
+          "end": 92.23
+        },
+        {
+          "text": "tienes",
+          "start": 92.23,
+          "end": 92.69
+        },
+        {
+          "text": "tiempo",
+          "start": 92.69,
+          "end": 93.22
+        },
+        {
+          "text": "o",
+          "start": 93.22,
+          "end": 93.51
+        },
+        {
+          "text": "cuando",
+          "start": 93.51,
+          "end": 93.68
+        },
+        {
+          "text": "tú",
+          "start": 93.68,
+          "end": 93.83
+        },
+        {
+          "text": "puedas,",
+          "start": 93.83,
+          "end": 94.48
+        },
+        {
+          "text": "avísame,",
+          "start": 94.48,
+          "end": 95.02
+        },
+        {
+          "text": "¿va?",
+          "start": 95.02,
+          "end": 95.174
+        }
+      ],
+      "whisper_sim": 0.897
+    },
+    {
+      "id": "e16",
+      "personaje": "sofia",
+      "acto": "ronda4",
+      "locucion": "Sí, claro… gracias por el café. Que tengas buena noche.",
+      "start": 95.454,
+      "end": 98.83,
+      "duration": 3.376,
+      "pausa_despues": 0.28,
+      "palabras_clave": [
+        "claro",
+        "noche"
+      ],
+      "words": [
+        {
+          "text": "Sí,",
+          "start": 95.52,
+          "end": 95.88
+        },
+        {
+          "text": "claro…",
+          "start": 95.88,
+          "end": 96.64
+        },
+        {
+          "text": "gracias",
+          "start": 96.64,
+          "end": 97.13
+        },
+        {
+          "text": "por",
+          "start": 97.13,
+          "end": 97.3
+        },
+        {
+          "text": "el",
+          "start": 97.3,
+          "end": 97.43
+        },
+        {
+          "text": "café.",
+          "start": 97.43,
+          "end": 97.92
+        },
+        {
+          "text": "Que",
+          "start": 97.92,
+          "end": 98.13
+        },
+        {
+          "text": "tengas",
+          "start": 98.13,
+          "end": 98.44
+        },
+        {
+          "text": "buena",
+          "start": 98.44,
+          "end": 98.7
+        },
+        {
+          "text": "noche.",
+          "start": 98.7,
+          "end": 98.93
+        }
+      ],
+      "whisper_sim": 0.857
+    },
+    {
+      "id": "e17",
+      "personaje": "mateo",
+      "acto": "ronda4",
+      "locucion": "Me ha encantado escucharte. El jueves vuelvo por otro café a las seis… si te apetece seguir la charla, aquí te espero.",
+      "start": 99.11,
+      "end": 104.925,
+      "duration": 5.815,
+      "pausa_despues": 0.28,
+      "palabras_clave": [
+        "jueves",
+        "seis"
+      ],
+      "words": [
+        {
+          "text": "Me",
+          "start": 99.16,
+          "end": 99.29
+        },
+        {
+          "text": "ha",
+          "start": 99.29,
+          "end": 99.44
+        },
+        {
+          "text": "encantado",
+          "start": 99.44,
+          "end": 100.0
+        },
+        {
+          "text": "escucharte.",
+          "start": 100.0,
+          "end": 100.72
+        },
+        {
+          "text": "El",
+          "start": 100.78,
+          "end": 100.9
+        },
+        {
+          "text": "jueves",
+          "start": 100.9,
+          "end": 101.26
+        },
+        {
+          "text": "vuelvo",
+          "start": 101.26,
+          "end": 101.62
+        },
+        {
+          "text": "por",
+          "start": 101.62,
+          "end": 102.04
+        },
+        {
+          "text": "otro",
+          "start": 102.04,
+          "end": 102.16
+        },
+        {
+          "text": "café",
+          "start": 102.16,
+          "end": 102.28
+        },
+        {
+          "text": "a",
+          "start": 102.28,
+          "end": 102.36
+        },
+        {
+          "text": "las",
+          "start": 102.36,
+          "end": 102.51
+        },
+        {
+          "text": "seis…",
+          "start": 102.51,
+          "end": 102.92
+        },
+        {
+          "text": "si",
+          "start": 102.92,
+          "end": 103.03
+        },
+        {
+          "text": "te",
+          "start": 103.03,
+          "end": 103.28
+        },
+        {
+          "text": "apetece",
+          "start": 103.28,
+          "end": 103.53
+        },
+        {
+          "text": "seguir",
+          "start": 103.53,
+          "end": 103.82
+        },
+        {
+          "text": "la",
+          "start": 103.82,
+          "end": 103.93
+        },
+        {
+          "text": "charla,",
+          "start": 103.93,
+          "end": 104.38
+        },
+        {
+          "text": "aquí",
+          "start": 104.38,
+          "end": 104.62
+        },
+        {
+          "text": "te",
+          "start": 104.62,
+          "end": 104.71
+        },
+        {
+          "text": "espero.",
+          "start": 104.71,
+          "end": 105.025
+        }
+      ],
+      "whisper_sim": 0.8
+    },
+    {
+      "id": "e18",
+      "personaje": "sofia",
+      "acto": "ronda4",
+      "locucion": "El jueves a las seis. Y esta vez traigo otro libro.",
+      "start": 105.205,
+      "end": 108.325,
+      "duration": 3.12,
+      "pausa_despues": 0.28,
+      "palabras_clave": [
+        "jueves",
+        "libro"
+      ],
+      "words": [
+        {
+          "text": "El",
+          "start": 105.28,
+          "end": 105.43
+        },
+        {
+          "text": "jueves",
+          "start": 105.43,
+          "end": 105.89
+        },
+        {
+          "text": "a",
+          "start": 105.89,
+          "end": 105.94
+        },
+        {
+          "text": "las",
+          "start": 105.94,
+          "end": 106.17
+        },
+        {
+          "text": "seis.",
+          "start": 106.17,
+          "end": 106.64
+        },
+        {
+          "text": "Y",
+          "start": 106.64,
+          "end": 106.7
+        },
+        {
+          "text": "esta",
+          "start": 106.7,
+          "end": 107.02
+        },
+        {
+          "text": "vez",
+          "start": 107.02,
+          "end": 107.25
+        },
+        {
+          "text": "traigo",
+          "start": 107.25,
+          "end": 108.02
+        },
+        {
+          "text": "otro",
+          "start": 108.02,
+          "end": 108.08
+        },
+        {
+          "text": "libro.",
+          "start": 108.08,
+          "end": 108.425
+        }
+      ],
+      "whisper_sim": 0.87
+    },
+    {
+      "id": "e19",
+      "personaje": "narrador",
+      "acto": "epilogo",
+      "locucion": "No necesitas trucos ni personajes prestados. Presencia, curiosidad real y claridad. La verdadera atracción empieza cuando dejas de fingir.",
+      "start": 108.605,
+      "end": 116.935,
+      "duration": 8.33,
+      "pausa_despues": 0.6,
+      "palabras_clave": [
+        "presencia",
+        "curiosidad",
+        "claridad"
+      ],
+      "words": [
+        {
+          "text": "No",
+          "start": 108.68,
+          "end": 108.8
+        },
+        {
+          "text": "necesitas",
+          "start": 108.8,
+          "end": 109.34
+        },
+        {
+          "text": "trucos",
+          "start": 109.34,
+          "end": 109.69
+        },
+        {
+          "text": "ni",
+          "start": 109.69,
+          "end": 110.12
+        },
+        {
+          "text": "personajes",
+          "start": 110.12,
+          "end": 110.43
+        },
+        {
+          "text": "prestados.",
+          "start": 110.43,
+          "end": 111.2
+        },
+        {
+          "text": "Presencia,",
+          "start": 111.24,
+          "end": 112.64
+        },
+        {
+          "text": "curiosidad",
+          "start": 112.64,
+          "end": 113.3
+        },
+        {
+          "text": "real",
+          "start": 113.3,
+          "end": 113.8
+        },
+        {
+          "text": "y",
+          "start": 113.8,
+          "end": 113.85
+        },
+        {
+          "text": "claridad.",
+          "start": 113.85,
+          "end": 114.92
+        },
+        {
+          "text": "La",
+          "start": 114.92,
+          "end": 115.0
+        },
+        {
+          "text": "verdadera",
+          "start": 115.0,
+          "end": 115.41
+        },
+        {
+          "text": "atracción",
+          "start": 115.41,
+          "end": 115.73
+        },
+        {
+          "text": "empieza",
+          "start": 115.73,
+          "end": 116.27
+        },
+        {
+          "text": "cuando",
+          "start": 116.27,
+          "end": 116.36
+        },
+        {
+          "text": "dejas",
+          "start": 116.36,
+          "end": 116.44
+        },
+        {
+          "text": "de",
+          "start": 116.44,
+          "end": 116.52
+        },
+        {
+          "text": "fingir.",
+          "start": 116.52,
+          "end": 116.96
+        }
+      ],
+      "whisper_sim": 0.923
+    }
+  ],
+  "whisper_engine": "whisper.cpp b5907 ggml-base.bin",
+  "avg_sim": 0.893
+}

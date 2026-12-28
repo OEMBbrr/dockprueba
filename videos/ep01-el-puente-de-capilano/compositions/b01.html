@@ -1,0 +1,90 @@
+<template><style>
+      #root{position:absolute;inset:0;overflow:hidden;background:radial-gradient(circle at 50% 44%,#450c20 0%,#150a18 56%,#07080e 100%);font-family:"Outfit",sans-serif;color:#f8fafc;}
+      #split-glow-l{position:absolute;left:0;top:0;width:52%;height:100%;background:radial-gradient(circle at 22% 45%,rgba(59,130,246,0.22),rgba(59,130,246,0) 68%);pointer-events:none;z-index:1;}
+      #split-glow-r{position:absolute;right:0;top:0;width:58%;height:100%;background:radial-gradient(circle at 78% 45%,rgba(244,63,94,0.34),rgba(244,63,94,0) 68%);pointer-events:none;z-index:1;}
+      #pulse-flash{position:absolute;inset:0;background:radial-gradient(circle at 50% 45%,rgba(244,63,94,0.32),rgba(244,63,94,0) 65%);opacity:0;pointer-events:none;z-index:2;}
+      #cam{position:absolute;inset:0;transform-origin:50% 44%;z-index:3;}
+      .p-ring{position:absolute;left:50%;top:460px;border-radius:999px;transform:translate(-50%,-50%);pointer-events:none;}
+      #pr1{width:280px;height:280px;border:4px solid rgba(251,113,133,0.72);opacity:0;}
+      #pr2{width:410px;height:410px;border:3px solid rgba(251,191,36,0.45);opacity:0;}
+      #ekg-bg{position:absolute;left:0;top:410px;width:1440px;height:130px;opacity:0.28;z-index:2;pointer-events:none;}
+      #m-wrap{position:absolute;inset:0;z-index:5;}
+      #hud-bpm{position:absolute;left:50%;top:82px;transform:translateX(-50%);display:inline-flex;align-items:center;gap:12px;padding:10px 22px;border-radius:999px;background:rgba(9,11,16,0.82);border:2px solid rgba(244,63,94,0.7);box-shadow:0 14px 32px rgba(0,0,0,0.45);z-index:9;}
+      #bpm-txt{font-family:"JetBrains Mono",monospace;font-size:28px;font-weight:900;color:#fda4af;letter-spacing:0.04em;white-space:nowrap;}
+      #ttl{position:absolute;left:44px;right:44px;top:164px;text-align:center;font-size:40px;font-weight:900;line-height:1.06;text-shadow:0 8px 24px rgba(0,0,0,0.55);z-index:9;}
+      #ttl em{font-family:"Playfair Display",serif;font-style:italic;color:#fbbf24;}
+      #vig{position:absolute;inset:0;box-shadow:inset 0 0 150px rgba(0,0,0,0.72);pointer-events:none;z-index:8;}
+    </style><div id="root" data-composition-id="b01" data-width="720" data-height="1280">
+      <div id="split-glow-l" data-layout-ignore></div>
+      <div id="split-glow-r" data-layout-ignore></div>
+      <div id="pulse-flash" data-layout-ignore></div>
+      <div id="hud-bpm" data-layout-ignore>
+        <img id="mini-hrt" src="assets/stickers/anatomical_heart.png" width="38" height="38" alt="" style="display:block;width:38px;height:38px;object-fit:contain;"/>
+        <span id="bpm-txt">82 BPM</span>
+      </div>
+      <div id="ttl" data-layout-ignore>Misma persona.<br/>Distinto <em>pulso</em>.</div>
+      <div id="cam">
+        <div id="pr2" class="p-ring" data-layout-ignore></div>
+        <div id="pr1" class="p-ring" data-layout-ignore></div>
+        <svg id="ekg-bg" viewBox="0 0 1440 130" width="1440" height="130" data-layout-ignore>
+          <path fill="none" stroke="#fb7185" stroke-width="5" stroke-linejoin="round"
+            d="M0,65 L120,65 L150,18 L180,114 L210,34 L235,96 L265,65 L420,65 L450,18 L480,114 L510,34 L535,96 L565,65 L720,65 L750,18 L780,114 L810,34 L835,96 L865,65 L1020,65 L1050,18 L1080,114 L1110,34 L1135,96 L1165,65 L1320,65 L1350,18 L1380,114 L1410,34 L1440,65"/>
+        </svg>
+        <svg id="m-wrap" viewBox="0 0 720 1280" width="720" height="1280"></svg>
+      </div>
+      <div id="vig" data-layout-ignore></div>
+    </div><script>
+      const R=window.Rig;
+      // Mateo protagonista en plano medio-corto cinematográfico (en vez de un corazón solo)
+      document.getElementById("m-wrap").innerHTML=R.svgCharacter("b1m","mateo",{x:360,y:865,facing:1,scale:1.58});
+      const tl=gsap.timeline({paused:true});
+      const o={v:82},bpmEl=document.getElementById("bpm-txt");
+
+      tl.fromTo("#ttl",{opacity:0,y:-18},{opacity:1,y:0,duration:0.55,ease:"expo.out"},0.1);
+      tl.fromTo("#hud-bpm",{scale:0.75,opacity:0},{scale:1,opacity:1,duration:0.4,ease:"back.out(1.6)"},0.12);
+      tl.to(o,{v:136,duration:6.8,ease:"power2.in",onUpdate:()=>bpmEl.textContent=Math.round(o.v)+" BPM"},0.4);
+      tl.to(o,{v:94,duration:1.4,ease:"power2.out",onUpdate:()=>bpmEl.textContent=Math.round(o.v)+" BPM"},7.35);
+      tl.to(o,{v:122,duration:1.2,ease:"power2.out",onUpdate:()=>bpmEl.textContent=Math.round(o.v)+" BPM"},9.0);
+
+      // Línea ECG corriendo atrás
+      tl.fromTo("#ekg-bg",{x:0},{x:-720,duration:5.4,ease:"none"},0);
+      tl.fromTo("#ekg-bg",{x:0},{x:-720,duration:5.2,ease:"none",immediateRender:false},5.4);
+
+      // Microzooms de bombeo "tum-tum" acelerándose (82 -> 136 BPM)
+      const beats=[0.30,1.18,1.98,2.72,3.40,4.02,4.58,5.10,5.58,6.04,6.48,6.92,7.46,8.14,8.88,9.50,10.02];
+      beats.forEach((t,i)=>{
+        const hot = i>=5 && i<=11 ? 1.0 : (i>=14 ? 0.85 : 0.62);
+        tl.to("#cam",{scale:1+0.055*hot,duration:0.09,ease:"power2.out",overwrite:"auto"},t);
+        tl.to("#cam",{scale:1+0.014*hot,duration:0.08,ease:"power1.in",overwrite:"auto"},t+0.09);
+        tl.to("#cam",{scale:1+0.085*hot,duration:0.10,ease:"power2.out",overwrite:"auto"},t+0.17);
+        tl.to("#cam",{scale:1.0,duration:0.26,ease:"power2.out",overwrite:"auto"},t+0.27);
+        tl.to("#mini-hrt",{scale:1.34,duration:0.10,ease:"power2.out",overwrite:"auto"},t);
+        tl.to("#mini-hrt",{scale:1.0,duration:0.25,ease:"power2.inOut",overwrite:"auto"},t+0.11);
+        tl.fromTo("#pr1",{scale:0.62,opacity:0.85*hot},{scale:1.72,opacity:0,duration:0.48,ease:"power2.out",immediateRender:false,overwrite:"auto"},t);
+        tl.fromTo("#pr2",{scale:0.78,opacity:0.55*hot},{scale:1.58,opacity:0,duration:0.55,ease:"power2.out",immediateRender:false,overwrite:"auto"},t+0.14);
+        tl.fromTo("#pulse-flash",{opacity:0.55*hot},{opacity:0,duration:0.32,ease:"power2.out",immediateRender:false,overwrite:"auto"},t);
+      });
+
+      // Gestos y expresiones cinematográficas sincronizadas al relato de e01
+      R.addBreath(tl,"b1m",0,10.68,2.1,0.02);
+      R.addBlinks(tl,"b1m",[1.4,3.8,6.5,8.9]);
+      R.setMood(tl,"b1m",0.05,"calm");
+      tl.to("#b1m-head",{rotation:4,duration:0.5,ease:"sine.inOut",svgOrigin:"0 -168"},1.4);
+      // "Misma persona, misma voz..." (intrigado)
+      R.setMood(tl,"b1m",3.2,"engaged");
+      tl.to("#b1m-arm-front",{rotation:-22,duration:0.45,ease:"back.out(1.4)",svgOrigin:"-14 -130"},3.2);
+      // "...pero en uno se dispara tu corazón" (sorpresa / mano al pecho!)
+      R.setMood(tl,"b1m",4.8,"nervous");
+      tl.to("#b1m-head",{rotation:-5,y:-6,duration:0.28,ease:"back.out(1.7)",svgOrigin:"0 -168"},4.8);
+      tl.to("#b1m-arm-front",{rotation:-48,duration:0.32,ease:"back.out(1.6)",svgOrigin:"-14 -130"},4.85);
+      // "...y en el otro te da igual." (escéptico, brazo baja)
+      R.setMood(tl,"b1m",7.35,"skeptical");
+      tl.to("#b1m-head",{rotation:3,y:2,duration:0.38,ease:"sine.inOut",svgOrigin:"0 -168"},7.35);
+      tl.to("#b1m-arm-front",{rotation:2,duration:0.42,ease:"power2.inOut",svgOrigin:"-14 -130"},7.35);
+      // "¿Sabes por qué?" (sonrisa cómplice final)
+      R.setMood(tl,"b1m",9.1,"cocky");
+      tl.to("#b1m-head",{rotation:-4,y:-2,duration:0.32,ease:"back.out(1.5)",svgOrigin:"0 -168"},9.1);
+      tl.to("#b1m-arm-front",{rotation:-26,duration:0.38,ease:"back.out(1.4)",svgOrigin:"-14 -130"},9.15);
+
+      window.__timelines["b01"]=tl;tl.seek(0);
+    </script></template>

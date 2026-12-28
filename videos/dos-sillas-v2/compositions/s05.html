@@ -1,0 +1,116 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #090b10; }
+    
+    .stage-box { position: absolute; inset: 0; width: 720px; height: 1280px; overflow: hidden; }
+    .stage-svg { position: absolute; left: 0; top: 0; width: 720px; height: 1280px; }
+    .gray-world { filter: saturate(0.06) brightness(0.92); }
+    
+    #r3-step { position: absolute; left: 36px; top: 56px; width: 52px; height: 52px; border-radius: 999px; background: linear-gradient(135deg, #fde68a, #d97706); color: #1c120d; font-family: "Outfit", sans-serif; font-size: 28px; font-weight: 800; display: flex; align-items: center; justify-content: center; z-index: 12; }
+    .r3-pol { position: absolute; width: 128px; height: 148px; background: #f7efe6; padding: 10px 10px 28px; border-radius: 6px; box-shadow: 0 18px 34px rgba(0,0,0,0.45); opacity: 0; z-index: 8; display: flex; align-items: center; justify-content: center; }
+    #r3-p1 { left: 68px; top: 295px; }
+    #r3-p2 { right: 72px; top: 270px; }
+    #r3-compass { position: absolute; left: 313px; top: 195px; z-index: 9; opacity: 0; }
+    #r3-cold { opacity: 0; background: radial-gradient(circle at 30% 48%, #47111a 0%, #0d1016 74%); }
+    #r3-mega { position: absolute; left: 266px; top: 525px; z-index: 9; opacity: 0; }
+    #r3-blast { position: absolute; left: 300px; top: 545px; width: 290px; height: 290px; z-index: 8; opacity: 0; pointer-events: none; }
+    /* Full-bleed Golden Doorway opening behind Sofia (ref_05 signature visual metaphor!) */
+    #r3-door-scene { position: absolute; inset: 0; width: 720px; height: 1280px; background: #140d0a; opacity: 0; z-index: 10; overflow: hidden; }
+    #r3-door-glow { position: absolute; left: 190px; top: 220px; width: 340px; height: 790px; border-radius: 175px 175px 10px 10px; background: radial-gradient(circle at 50% 48%, #fde68a 0%, #f59e0b 46%, rgba(217,119,6,0) 82%); opacity: 0; z-index: 1; }
+    #r3-door-pool { position: absolute; left: 100px; top: 985px; width: 520px; height: 140px; background: radial-gradient(ellipse at 50% 10%, rgba(251,191,36,0.34) 0%, rgba(217,119,6,0) 75%); z-index: 1; pointer-events: none; }
+    #r3-svg-door { position: relative; z-index: 2; }
+  </style>
+  <div id="root" data-composition-id="s05" data-width="720" data-height="1280">
+    <div id="r3-warm" class="stage-box"><svg id="r3-svg-w" class="stage-svg" viewBox="0 0 720 1280"></svg></div>
+    <div id="r3-p1" class="r3-pol" data-layout-ignore></div>
+    <div id="r3-p2" class="r3-pol" data-layout-ignore></div>
+    <div id="r3-compass" data-layout-ignore></div>
+
+    <div id="r3-cold" class="stage-box"><svg id="r3-svg-c" class="stage-svg" viewBox="0 0 720 1280"></svg></div>
+    <div id="r3-mega" data-layout-ignore></div>
+    <svg id="r3-blast" viewBox="0 0 200 200" data-layout-ignore>
+      <polygon points="100,10 116,60 170,40 138,88 190,106 136,120 162,172 108,142 96,192 78,140 24,162 60,114 8,96 62,82 32,32 84,64" fill="none" stroke="#ef4444" stroke-width="5"/>
+    </svg>
+
+    <div id="r3-door-scene">
+      <div id="r3-door-glow" data-layout-ignore></div>
+      <div id="r3-door-pool" data-layout-ignore></div>
+      <svg id="r3-svg-door" viewBox="0 0 720 1280" width="720" height="1280"></svg>
+    </div>
+
+    <div id="r3-step">3</div>
+  </div>
+  <script>
+    (function () {
+      const R = window.Rig;
+      document.getElementById("r3-svg-w").innerHTML =
+        R.svgCafeSceneV("s5w", "warm", { floorY: 1006 }) +
+        R.svgCharacter("s5-mateo", "mateo", { x: 185, y: 910, facing: 1, scale: 0.94 }) +
+        R.svgCharacter("s5-sofia-w", "sofia", { x: 535, y: 910, facing: -1, scale: 0.94 }) +
+        R.svgTableAndPropsV("s5w", "warm", { floorY: 1006, book: true });
+
+      document.getElementById("r3-svg-c").innerHTML =
+        `<rect x="0" y="1000" width="720" height="280" fill="#080b10"/>
+         <line x1="0" y1="1000" x2="720" y2="1000" stroke="rgba(255,255,255,0.08)" stroke-width="2"/>
+         <g style="filter:saturate(0.08) brightness(0.92);">` +
+        R.svgCharacter("s5-diego", "diego", { x: 185, y: 910, facing: 1, scale: 0.98 }) +
+        R.svgCharacter("s5-sofia-c", "sofia", { x: 535, y: 910, facing: -1, scale: 0.98 }) +
+        `</g>`;
+
+      document.getElementById("r3-svg-door").innerHTML =
+        `<rect x="0" y="998" width="720" height="282" fill="#0d0907"/>
+         <line x1="0" y1="998" x2="720" y2="998" stroke="rgba(251,191,36,0.22)" stroke-width="2"/>` +
+        R.svgCharacter("s5-mateo-d", "mateo", { x: 215, y: 896, facing: 1, scale: 1.02 }) +
+        R.svgCharacter("s5-sofia-d", "sofia", { x: 505, y: 896, facing: -1, scale: 1.02 });
+
+      document.getElementById("r3-p1").innerHTML = R.ICONS.bookIcon;
+      document.getElementById("r3-p2").innerHTML = R.ICONS.spark;
+      document.getElementById("r3-compass").innerHTML = R.ICONS.compass;
+      document.getElementById("r3-mega").innerHTML = R.ICONS.megaphone;
+
+      const tl = gsap.timeline({ paused: true });
+      R.addBreath(tl, "s5-sofia-w", 0, 5.293, 2.8, 0.016);
+      R.addBreath(tl, "s5-mateo", 0, 5.293, 3.1, 0.015);
+      R.addBreath(tl, "s5-sofia-d", 10.521, 20.402, 3.0, 0.016);
+      R.addBreath(tl, "s5-mateo-d", 10.521, 20.402, 3.2, 0.015);
+      R.addBlinks(tl, "s5-sofia-w", [1.0, 3.4]);
+      R.addBlinks(tl, "s5-sofia-d", [11.921, 16.202]);
+      R.addBlinks(tl, "s5-mateo-d", [12.8, 17.1]);
+      R.addSteam(tl, "s5w", 0, 5.293, 2.1);
+      R.addMotes(tl, "s5w", 0, 5.293);
+
+      // e11: Sofía shares vulnerability + Polaroids pop around her (ref_07!)
+      R.setMood(tl, "s5-sofia-w", 0.0, "neutral");
+      R.addLipSync(tl, "s5-sofia-w", [{"text": "La", "start": 69.423, "end": 69.701}, {"text": "verdad", "start": 69.701, "end": 69.98}, {"text": "es", "start": 69.98, "end": 70.258}, {"text": "que", "start": 70.258, "end": 70.537}, {"text": "estoy", "start": 70.537, "end": 70.816}, {"text": "cambiando", "start": 70.816, "end": 71.094}, {"text": "de", "start": 71.094, "end": 71.373}, {"text": "carrera…", "start": 71.373, "end": 71.651}, {"text": "y", "start": 71.651, "end": 71.93}, {"text": "me", "start": 71.93, "end": 72.208}, {"text": "da", "start": 72.208, "end": 72.487}, {"text": "un", "start": 72.487, "end": 72.765}, {"text": "poco", "start": 72.765, "end": 73.043}, {"text": "de", "start": 73.043, "end": 73.322}, {"text": "vértigo", "start": 73.322, "end": 73.6}, {"text": "empezar", "start": 73.6, "end": 73.879}, {"text": "de", "start": 73.879, "end": 74.157}, {"text": "cero.", "start": 74.157, "end": 74.436}], 69.423, "neutral");
+      tl.fromTo("#r3-compass", { opacity: 0, scale: 0.4, rotation: -30 }, { opacity: 1, scale: 1, rotation: 16, duration: 0.55, ease: "back.out(1.5)", immediateRender: false }, 0.7);
+      tl.fromTo("#r3-p1", { opacity: 0, scale: 0.5, rotation: -18 }, { opacity: 0.96, scale: 1, rotation: -7, duration: 0.45, ease: "back.out(1.5)", immediateRender: false }, 1.1);
+      tl.fromTo("#r3-p2", { opacity: 0, scale: 0.5, rotation: 18 }, { opacity: 0.96, scale: 1, rotation: 6, duration: 0.45, ease: "back.out(1.5)", immediateRender: false }, 1.8);
+
+      // e12: Corte seco a Diego gritando sobre fondo carmesí vivo (sin desaturar el rojo!)
+      tl.set("#r3-p1, #r3-p2", { opacity: 0 }, 5.293);
+      tl.set("#r3-cold", { opacity: 1 }, 5.293);
+      R.setMood(tl, "s5-diego", 5.293, "cocky");
+      R.setMood(tl, "s5-sofia-c", 5.293, "closed");
+      R.addLipSync(tl, "s5-diego", [{"text": "Eso", "start": 74.716, "end": 75.007}, {"text": "no", "start": 75.007, "end": 75.298}, {"text": "es", "start": 75.298, "end": 75.589}, {"text": "nada,", "start": 75.589, "end": 75.88}, {"text": "a", "start": 75.88, "end": 76.171}, {"text": "mí", "start": 76.171, "end": 76.462}, {"text": "me", "start": 76.462, "end": 76.753}, {"text": "fue", "start": 76.753, "end": 77.044}, {"text": "mucho", "start": 77.044, "end": 77.336}, {"text": "peor.", "start": 77.336, "end": 77.627}, {"text": "Déjame", "start": 77.627, "end": 77.918}, {"text": "explicarte", "start": 77.918, "end": 78.209}, {"text": "exactamente", "start": 78.209, "end": 78.5}, {"text": "cómo", "start": 78.5, "end": 78.791}, {"text": "lo", "start": 78.791, "end": 79.082}, {"text": "resolví", "start": 79.082, "end": 79.373}, {"text": "yo.", "start": 79.373, "end": 79.664}], 69.423, "smile");
+      tl.fromTo("#r3-mega", { opacity: 0, scale: 0.4, x: -60 }, { opacity: 1, scale: 1, x: 0, duration: 0.35, ease: "back.out(1.6)", immediateRender: false }, 5.643);
+      [0.5, 1.7, 2.9].forEach((dt) => {
+        tl.fromTo("#r3-blast", { opacity: 0.9, scale: 0.45 }, { opacity: 0, scale: 1.45, duration: 0.95, ease: "power2.out", immediateRender: false }, 5.293 + dt);
+      });
+      tl.to("#r3-compass", { x: 110, y: 120, rotation: 125, opacity: 0.4, duration: 0.55 }, 5.943);
+      tl.to("#s5-sofia-c-root", { x: 38, opacity: 0.45, duration: 0.45 }, 5.993);
+
+      // e13-e14: Corte seco (cero fantasmas!) a Mateo + Sofía bajo la puerta dorada.
+      tl.set("#r3-cold, #r3-mega, #r3-warm, #r3-blast", { opacity: 0 }, 10.521);
+      tl.set("#r3-door-scene", { opacity: 1 }, 10.521);
+      tl.to("#r3-compass", { x: 0, y: -22, rotation: 0, opacity: 1, duration: 0.75, ease: "back.out(1.5)" }, 10.65);
+      tl.fromTo("#r3-door-glow", { opacity: 0, scaleY: 0.2, transformOrigin: "center bottom" }, { opacity: 1, scaleY: 1, duration: 1.0, ease: "expo.out", immediateRender: false }, 10.65);
+      R.setMood(tl, "s5-mateo-d", 10.521, "calm");
+      R.setMood(tl, "s5-sofia-d", 10.521, "engaged");
+      R.addLipSync(tl, "s5-mateo-d", [{"text":"¿Qué","start":79.94,"end":80.22},{"text":"es","start":80.22,"end":80.42},{"text":"lo","start":80.42,"end":80.60},{"text":"que","start":80.60,"end":80.80},{"text":"más","start":80.80,"end":81.05},{"text":"miedo","start":81.05,"end":81.40},{"text":"te","start":81.40,"end":81.55},{"text":"da","start":81.55,"end":81.75},{"text":"soltar?","start":81.75,"end":82.25},{"text":"¿Y","start":82.35,"end":82.55},{"text":"qué","start":82.55,"end":82.75},{"text":"te","start":82.75,"end":82.95},{"text":"ilusiona","start":82.95,"end":83.40},{"text":"encontrar","start":83.40,"end":83.80},{"text":"en","start":83.80,"end":83.95},{"text":"camino?","start":83.95,"end":84.14}], 69.423, "smile");
+      tl.to("#r3-door-scene", { scale: 1.08, y: -6, duration: 3.8, ease: "power2.inOut" }, 15.002);
+      R.setMood(tl, "s5-sofia-d", 15.802, "laughing");
+      window.__timelines["s05"] = tl;
+      tl.seek(0);
+    })();
+  </script>
+</template>

@@ -1,0 +1,61 @@
+<template><style>
+      #root{position:absolute;inset:0;overflow:hidden;background:linear-gradient(180deg,#09101d 0%,#16182c 58%,#0a0c13 100%);font-family:"Outfit",sans-serif;color:#f8fafc;}
+      #street{position:absolute;left:0;right:0;top:850px;bottom:0;background:#11131c;border-top:3px solid rgba(255,255,255,0.08);}
+      /* Haz de farola único que barre de Diego (izq) a Mateo (der) — composición propia, sin split vertical */
+      #lamp-beam{position:absolute;left:0;top:0;width:360px;height:1050px;background:radial-gradient(ellipse at 50% 10%,rgba(251,191,36,0.34),rgba(251,191,36,0.08) 48%,rgba(251,191,36,0) 76%);pointer-events:none;z-index:2;}
+      #lamp-head{position:absolute;left:165px;top:12px;width:30px;height:14px;border-radius:99px;background:#fef3c7;box-shadow:0 0 32px #fbbf24;z-index:3;}
+      #sign{position:absolute;left:50%;top:96px;transform:translateX(-50%);padding:10px 26px;border-radius:12px;background:#1e3a5f;border:3px solid #f8fafc;font-size:21px;font-weight:800;letter-spacing:0.06em;white-space:nowrap;z-index:7;}
+      #svg8{position:absolute;inset:0;z-index:4;}
+      .tag8{position:absolute;top:305px;z-index:8;display:flex;align-items:center;gap:10px;padding:10px 18px;border-radius:999px;font-size:20px;font-weight:800;box-shadow:0 14px 28px rgba(0,0,0,0.48);}
+      #b-d{left:46px;background:rgba(69,10,10,0.92);border:2px solid #f87171;color:#fecaca;}
+      #b-m{right:46px;background:rgba(6,78,59,0.92);border:2px solid #34d399;color:#d1fae5;opacity:0;}
+    </style><div id="root" data-composition-id="p08" data-width="720" data-height="1280">
+      <div id="street" data-layout-ignore></div>
+      <div id="lamp-beam" data-layout-ignore></div>
+      <div id="lamp-head" data-layout-ignore></div>
+      <div id="sign" data-layout-ignore>CALLE 4 · 2 CUADRAS DE MÁS</div>
+      <svg id="svg8" viewBox="0 0 720 1280" width="720" height="1280"></svg>
+      <div id="b-d" class="tag8" data-layout-ignore><img src="assets/stickers/cross.png" width="44" height="44" alt="" style="display:block;width:44px;height:44px;object-fit:contain;"/><span>"Jamás me equivoco"</span></div>
+      <div id="b-m" class="tag8" data-layout-ignore><img src="assets/stickers/check.png" width="44" height="44" alt="" style="display:block;width:44px;height:44px;object-fit:contain;"/><span>"Caminé 2 de más"</span></div>
+    </div><script>
+      const R=window.Rig;
+      document.getElementById("svg8").innerHTML=
+        `<g id="p8-dw">`+R.svgCharacter("d8","diego",{x:185,y:850,facing:1,scale:0.96})+`</g>`+
+        `<g id="p8-mw">`+R.svgCharacter("m8","mateo",{x:535,y:850,facing:-1,scale:0.96})+`</g>`;
+      const tl=gsap.timeline({paused:true});
+      // Inicio: farola sobre Diego (0-7.32s); Mateo atento en sombra
+      tl.set("#lamp-beam",{x:5},0);
+      tl.set("#p8-dw",{opacity:1},0);
+      tl.set("#p8-mw",{opacity:0.42},0);
+      R.addBreath(tl,"d8",0,12.34,1.9,0.018);
+      R.addBreath(tl,"m8",0,12.34,3.0,0.016);
+      R.addBlinks(tl,"d8",[1.2,3.9,6.2,9.8]);
+      R.addBlinks(tl,"m8",[2.0,5.2,8.4,11.0]);
+      R.setMood(tl,"d8",0.05,"cocky");
+      R.setMood(tl,"m8",0.05,"calm");
+      // e07 Diego habla (Whisper exacto, offset 62.850s)
+      R.addLipSync(tl,"d8",[
+        {"text":"No,","start":62.85,"end":63.28},{"text":"yo","start":63.28,"end":63.57},{"text":"jamás","start":63.57,"end":64.13},{"text":"me","start":64.13,"end":64.37},{"text":"equivoco.","start":64.37,"end":65.76},{"text":"Siempre","start":65.76,"end":66.22},{"text":"tengo","start":66.22,"end":66.55},{"text":"todo","start":66.55,"end":66.81},{"text":"calculado","start":66.81,"end":67.44},{"text":"al","start":67.44,"end":67.62},{"text":"milímetro","start":67.62,"end":68.44},{"text":"y","start":68.44,"end":68.51},{"text":"nunca","start":68.51,"end":68.88},{"text":"me","start":68.88,"end":69.04},{"text":"pongo","start":69.04,"end":69.41},{"text":"nervioso.","start":69.41,"end":70.17}
+      ],62.850,"cocky");
+      tl.fromTo("#b-d",{scale:0.6,opacity:0},{scale:1,opacity:1,duration:0.38,ease:"back.out(1.6)"},0.25);
+      tl.to("#d8-arm-front",{rotation:-34,duration:0.38,ease:"power2.inOut",svgOrigin:"-14 -130"},0.9);
+      tl.to("#d8-arm-front",{rotation:-6,duration:0.38,ease:"power2.inOut",svgOrigin:"-14 -130"},2.4);
+      tl.to("#d8-arm-front",{rotation:-30,duration:0.38,ease:"power2.inOut",svgOrigin:"-14 -130"},4.2);
+      tl.to("#d8-arm-front",{rotation:0,duration:0.42,ease:"sine.inOut",svgOrigin:"-14 -130"},6.0);
+      // t=7.48s: la farola barre hacia Mateo y él admite el error riendo con lip-sync (offset 62.850s)
+      tl.to("#lamp-beam",{x:355,duration:0.55,ease:"expo.out"},7.35);
+      tl.to("#lamp-head",{x:355,duration:0.55,ease:"expo.out"},7.35);
+      tl.to("#p8-dw",{opacity:0.40,duration:0.32},7.35);
+      tl.to("#p8-mw",{opacity:1,duration:0.32},7.35);
+      tl.to("#b-d",{opacity:0.32,duration:0.28},7.35);
+      tl.fromTo("#b-m",{scale:0.5,opacity:0},{scale:1,opacity:1,duration:0.4,ease:"back.out(1.6)",immediateRender:false},7.48);
+      R.setMood(tl,"m8",7.48,"laughing");
+      R.addLipSync(tl,"m8",[
+        {"text":"Te","start":70.33,"end":70.41},{"text":"soy","start":70.41,"end":70.865},{"text":"honesto:","start":70.865,"end":71.32},{"text":"se","start":71.32,"end":71.42},{"text":"me","start":71.42,"end":71.52},{"text":"olvidó","start":71.52,"end":71.83},{"text":"el","start":71.83,"end":71.93},{"text":"nombre","start":71.93,"end":72.28},{"text":"del","start":72.28,"end":72.41},{"text":"restaurante","start":72.41,"end":73.04},{"text":"y","start":73.04,"end":73.12},{"text":"terminé","start":73.12,"end":73.59},{"text":"caminando","start":73.59,"end":74.08},{"text":"dos","start":74.08,"end":74.26},{"text":"calles","start":74.26,"end":74.61},{"text":"de","start":74.61,"end":74.91},{"text":"más.","start":74.91,"end":75.03}
+      ],62.850,"smile");
+      tl.to("#m8-arm-front",{rotation:-26,duration:0.42,ease:"back.out(1.4)",svgOrigin:"-14 -130"},7.8);
+      tl.to("#m8-arm-front",{rotation:-4,duration:0.45,ease:"sine.inOut",svgOrigin:"-14 -130"},9.8);
+      tl.to("#m8-head",{rotation:-6,duration:0.35,ease:"sine.inOut",svgOrigin:"0 -168"},8.5);
+      tl.to("#m8-head",{rotation:0,duration:0.35,ease:"sine.inOut",svgOrigin:"0 -168"},10.8);
+      window.__timelines["p08"]=tl;tl.seek(0);
+    </script></template>

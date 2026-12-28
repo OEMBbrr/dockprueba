@@ -1,0 +1,100 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #090b10; }
+    
+    .stage-box { position: absolute; inset: 0; width: 720px; height: 1280px; overflow: hidden; }
+    .stage-svg { position: absolute; left: 0; top: 0; width: 720px; height: 1280px; }
+    .gray-world { filter: saturate(0.06) brightness(0.92); }
+    
+    .r1-fx { position: absolute; z-index: 8; opacity: 0; pointer-events: none; }
+    #r1-step { position: absolute; left: 36px; top: 56px; width: 52px; height: 52px; border-radius: 999px; background: linear-gradient(135deg, #fde68a, #d97706); color: #1c120d; font-family: "Outfit", sans-serif; font-size: 28px; font-weight: 800; display: flex; align-items: center; justify-content: center; z-index: 9; }
+    #r1-feather { left: 312px; top: 240px; }
+    #r1-gear { left: 140px; top: 500px; }
+    #r1-mask { left: 136px; top: 470px; }
+    #r1-cross { left: 317px; top: 120px; }
+    #r1-check { left: 317px; top: 120px; }
+    #r1-spark { left: 350px; top: 615px; }
+    #r1-hearts { left: 465px; top: 440px; }
+    #r1-warm { opacity: 0; }
+  </style>
+  <div id="root" data-composition-id="s03" data-width="720" data-height="1280">
+    <div id="r1-cold" class="stage-box gray-world"><svg id="r1-svg-c" class="stage-svg" viewBox="0 0 720 1280"></svg></div>
+    <div id="r1-warm" class="stage-box"><svg id="r1-svg-w" class="stage-svg" viewBox="0 0 720 1280"></svg></div>
+    <div id="r1-step">1</div>
+    <div id="r1-feather" class="r1-fx" data-layout-ignore></div>
+    <div id="r1-gear" class="r1-fx" data-layout-ignore></div>
+    <div id="r1-mask" class="r1-fx" data-layout-ignore></div>
+    <div id="r1-cross" class="r1-fx" data-layout-ignore></div>
+    <div id="r1-spark" class="r1-fx" data-layout-ignore></div>
+    <div id="r1-hearts" class="r1-fx" data-layout-ignore></div>
+    <div id="r1-check" class="r1-fx" data-layout-ignore></div>
+  </div>
+  <script>
+    (function () {
+      const R = window.Rig;
+      document.getElementById("r1-svg-c").innerHTML =
+        R.svgCafeSceneV("s3c", "cold", { floorY: 1006 }) +
+        R.svgCharacter("s3-diego", "diego", { x: 185, y: 910, facing: 1, scale: 0.94, prop: "card" }) +
+        R.svgCharacter("s3-sofia-c", "sofia", { x: 535, y: 910, facing: -1, scale: 0.94, prop: "cup" }) +
+        R.svgTableAndPropsV("s3c", "cold", { floorY: 1006, book: true, phone: true });
+
+      document.getElementById("r1-svg-w").innerHTML =
+        R.svgCafeSceneV("s3w", "warm", { floorY: 1006 }) +
+        R.svgCharacter("s3-mateo", "mateo", { x: 185, y: 910, facing: 1, scale: 0.94 }) +
+        R.svgCharacter("s3-sofia-w", "sofia", { x: 535, y: 910, facing: -1, scale: 0.94 }) +
+        R.svgTableAndPropsV("s3w", "warm", { floorY: 1006, book: true });
+
+      document.getElementById("r1-feather").innerHTML = R.ICONS.wing;
+      document.getElementById("r1-gear").innerHTML = R.ICONS.gear;
+      document.getElementById("r1-mask").innerHTML = R.ICONS.mask;
+      document.getElementById("r1-cross").innerHTML = R.ICONS.cross;
+      document.getElementById("r1-check").innerHTML = R.ICONS.check;
+      document.getElementById("r1-spark").innerHTML = R.ICONS.spark;
+      document.getElementById("r1-hearts").innerHTML = R.ICONS.heart;
+
+      const tl = gsap.timeline({ paused: true });
+      R.addBreath(tl, "s3-diego", 0, 12.994, 1.8, 0.02);
+      R.addBreath(tl, "s3-sofia-c", 0, 12.994, 2.6, 0.015);
+      R.addBreath(tl, "s3-mateo", 12.994, 24.797, 3.1, 0.015);
+      R.addBreath(tl, "s3-sofia-w", 12.994, 24.797, 2.8, 0.016);
+      R.addBlinks(tl, "s3-diego", [0.9, 3.3, 6.1, 8.8]);
+      R.addBlinks(tl, "s3-sofia-c", [1.5, 4.4, 7.6]);
+      R.addBlinks(tl, "s3-mateo", [13.994, 16.994, 20.194]);
+      R.addBlinks(tl, "s3-sofia-w", [14.794, 17.994]);
+      R.addSteam(tl, "s3c", 0, 12.994, 1.2);
+      R.addSteam(tl, "s3w", 12.994, 24.797, 2.1);
+      R.addRain(tl, "s3c", 0, 12.994);
+      R.addMotes(tl, "s3w", 12.994, 24.797);
+
+      R.setMood(tl, "s3-diego", 0.05, "cocky");
+      R.setMood(tl, "s3-sofia-c", 0.05, "neutral");
+      R.addLipSync(tl, "s3-diego", [{"text": "Oye,", "start": 21.69, "end": 22.05}, {"text": "¿te", "start": 22.05, "end": 22.411}, {"text": "dolió", "start": 22.411, "end": 22.771}, {"text": "mucho?", "start": 22.771, "end": 23.131}, {"text": "Porque", "start": 23.131, "end": 23.491}, {"text": "seguro", "start": 23.491, "end": 23.852}, {"text": "te", "start": 23.852, "end": 24.212}, {"text": "caíste", "start": 24.212, "end": 24.572}, {"text": "del", "start": 24.572, "end": 24.933}, {"text": "cielo", "start": 24.933, "end": 25.293}, {"text": "directa", "start": 25.293, "end": 25.653}, {"text": "a", "start": 25.653, "end": 26.013}, {"text": "esta", "start": 26.013, "end": 26.374}, {"text": "mesa.", "start": 26.374, "end": 26.734}], 21.69, "smile");
+      tl.fromTo("#r1-feather", { opacity: 0, y: -60, rotation: -20 }, { opacity: 1, y: 185, rotation: 8, duration: 0.9, ease: "bounce.out", immediateRender: false }, 1.2);
+      R.setMood(tl, "s3-sofia-c", 2.0, "skeptical");
+      tl.fromTo("#r1-cross", { opacity: 0, scale: 0.4 }, { opacity: 1, scale: 1, duration: 0.35, ease: "back.out(1.6)", immediateRender: false }, 5.324);
+      tl.to("#r1-feather", { opacity: 0, y: 240, duration: 0.3 }, 5.824);
+      tl.fromTo("#r1-gear", { opacity: 0, scale: 0.5 }, { opacity: 0.95, scale: 1, rotation: 360, duration: 3.4, ease: "none", immediateRender: false }, 6.124);
+      tl.fromTo("#r1-mask", { opacity: 0, y: 20 }, { opacity: 0.96, y: -120, rotation: -12, duration: 1.5, ease: "power2.out", immediateRender: false }, 6.324);
+      R.setMood(tl, "s3-sofia-c", 7.724, "closed");
+
+      // Corte limpio frío -> cálido (sin superposición semitransparente)
+      tl.set("#r1-mask, #r1-gear, #r1-cross", { opacity: 0 }, 12.994);
+      tl.set("#r1-cold", { opacity: 0 }, 12.994);
+      tl.set("#r1-warm", { opacity: 1 }, 12.994);
+      tl.fromTo("#r1-warm", { x: 48 }, { x: 0, duration: 0.38, ease: "expo.out", immediateRender: false }, 12.994);
+      R.setMood(tl, "s3-mateo", 12.994, "calm");
+      R.setMood(tl, "s3-sofia-w", 12.994, "neutral");
+      R.addLipSync(tl, "s3-mateo", [{"text": "Perdona,", "start": 34.684, "end": 35.033}, {"text": "¿ese", "start": 35.033, "end": 35.381}, {"text": "libro", "start": 35.381, "end": 35.73}, {"text": "vale", "start": 35.73, "end": 36.079}, {"text": "la", "start": 36.079, "end": 36.427}, {"text": "pena?", "start": 36.427, "end": 36.776}, {"text": "Llevo", "start": 36.776, "end": 37.125}, {"text": "media", "start": 37.125, "end": 37.473}, {"text": "hora", "start": 37.473, "end": 37.822}, {"text": "viéndote", "start": 37.822, "end": 38.171}, {"text": "pelear", "start": 38.171, "end": 38.519}, {"text": "con", "start": 38.519, "end": 38.868}, {"text": "la", "start": 38.868, "end": 39.217}, {"text": "misma", "start": 39.217, "end": 39.565}, {"text": "página.", "start": 39.565, "end": 39.914}], 21.69, "smile");
+      tl.fromTo("#r1-spark", { opacity: 0, scale: 0.3 }, { opacity: 1, scale: 1.05, rotation: 25, duration: 0.6, ease: "back.out(1.7)", immediateRender: false }, 13.894);
+      tl.to("#r1-spark", { opacity: 0, scale: 0.3, duration: 0.35 }, 15.494);
+      // Push-in toward laughing Sofía (ref_07 close-up energy!)
+      R.setMood(tl, "s3-sofia-w", 18.504, "laughing");
+      R.addLipSync(tl, "s3-sofia-w", [{"text": "Jajaja,", "start": 40.194, "end": 40.657}, {"text": "me", "start": 40.657, "end": 41.119}, {"text": "atrapaste.", "start": 41.119, "end": 41.582}, {"text": "El", "start": 41.582, "end": 42.044}, {"text": "autor", "start": 42.044, "end": 42.507}, {"text": "promete", "start": 42.507, "end": 42.969}, {"text": "respuestas", "start": 42.969, "end": 43.432}, {"text": "y", "start": 43.432, "end": 43.894}, {"text": "lleva", "start": 43.894, "end": 44.357}, {"text": "tres", "start": 44.357, "end": 44.819}, {"text": "capítulos", "start": 44.819, "end": 45.282}, {"text": "dando", "start": 45.282, "end": 45.744}, {"text": "vueltas.", "start": 45.744, "end": 46.207}], 21.69, "smile");
+      tl.to("#r1-warm", { scale: 1.12, x: -24, y: 12, duration: 2.0, ease: "power2.inOut" }, 18.504);
+      tl.fromTo("#r1-check", { opacity: 0, scale: 0.4 }, { opacity: 1, scale: 1, duration: 0.36, ease: "back.out(1.6)", immediateRender: false }, 18.954);
+      tl.fromTo("#r1-hearts", { opacity: 0, y: 30, scale: 0.4 }, { opacity: 0.95, y: -45, scale: 1.15, duration: 1.2, ease: "back.out(1.4)", immediateRender: false }, 19.154);
+      window.__timelines["s03"] = tl;
+      tl.seek(0);
+    })();
+  </script>
+</template>

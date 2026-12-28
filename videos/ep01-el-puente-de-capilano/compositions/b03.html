@@ -1,0 +1,62 @@
+<template><style>
+      #root{position:absolute;inset:0;overflow:hidden;background:linear-gradient(180deg,#0f1a2d 0%,#352a3f 46%,#13202a 76%,#091218 100%);font-family:"Outfit",sans-serif;color:#f8fafc;}
+      #pov{position:absolute;inset:-60px;transform-origin:50% 42%;}
+      #vig{position:absolute;inset:0;box-shadow:inset 0 0 180px rgba(239,68,68,0.42);pointer-events:none;z-index:8;}
+      #ekg{position:absolute;left:48px;right:48px;top:64px;height:84px;background:rgba(9,13,20,0.82);border:2px solid #f87171;border-radius:18px;padding:8px 18px;display:flex;align-items:center;gap:14px;z-index:9;overflow:hidden;}
+      #ekg-n{font-family:"JetBrains Mono",monospace;font-size:34px;font-weight:900;color:#f87171;white-space:nowrap;}
+      #ekg-s{width:440px;height:64px;}
+    </style><div id="root" data-composition-id="b03" data-width="720" data-height="1280">
+      <div id="pov"><svg id="b3s" viewBox="0 0 720 1280" width="720" height="1280" style="margin-top:68px;"></svg></div>
+      <div id="vig" data-layout-ignore></div>
+      <div id="ekg" data-layout-ignore><span id="ekg-n">118</span><div style="flex:1;overflow:hidden;height:70px;"><svg id="ekg-s" viewBox="0 0 440 70"><path fill="none" stroke="#f87171" stroke-width="5" stroke-linejoin="round" d="M0,38 L30,38 L44,8 L58,64 L74,16 L88,58 L104,38 L145,38 L159,8 L173,64 L189,16 L203,58 L219,38 L260,38 L274,8 L288,64 L304,16 L318,58 L334,38 L375,38 L389,8 L403,64 L419,16 L440,38"/></svg></div></div>
+    </div><script>
+      const svg=document.getElementById("b3s");
+      // Perspectiva realista hacia el fondo del cañón con tablones texturizados, postes y barandillas
+      let out=`<defs>
+        <radialGradient id="b3g" cx="50%" cy="32%" r="45%">
+          <stop offset="0%" stop-color="#fde68a" stop-opacity="0.45"/>
+          <stop offset="100%" stop-color="#fbbf24" stop-opacity="0"/>
+        </radialGradient>
+        <linearGradient id="b3riv" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#174254"/><stop offset="100%" stop-color="#071822"/>
+        </linearGradient>
+      </defs>
+      <circle cx="360" cy="360" r="240" fill="url(#b3g)"/>
+      <!-- Barrancos laterales y pinos en perspectiva -->
+      <path d="M0,0 L215,360 L120,1280 L0,1280 Z" fill="#0d1d24"/>
+      <path d="M720,0 L505,360 L600,1280 L720,1280 Z" fill="#0d1d24"/>
+      <!-- Río lejano bajo los huecos de las tablas -->
+      <polygon points="150,1280 305,400 415,400 570,1280" fill="url(#b3riv)"/>
+      <!-- Torres del otro extremo -->
+      <rect x="292" y="290" width="12" height="125" rx="3" fill="#4f2f1d"/>
+      <rect x="416" y="290" width="12" height="125" rx="3" fill="#4f2f1d"/>
+      <circle cx="298" cy="285" r="14" fill="rgba(251,191,36,0.45)"/><circle cx="298" cy="285" r="5" fill="#fef3c7"/>
+      <circle cx="422" cy="285" r="14" fill="rgba(251,191,36,0.45)"/><circle cx="422" cy="285" r="5" fill="#fef3c7"/>`;
+      // Tablones en fuga real (más juntos arriba, más anchos abajo)
+      for(let i=0;i<15;i++){
+        const p=Math.pow(i/14,1.65);
+        const y=412+p*710;
+        const h=11+p*34;
+        const hw=68+p*335;
+        const tone=i%2===0?"#6f4528":"#5a361e";
+        out+=`<rect x="${(360-hw).toFixed(1)}" y="${y.toFixed(1)}" width="${(hw*2).toFixed(1)}" height="${h.toFixed(1)}" rx="4" fill="${tone}" stroke="#2a170c" stroke-width="2.5"/>`;
+        out+=`<line x1="${(360-hw+10).toFixed(1)}" y1="${(y+3).toFixed(1)}" x2="${(360+hw-10).toFixed(1)}" y2="${(y+3).toFixed(1)}" stroke="rgba(254,243,199,0.16)" stroke-width="2"/>`;
+        // Tirantes laterales cada 2 tablones
+        if(i%2===0){
+          const rxL=360-hw, rxR=360+hw;
+          const topY=y-(58+p*210);
+          out+=`<line x1="${rxL.toFixed(1)}" y1="${y.toFixed(1)}" x2="${rxL.toFixed(1)}" y2="${topY.toFixed(1)}" stroke="#cbd5e1" stroke-width="${(1.6+p*2.6).toFixed(1)}" opacity="0.72"/>`;
+          out+=`<line x1="${rxR.toFixed(1)}" y1="${y.toFixed(1)}" x2="${rxR.toFixed(1)}" y2="${topY.toFixed(1)}" stroke="#cbd5e1" stroke-width="${(1.6+p*2.6).toFixed(1)}" opacity="0.72"/>`;
+        }
+      }
+      // Cables de acero principales y pasamanos
+      out+=`<line x1="298" y1="305" x2="-40" y2="940" stroke="#e2e8f0" stroke-width="6"/>
+            <line x1="422" y1="305" x2="760" y2="940" stroke="#e2e8f0" stroke-width="6"/>
+            <line x1="298" y1="365" x2="0" y2="1120" stroke="#a67c52" stroke-width="5"/>
+            <line x1="422" y1="365" x2="720" y2="1120" stroke="#a67c52" stroke-width="5"/>`;
+      svg.innerHTML=out+window.Rig.svgCharacter("b3sof","sofia",{x:360,y:370,facing:-1,scale:0.44,prop:"card"});
+      const tl=gsap.timeline({paused:true});
+      tl.fromTo("#pov",{rotation:-4.5,scale:1.06,y:0},{rotation:4.0,scale:1.20,y:28,duration:9.45,ease:"sine.inOut"},0);
+      for(let i=0;i<5;i++){tl.fromTo("#ekg-s",{x:0},{x:-115,duration:2.0,ease:"none",immediateRender:false},i*2.0);}
+      window.__timelines["b03"]=tl;tl.seek(0);
+    </script></template>

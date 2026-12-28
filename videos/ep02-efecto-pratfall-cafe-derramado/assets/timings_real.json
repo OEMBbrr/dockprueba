@@ -1,0 +1,1390 @@
+{
+  "titulo": "Por qué derramar café te hace más atractivo",
+  "motor": "gemini",
+  "sample_rate": 24000,
+  "audio_file": "voz_puro.wav",
+  "total_duration": 90.22,
+  "jumps_gt_15000": 2776,
+  "max_jump": 52734,
+  "reparto": {
+    "diego": {
+      "voz": "Algenib",
+      "modelo": "gemini-3.8-flash-tts"
+    },
+    "mateo": {
+      "voz": "Achird",
+      "modelo": "gemini-3.8-flash-tts"
+    },
+    "narrador": {
+      "voz": "Charon",
+      "modelo": "gemini-3.8-flash-tts"
+    },
+    "sofia": {
+      "voz": "Sulafat",
+      "modelo": "gemini-3.8-flash-tts"
+    }
+  },
+  "escenas": [
+    {
+      "id": "e01",
+      "personaje": "narrador",
+      "acto": "s01",
+      "voz": "Charon",
+      "modelo": "gemini-3.8-flash-tts",
+      "locucion": "Imagina a dos personas en un concurso de preguntas en televisión. Una parece invencible; la otra apenas acierta. Ahora añade un solo accidente al final: un vaso de café derramado en plena grabación.",
+      "start": 0.0,
+      "end": 14.48,
+      "duration": 14.48,
+      "pausa_despues": 0.0,
+      "palabras_clave": [],
+      "words": [
+        {
+          "text": "Imagina",
+          "start": 0.0,
+          "end": 0.453
+        },
+        {
+          "text": "a",
+          "start": 0.453,
+          "end": 0.583
+        },
+        {
+          "text": "dos",
+          "start": 0.583,
+          "end": 0.777
+        },
+        {
+          "text": "personas",
+          "start": 0.777,
+          "end": 1.295
+        },
+        {
+          "text": "en",
+          "start": 1.295,
+          "end": 1.424
+        },
+        {
+          "text": "un",
+          "start": 1.424,
+          "end": 1.554
+        },
+        {
+          "text": "concurso",
+          "start": 1.554,
+          "end": 2.071
+        },
+        {
+          "text": "de",
+          "start": 2.071,
+          "end": 2.201
+        },
+        {
+          "text": "preguntas",
+          "start": 2.201,
+          "end": 2.783
+        },
+        {
+          "text": "en",
+          "start": 2.783,
+          "end": 2.913
+        },
+        {
+          "text": "televisión.",
+          "start": 2.913,
+          "end": 3.625
+        },
+        {
+          "text": "Una",
+          "start": 3.625,
+          "end": 3.819
+        },
+        {
+          "text": "parece",
+          "start": 3.819,
+          "end": 4.207
+        },
+        {
+          "text": "invencible;",
+          "start": 4.207,
+          "end": 4.92
+        },
+        {
+          "text": "la",
+          "start": 4.92,
+          "end": 5.049
+        },
+        {
+          "text": "otra",
+          "start": 5.049,
+          "end": 5.308
+        },
+        {
+          "text": "apenas",
+          "start": 5.308,
+          "end": 5.696
+        },
+        {
+          "text": "acierta.",
+          "start": 5.696,
+          "end": 6.214
+        },
+        {
+          "text": "Ahora",
+          "start": 6.214,
+          "end": 6.538
+        },
+        {
+          "text": "añade",
+          "start": 6.538,
+          "end": 6.861
+        },
+        {
+          "text": "un",
+          "start": 6.861,
+          "end": 6.991
+        },
+        {
+          "text": "solo",
+          "start": 6.991,
+          "end": 7.25
+        },
+        {
+          "text": "accidente",
+          "start": 7.25,
+          "end": 7.832
+        },
+        {
+          "text": "al",
+          "start": 7.832,
+          "end": 7.962
+        },
+        {
+          "text": "final:",
+          "start": 7.962,
+          "end": 8.35
+        },
+        {
+          "text": "un",
+          "start": 8.35,
+          "end": 8.48
+        },
+        {
+          "text": "vaso",
+          "start": 8.48,
+          "end": 8.739
+        },
+        {
+          "text": "de",
+          "start": 8.739,
+          "end": 8.868
+        },
+        {
+          "text": "café",
+          "start": 8.868,
+          "end": 9.127
+        },
+        {
+          "text": "derramado",
+          "start": 9.127,
+          "end": 9.71
+        },
+        {
+          "text": "en",
+          "start": 9.71,
+          "end": 9.839
+        },
+        {
+          "text": "plena",
+          "start": 9.839,
+          "end": 10.163
+        },
+        {
+          "text": "grabación.",
+          "start": 10.163,
+          "end": 10.81
+        }
+      ]
+    },
+    {
+      "id": "e02",
+      "personaje": "narrador",
+      "acto": "s01",
+      "voz": "Charon",
+      "modelo": "gemini-3.8-flash-tts",
+      "locucion": "En 1966, el psicólogo Elliot Aronson puso a prueba exactamente esto. Quería descubrir si cometer un error torpe nos hace parecer menos atractivos… o curiosamente más magnéticos.",
+      "start": 14.48,
+      "end": 24.53,
+      "duration": 10.05,
+      "pausa_despues": 0.3,
+      "palabras_clave": [],
+      "words": [
+        {
+          "text": "En",
+          "start": 11.11,
+          "end": 11.285
+        },
+        {
+          "text": "1966,",
+          "start": 11.285,
+          "end": 11.724
+        },
+        {
+          "text": "el",
+          "start": 11.724,
+          "end": 11.899
+        },
+        {
+          "text": "psicólogo",
+          "start": 11.899,
+          "end": 12.689
+        },
+        {
+          "text": "Elliot",
+          "start": 12.689,
+          "end": 13.215
+        },
+        {
+          "text": "Aronson",
+          "start": 13.215,
+          "end": 13.829
+        },
+        {
+          "text": "puso",
+          "start": 13.829,
+          "end": 14.18
+        },
+        {
+          "text": "a",
+          "start": 14.18,
+          "end": 14.355
+        },
+        {
+          "text": "prueba",
+          "start": 14.355,
+          "end": 14.882
+        },
+        {
+          "text": "exactamente",
+          "start": 14.882,
+          "end": 15.846
+        },
+        {
+          "text": "esto.",
+          "start": 15.846,
+          "end": 16.285
+        },
+        {
+          "text": "Quería",
+          "start": 16.285,
+          "end": 16.811
+        },
+        {
+          "text": "descubrir",
+          "start": 16.811,
+          "end": 17.601
+        },
+        {
+          "text": "si",
+          "start": 17.601,
+          "end": 17.776
+        },
+        {
+          "text": "cometer",
+          "start": 17.776,
+          "end": 18.39
+        },
+        {
+          "text": "un",
+          "start": 18.39,
+          "end": 18.566
+        },
+        {
+          "text": "error",
+          "start": 18.566,
+          "end": 19.004
+        },
+        {
+          "text": "torpe",
+          "start": 19.004,
+          "end": 19.443
+        },
+        {
+          "text": "nos",
+          "start": 19.443,
+          "end": 19.706
+        },
+        {
+          "text": "hace",
+          "start": 19.706,
+          "end": 20.057
+        },
+        {
+          "text": "parecer",
+          "start": 20.057,
+          "end": 20.671
+        },
+        {
+          "text": "menos",
+          "start": 20.671,
+          "end": 21.109
+        },
+        {
+          "text": "atractivos…",
+          "start": 21.109,
+          "end": 22.074
+        },
+        {
+          "text": "o",
+          "start": 22.074,
+          "end": 22.249
+        },
+        {
+          "text": "curiosamente",
+          "start": 22.249,
+          "end": 23.302
+        },
+        {
+          "text": "más",
+          "start": 23.302,
+          "end": 23.565
+        },
+        {
+          "text": "magnéticos.",
+          "start": 23.565,
+          "end": 24.53
+        }
+      ]
+    },
+    {
+      "id": "e03",
+      "personaje": "narrador",
+      "acto": "s02",
+      "voz": "Charon",
+      "modelo": "gemini-3.8-flash-tts",
+      "locucion": "Los participantes escuchaban audios de actores respondiendo trivia. El competente acertaba el noventa y dos por ciento; el promedio, solo el treinta. A la mitad les incluyeron al final el sonido real de una taza derramándose.",
+      "start": 24.83,
+      "end": 35.79,
+      "duration": 10.96,
+      "pausa_despues": 0.3,
+      "palabras_clave": [],
+      "words": [
+        {
+          "text": "Los",
+          "start": 24.83,
+          "end": 25.001
+        },
+        {
+          "text": "participantes",
+          "start": 25.001,
+          "end": 25.743
+        },
+        {
+          "text": "escuchaban",
+          "start": 25.743,
+          "end": 26.314
+        },
+        {
+          "text": "audios",
+          "start": 26.314,
+          "end": 26.657
+        },
+        {
+          "text": "de",
+          "start": 26.657,
+          "end": 26.771
+        },
+        {
+          "text": "actores",
+          "start": 26.771,
+          "end": 27.17
+        },
+        {
+          "text": "respondiendo",
+          "start": 27.17,
+          "end": 27.855
+        },
+        {
+          "text": "trivia.",
+          "start": 27.855,
+          "end": 28.255
+        },
+        {
+          "text": "El",
+          "start": 28.255,
+          "end": 28.369
+        },
+        {
+          "text": "competente",
+          "start": 28.369,
+          "end": 28.94
+        },
+        {
+          "text": "acertaba",
+          "start": 28.94,
+          "end": 29.397
+        },
+        {
+          "text": "el",
+          "start": 29.397,
+          "end": 29.511
+        },
+        {
+          "text": "noventa",
+          "start": 29.511,
+          "end": 29.91
+        },
+        {
+          "text": "y",
+          "start": 29.91,
+          "end": 30.025
+        },
+        {
+          "text": "dos",
+          "start": 30.025,
+          "end": 30.196
+        },
+        {
+          "text": "por",
+          "start": 30.196,
+          "end": 30.367
+        },
+        {
+          "text": "ciento;",
+          "start": 30.367,
+          "end": 30.767
+        },
+        {
+          "text": "el",
+          "start": 30.767,
+          "end": 30.881
+        },
+        {
+          "text": "promedio,",
+          "start": 30.881,
+          "end": 31.395
+        },
+        {
+          "text": "solo",
+          "start": 31.395,
+          "end": 31.623
+        },
+        {
+          "text": "el",
+          "start": 31.623,
+          "end": 31.737
+        },
+        {
+          "text": "treinta.",
+          "start": 31.737,
+          "end": 32.194
+        },
+        {
+          "text": "A",
+          "start": 32.194,
+          "end": 32.308
+        },
+        {
+          "text": "la",
+          "start": 32.308,
+          "end": 32.422
+        },
+        {
+          "text": "mitad",
+          "start": 32.422,
+          "end": 32.708
+        },
+        {
+          "text": "les",
+          "start": 32.708,
+          "end": 32.879
+        },
+        {
+          "text": "incluyeron",
+          "start": 32.879,
+          "end": 33.45
+        },
+        {
+          "text": "al",
+          "start": 33.45,
+          "end": 33.564
+        },
+        {
+          "text": "final",
+          "start": 33.564,
+          "end": 33.849
+        },
+        {
+          "text": "el",
+          "start": 33.849,
+          "end": 33.963
+        },
+        {
+          "text": "sonido",
+          "start": 33.963,
+          "end": 34.306
+        },
+        {
+          "text": "real",
+          "start": 34.306,
+          "end": 34.534
+        },
+        {
+          "text": "de",
+          "start": 34.534,
+          "end": 34.648
+        },
+        {
+          "text": "una",
+          "start": 34.648,
+          "end": 34.82
+        },
+        {
+          "text": "taza",
+          "start": 34.82,
+          "end": 35.048
+        },
+        {
+          "text": "derramándose.",
+          "start": 35.048,
+          "end": 35.79
+        }
+      ]
+    },
+    {
+      "id": "e04",
+      "personaje": "narrador",
+      "acto": "s02",
+      "voz": "Charon",
+      "modelo": "gemini-3.8-flash-tts",
+      "locucion": "Antes de revelar el resultado, elige rápido: cuando el participante más brillante se equivoca de forma torpe… ¿A, la gente lo valora peor, o B, le cae mucho mejor?",
+      "start": 36.09,
+      "end": 45.13,
+      "duration": 9.04,
+      "pausa_despues": 2.1,
+      "palabras_clave": [],
+      "words": [
+        {
+          "text": "Antes",
+          "start": 36.09,
+          "end": 36.422
+        },
+        {
+          "text": "de",
+          "start": 36.422,
+          "end": 36.555
+        },
+        {
+          "text": "revelar",
+          "start": 36.555,
+          "end": 37.021
+        },
+        {
+          "text": "el",
+          "start": 37.021,
+          "end": 37.154
+        },
+        {
+          "text": "resultado,",
+          "start": 37.154,
+          "end": 37.818
+        },
+        {
+          "text": "elige",
+          "start": 37.818,
+          "end": 38.151
+        },
+        {
+          "text": "rápido:",
+          "start": 38.151,
+          "end": 38.616
+        },
+        {
+          "text": "cuando",
+          "start": 38.616,
+          "end": 39.015
+        },
+        {
+          "text": "el",
+          "start": 39.015,
+          "end": 39.148
+        },
+        {
+          "text": "participante",
+          "start": 39.148,
+          "end": 39.945
+        },
+        {
+          "text": "más",
+          "start": 39.945,
+          "end": 40.145
+        },
+        {
+          "text": "brillante",
+          "start": 40.145,
+          "end": 40.743
+        },
+        {
+          "text": "se",
+          "start": 40.743,
+          "end": 40.876
+        },
+        {
+          "text": "equivoca",
+          "start": 40.876,
+          "end": 41.408
+        },
+        {
+          "text": "de",
+          "start": 41.408,
+          "end": 41.541
+        },
+        {
+          "text": "forma",
+          "start": 41.541,
+          "end": 41.873
+        },
+        {
+          "text": "torpe…",
+          "start": 41.873,
+          "end": 42.272
+        },
+        {
+          "text": "¿A,",
+          "start": 42.272,
+          "end": 42.471
+        },
+        {
+          "text": "la",
+          "start": 42.471,
+          "end": 42.604
+        },
+        {
+          "text": "gente",
+          "start": 42.604,
+          "end": 42.936
+        },
+        {
+          "text": "lo",
+          "start": 42.936,
+          "end": 43.069
+        },
+        {
+          "text": "valora",
+          "start": 43.069,
+          "end": 43.468
+        },
+        {
+          "text": "peor,",
+          "start": 43.468,
+          "end": 43.801
+        },
+        {
+          "text": "o",
+          "start": 43.801,
+          "end": 43.934
+        },
+        {
+          "text": "B,",
+          "start": 43.934,
+          "end": 44.066
+        },
+        {
+          "text": "le",
+          "start": 44.066,
+          "end": 44.199
+        },
+        {
+          "text": "cae",
+          "start": 44.199,
+          "end": 44.399
+        },
+        {
+          "text": "mucho",
+          "start": 44.399,
+          "end": 44.731
+        },
+        {
+          "text": "mejor?",
+          "start": 44.731,
+          "end": 45.13
+        }
+      ]
+    },
+    {
+      "id": "e05",
+      "personaje": "narrador",
+      "acto": "s03",
+      "voz": "Charon",
+      "modelo": "gemini-3.8-flash-tts",
+      "locucion": "Fue la B. El genio que derramó el café se volvió más atractivo y cercano. Pero el promedio que derramó el café… cayó todavía más abajo.",
+      "start": 47.23,
+      "end": 54.75,
+      "duration": 7.52,
+      "pausa_despues": 0.3,
+      "palabras_clave": [],
+      "words": [
+        {
+          "text": "Fue",
+          "start": 47.23,
+          "end": 47.433
+        },
+        {
+          "text": "la",
+          "start": 47.433,
+          "end": 47.569
+        },
+        {
+          "text": "B.",
+          "start": 47.569,
+          "end": 47.704
+        },
+        {
+          "text": "El",
+          "start": 47.704,
+          "end": 47.84
+        },
+        {
+          "text": "genio",
+          "start": 47.84,
+          "end": 48.178
+        },
+        {
+          "text": "que",
+          "start": 48.178,
+          "end": 48.382
+        },
+        {
+          "text": "derramó",
+          "start": 48.382,
+          "end": 48.856
+        },
+        {
+          "text": "el",
+          "start": 48.856,
+          "end": 48.991
+        },
+        {
+          "text": "café",
+          "start": 48.991,
+          "end": 49.262
+        },
+        {
+          "text": "se",
+          "start": 49.262,
+          "end": 49.398
+        },
+        {
+          "text": "volvió",
+          "start": 49.398,
+          "end": 49.804
+        },
+        {
+          "text": "más",
+          "start": 49.804,
+          "end": 50.008
+        },
+        {
+          "text": "atractivo",
+          "start": 50.008,
+          "end": 50.617
+        },
+        {
+          "text": "y",
+          "start": 50.617,
+          "end": 50.753
+        },
+        {
+          "text": "cercano.",
+          "start": 50.753,
+          "end": 51.295
+        },
+        {
+          "text": "Pero",
+          "start": 51.295,
+          "end": 51.566
+        },
+        {
+          "text": "el",
+          "start": 51.566,
+          "end": 51.701
+        },
+        {
+          "text": "promedio",
+          "start": 51.701,
+          "end": 52.243
+        },
+        {
+          "text": "que",
+          "start": 52.243,
+          "end": 52.447
+        },
+        {
+          "text": "derramó",
+          "start": 52.447,
+          "end": 52.921
+        },
+        {
+          "text": "el",
+          "start": 52.921,
+          "end": 53.056
+        },
+        {
+          "text": "café…",
+          "start": 53.056,
+          "end": 53.395
+        },
+        {
+          "text": "cayó",
+          "start": 53.395,
+          "end": 53.666
+        },
+        {
+          "text": "todavía",
+          "start": 53.666,
+          "end": 54.14
+        },
+        {
+          "text": "más",
+          "start": 54.14,
+          "end": 54.344
+        },
+        {
+          "text": "abajo.",
+          "start": 54.344,
+          "end": 54.75
+        }
+      ]
+    },
+    {
+      "id": "e06",
+      "personaje": "narrador",
+      "acto": "s03",
+      "voz": "Charon",
+      "modelo": "gemini-3.8-flash-tts",
+      "locucion": "La perfección absoluta genera sospecha y distancia emocional. Cuando alguien competente admite un tropiezo pequeño sin dramatizarlo, su estatus se vuelve cálido y accesible.",
+      "start": 55.05,
+      "end": 64.35,
+      "duration": 9.3,
+      "pausa_despues": 0.3,
+      "palabras_clave": [],
+      "words": [
+        {
+          "text": "La",
+          "start": 55.05,
+          "end": 55.172
+        },
+        {
+          "text": "perfección",
+          "start": 55.172,
+          "end": 55.784
+        },
+        {
+          "text": "absoluta",
+          "start": 55.784,
+          "end": 56.274
+        },
+        {
+          "text": "genera",
+          "start": 56.274,
+          "end": 56.641
+        },
+        {
+          "text": "sospecha",
+          "start": 56.641,
+          "end": 57.13
+        },
+        {
+          "text": "y",
+          "start": 57.13,
+          "end": 57.253
+        },
+        {
+          "text": "distancia",
+          "start": 57.253,
+          "end": 57.803
+        },
+        {
+          "text": "emocional.",
+          "start": 57.803,
+          "end": 58.415
+        },
+        {
+          "text": "Cuando",
+          "start": 58.415,
+          "end": 58.782
+        },
+        {
+          "text": "alguien",
+          "start": 58.782,
+          "end": 59.211
+        },
+        {
+          "text": "competente",
+          "start": 59.211,
+          "end": 59.822
+        },
+        {
+          "text": "admite",
+          "start": 59.822,
+          "end": 60.189
+        },
+        {
+          "text": "un",
+          "start": 60.189,
+          "end": 60.312
+        },
+        {
+          "text": "tropiezo",
+          "start": 60.312,
+          "end": 60.801
+        },
+        {
+          "text": "pequeño",
+          "start": 60.801,
+          "end": 61.23
+        },
+        {
+          "text": "sin",
+          "start": 61.23,
+          "end": 61.413
+        },
+        {
+          "text": "dramatizarlo,",
+          "start": 61.413,
+          "end": 62.209
+        },
+        {
+          "text": "su",
+          "start": 62.209,
+          "end": 62.331
+        },
+        {
+          "text": "estatus",
+          "start": 62.331,
+          "end": 62.759
+        },
+        {
+          "text": "se",
+          "start": 62.759,
+          "end": 62.882
+        },
+        {
+          "text": "vuelve",
+          "start": 62.882,
+          "end": 63.249
+        },
+        {
+          "text": "cálido",
+          "start": 63.249,
+          "end": 63.616
+        },
+        {
+          "text": "y",
+          "start": 63.616,
+          "end": 63.738
+        },
+        {
+          "text": "accesible.",
+          "start": 63.738,
+          "end": 64.35
+        }
+      ]
+    },
+    {
+      "id": "e07",
+      "personaje": "diego",
+      "acto": "s04",
+      "voz": "Algenib",
+      "modelo": "gemini-3.8-flash-tts",
+      "locucion": "No, yo jamás me equivoco. Siempre tengo todo calculado al milímetro y nunca me pongo nervioso.",
+      "start": 64.65,
+      "end": 71.87,
+      "duration": 7.22,
+      "pausa_despues": 0.26,
+      "palabras_clave": [],
+      "words": [
+        {
+          "text": "No,",
+          "start": 64.65,
+          "end": 64.921
+        },
+        {
+          "text": "yo",
+          "start": 64.921,
+          "end": 65.101
+        },
+        {
+          "text": "jamás",
+          "start": 65.101,
+          "end": 65.553
+        },
+        {
+          "text": "me",
+          "start": 65.553,
+          "end": 65.733
+        },
+        {
+          "text": "equivoco.",
+          "start": 65.733,
+          "end": 66.545
+        },
+        {
+          "text": "Siempre",
+          "start": 66.545,
+          "end": 67.177
+        },
+        {
+          "text": "tengo",
+          "start": 67.177,
+          "end": 67.628
+        },
+        {
+          "text": "todo",
+          "start": 67.628,
+          "end": 67.989
+        },
+        {
+          "text": "calculado",
+          "start": 67.989,
+          "end": 68.802
+        },
+        {
+          "text": "al",
+          "start": 68.802,
+          "end": 68.982
+        },
+        {
+          "text": "milímetro",
+          "start": 68.982,
+          "end": 69.794
+        },
+        {
+          "text": "y",
+          "start": 69.794,
+          "end": 69.975
+        },
+        {
+          "text": "nunca",
+          "start": 69.975,
+          "end": 70.426
+        },
+        {
+          "text": "me",
+          "start": 70.426,
+          "end": 70.607
+        },
+        {
+          "text": "pongo",
+          "start": 70.607,
+          "end": 71.058
+        },
+        {
+          "text": "nervioso.",
+          "start": 71.058,
+          "end": 71.87
+        }
+      ]
+    },
+    {
+      "id": "e08",
+      "personaje": "mateo",
+      "acto": "s04",
+      "voz": "Achird",
+      "modelo": "gemini-3.8-flash-tts",
+      "locucion": "Te soy honesto: se me olvidó el nombre del restaurante y terminé caminando dos calles de más.",
+      "start": 72.13,
+      "end": 76.73,
+      "duration": 4.6,
+      "pausa_despues": 0.26,
+      "palabras_clave": [],
+      "words": [
+        {
+          "text": "Te",
+          "start": 72.13,
+          "end": 72.248
+        },
+        {
+          "text": "soy",
+          "start": 72.248,
+          "end": 72.425
+        },
+        {
+          "text": "honesto:",
+          "start": 72.425,
+          "end": 72.897
+        },
+        {
+          "text": "se",
+          "start": 72.897,
+          "end": 73.015
+        },
+        {
+          "text": "me",
+          "start": 73.015,
+          "end": 73.133
+        },
+        {
+          "text": "olvidó",
+          "start": 73.133,
+          "end": 73.486
+        },
+        {
+          "text": "el",
+          "start": 73.486,
+          "end": 73.604
+        },
+        {
+          "text": "nombre",
+          "start": 73.604,
+          "end": 73.958
+        },
+        {
+          "text": "del",
+          "start": 73.958,
+          "end": 74.135
+        },
+        {
+          "text": "restaurante",
+          "start": 74.135,
+          "end": 74.784
+        },
+        {
+          "text": "y",
+          "start": 74.784,
+          "end": 74.902
+        },
+        {
+          "text": "terminé",
+          "start": 74.902,
+          "end": 75.315
+        },
+        {
+          "text": "caminando",
+          "start": 75.315,
+          "end": 75.845
+        },
+        {
+          "text": "dos",
+          "start": 75.845,
+          "end": 76.022
+        },
+        {
+          "text": "calles",
+          "start": 76.022,
+          "end": 76.376
+        },
+        {
+          "text": "de",
+          "start": 76.376,
+          "end": 76.494
+        },
+        {
+          "text": "más.",
+          "start": 76.494,
+          "end": 76.73
+        }
+      ]
+    },
+    {
+      "id": "e09",
+      "personaje": "sofia",
+      "acto": "s05",
+      "voz": "Sulafat",
+      "modelo": "gemini-3.8-flash-tts",
+      "locucion": "Al reírse de sí mismo sin pedir perdón por existir, me relajé en dos segundos.",
+      "start": 76.99,
+      "end": 82.25,
+      "duration": 5.26,
+      "pausa_despues": 0.26,
+      "palabras_clave": [],
+      "words": [
+        {
+          "text": "Al",
+          "start": 76.99,
+          "end": 77.154
+        },
+        {
+          "text": "reírse",
+          "start": 77.154,
+          "end": 77.648
+        },
+        {
+          "text": "de",
+          "start": 77.648,
+          "end": 77.812
+        },
+        {
+          "text": "sí",
+          "start": 77.812,
+          "end": 77.976
+        },
+        {
+          "text": "mismo",
+          "start": 77.976,
+          "end": 78.387
+        },
+        {
+          "text": "sin",
+          "start": 78.387,
+          "end": 78.634
+        },
+        {
+          "text": "pedir",
+          "start": 78.634,
+          "end": 79.045
+        },
+        {
+          "text": "perdón",
+          "start": 79.045,
+          "end": 79.538
+        },
+        {
+          "text": "por",
+          "start": 79.538,
+          "end": 79.784
+        },
+        {
+          "text": "existir,",
+          "start": 79.784,
+          "end": 80.442
+        },
+        {
+          "text": "me",
+          "start": 80.442,
+          "end": 80.606
+        },
+        {
+          "text": "relajé",
+          "start": 80.606,
+          "end": 81.099
+        },
+        {
+          "text": "en",
+          "start": 81.099,
+          "end": 81.264
+        },
+        {
+          "text": "dos",
+          "start": 81.264,
+          "end": 81.51
+        },
+        {
+          "text": "segundos.",
+          "start": 81.51,
+          "end": 82.25
+        }
+      ]
+    },
+    {
+      "id": "e10",
+      "personaje": "narrador",
+      "acto": "s06",
+      "voz": "Charon",
+      "modelo": "gemini-3.8-flash-tts",
+      "locucion": "No finjas perfección de estatua. Construye competencia real… y cuando llegue el tropiezo pequeño, ríete de él con calma.",
+      "start": 82.51,
+      "end": 89.62,
+      "duration": 7.11,
+      "pausa_despues": 0.6,
+      "palabras_clave": [],
+      "words": [
+        {
+          "text": "No",
+          "start": 82.51,
+          "end": 82.648
+        },
+        {
+          "text": "finjas",
+          "start": 82.648,
+          "end": 83.062
+        },
+        {
+          "text": "perfección",
+          "start": 83.062,
+          "end": 83.753
+        },
+        {
+          "text": "de",
+          "start": 83.753,
+          "end": 83.891
+        },
+        {
+          "text": "estatua.",
+          "start": 83.891,
+          "end": 84.443
+        },
+        {
+          "text": "Construye",
+          "start": 84.443,
+          "end": 85.064
+        },
+        {
+          "text": "competencia",
+          "start": 85.064,
+          "end": 85.823
+        },
+        {
+          "text": "real…",
+          "start": 85.823,
+          "end": 86.169
+        },
+        {
+          "text": "y",
+          "start": 86.169,
+          "end": 86.307
+        },
+        {
+          "text": "cuando",
+          "start": 86.307,
+          "end": 86.721
+        },
+        {
+          "text": "llegue",
+          "start": 86.721,
+          "end": 87.135
+        },
+        {
+          "text": "el",
+          "start": 87.135,
+          "end": 87.273
+        },
+        {
+          "text": "tropiezo",
+          "start": 87.273,
+          "end": 87.825
+        },
+        {
+          "text": "pequeño,",
+          "start": 87.825,
+          "end": 88.377
+        },
+        {
+          "text": "ríete",
+          "start": 88.377,
+          "end": 88.723
+        },
+        {
+          "text": "de",
+          "start": 88.723,
+          "end": 88.861
+        },
+        {
+          "text": "él",
+          "start": 88.861,
+          "end": 88.999
+        },
+        {
+          "text": "con",
+          "start": 88.999,
+          "end": 89.206
+        },
+        {
+          "text": "calma.",
+          "start": 89.206,
+          "end": 89.62
+        }
+      ]
+    }
+  ],
+  "interactive_pause_added": true
+}

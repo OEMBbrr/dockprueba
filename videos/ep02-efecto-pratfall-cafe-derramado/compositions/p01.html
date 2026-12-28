@@ -1,0 +1,23 @@
+<template><style>
+      #root{position:absolute;inset:0;overflow:hidden;background:radial-gradient(circle at 50% 30%,#2c2159,#0d1024 72%,#060711 100%);font-family:"Outfit",sans-serif;color:#f8fafc;}
+      #air{position:absolute;left:50%;top:185px;transform:translateX(-50%);padding:10px 28px;border:3px solid #f472b6;background:#3a122e;border-radius:14px;font-size:24px;font-weight:900;letter-spacing:0.14em;color:#fbcfe8;}
+      #ttl{position:absolute;left:48px;right:48px;top:270px;text-align:center;font-size:48px;font-weight:900;line-height:1.06;}
+      #ttl em{font-family:"Playfair Display",serif;font-style:italic;color:#fbbf24;}
+      #pod{position:absolute;left:80px;right:80px;top:495px;display:flex;justify-content:space-around;align-items:flex-end;height:210px;}
+      .pd{width:185px;border-radius:18px 18px 6px 6px;display:flex;flex-direction:column;align-items:center;padding:18px 12px;font-family:"JetBrains Mono",monospace;font-size:48px;font-weight:900;}
+    </style><div id="root" data-composition-id="p01" data-width="720" data-height="1280">
+      <svg viewBox="0 0 720 200" width="720" height="200" style="position:absolute;top:0;left:0;" data-layout-ignore><circle cx="86" cy="130" r="10" fill="#fef3c7" class="blb"/><circle cx="154" cy="130" r="10" fill="#fef3c7" class="blb"/><circle cx="222" cy="130" r="10" fill="#fef3c7" class="blb"/><circle cx="290" cy="130" r="10" fill="#fef3c7" class="blb"/><circle cx="358" cy="130" r="10" fill="#fef3c7" class="blb"/><circle cx="426" cy="130" r="10" fill="#fef3c7" class="blb"/><circle cx="494" cy="130" r="10" fill="#fef3c7" class="blb"/><circle cx="562" cy="130" r="10" fill="#fef3c7" class="blb"/><circle cx="630" cy="130" r="10" fill="#fef3c7" class="blb"/></svg>
+      <div id="air" data-layout-ignore>EN VIVO · 1966</div>
+      <div id="ttl" data-layout-ignore>Derramar el <em>café</em> te vuelve magnético</div>
+      <div id="pod" data-layout-ignore>
+        <div id="pd1" class="pd" style="height:175px;background:#1e3a5f;border:3px solid #60a5fa;color:#bae6fd;">92%</div>
+        <div id="pd2" class="pd" style="height:115px;background:#292536;border:3px solid #94a3b8;color:#cbd5e1;">30%</div>
+      </div>
+    </div><script>
+      const tl=gsap.timeline({paused:true});
+      tl.fromTo("#ttl",{opacity:0,y:24},{opacity:1,y:0,duration:0.7,ease:"expo.out"},0.2);
+      tl.fromTo("#pd1",{scaleY:0,transformOrigin:"bottom center"},{scaleY:1,duration:0.75,ease:"back.out(1.4)"},0.9);
+      tl.fromTo("#pd2",{scaleY:0,transformOrigin:"bottom center"},{scaleY:1,duration:0.75,ease:"back.out(1.4)"},1.4);
+      tl.fromTo("#air",{scale:0.7,opacity:0},{scale:1,opacity:1,duration:0.45,ease:"back.out(1.7)"},0.1);
+      window.__timelines["p01"]=tl;tl.seek(0);
+    </script></template>

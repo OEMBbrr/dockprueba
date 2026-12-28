@@ -1,0 +1,19 @@
+<template><style>
+      #root{position:absolute;inset:0;overflow:hidden;background:radial-gradient(circle at 50% 38%,#2b211a,#0d0a08 78%);font-family:"Outfit",sans-serif;color:#f8fafc;}
+      #rl{position:absolute;left:50%;top:170px;margin-left:-115px;}
+      #ln{position:absolute;left:52px;right:52px;top:450px;text-align:center;font-size:44px;font-weight:900;line-height:1.12;}
+      #ln em{font-family:"Playfair Display",serif;font-style:italic;color:#fbbf24;}
+    </style><div id="root" data-composition-id="p10" data-width="720" data-height="1280">
+      <svg id="rl" viewBox="0 0 230 230" width="230" height="230" data-layout-ignore>
+        <circle cx="115" cy="115" r="98" fill="#1e1b18" stroke="#fbbf24" stroke-width="8"/>
+        <line x1="30" y1="115" x2="200" y2="115" stroke="#94a3b8" stroke-width="10"/>
+        <line x1="115" y1="30" x2="115" y2="200" stroke="#94a3b8" stroke-width="10"/>
+        <circle cx="115" cy="115" r="24" fill="#f472b6"/>
+      </svg>
+      <div id="ln" data-layout-ignore>Sólido por dentro.<br/><em>Humano</em> al fallar.</div>
+    </div><script>
+      const tl=gsap.timeline({paused:true});
+      tl.to("#rl",{rotation:-360,duration:7.71,ease:"power2.out",transformOrigin:"50% 50%"},0);
+      tl.fromTo("#ln",{opacity:0,y:24},{opacity:1,y:0,duration:0.8,ease:"expo.out"},0.7);
+      window.__timelines["p10"]=tl;tl.seek(0);
+    </script></template>

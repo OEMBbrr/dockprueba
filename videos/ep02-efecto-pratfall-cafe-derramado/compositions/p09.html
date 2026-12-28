@@ -1,0 +1,22 @@
+<template><style>
+      #root{position:absolute;inset:0;overflow:hidden;background:radial-gradient(circle at 50% 45%,#3c2128,#140c14 78%);}
+      #cam{position:absolute;inset:0;transform-origin:50% 56%;}
+      #hrt{position:absolute;left:50%;top:185px;margin-left:-54px;z-index:8;}
+    </style><div id="root" data-composition-id="p09" data-width="720" data-height="1280">
+      <div id="cam"><svg id="s9" viewBox="0 0 720 1280" width="720" height="1280"><circle cx="90" cy="180" r="28" fill="#fbbf24" opacity="0.22"/><circle cx="207" cy="273" r="46" fill="#f472b6" opacity="0.22"/><circle cx="324" cy="366" r="64" fill="#fbbf24" opacity="0.22"/><circle cx="441" cy="459" r="82" fill="#f472b6" opacity="0.22"/><circle cx="558" cy="552" r="28" fill="#fbbf24" opacity="0.22"/><circle cx="95" cy="645" r="46" fill="#f472b6" opacity="0.22"/><circle cx="212" cy="218" r="64" fill="#fbbf24" opacity="0.22"/><circle cx="329" cy="311" r="82" fill="#f472b6" opacity="0.22"/><circle cx="446" cy="404" r="28" fill="#fbbf24" opacity="0.22"/></svg></div>
+      <div id="hrt" data-layout-ignore><img src="assets/stickers/heart.png" width="108" height="108" alt="" style="display:block;width:108px;height:108px;object-fit:contain;filter:drop-shadow(0 12px 24px rgba(0,0,0,0.46));"/></div>
+    </div><script>
+      const R=window.Rig;
+      document.getElementById("s9").innerHTML+=R.svgCharacter("sof9","sofia",{x:360,y:760,facing:-1,scale:1.38});
+      const tl=gsap.timeline({paused:true});
+      R.setMood(tl,"sof9",0.05,"laughing");
+      R.addBreath(tl,"sof9",0,5.52,2.8,0.016);
+      R.addBlinks(tl,"sof9",[1.4,3.8]);
+      // e09 Sofía habla (Whisper exacto, offset 75.190s)
+      R.addLipSync(tl,"sof9",[
+        {"text":"Al","start":75.19,"end":75.28},{"text":"reírse","start":75.28,"end":75.76},{"text":"de","start":75.76,"end":75.92},{"text":"sí","start":75.92,"end":76.08},{"text":"mismo","start":76.08,"end":76.56},{"text":"sin","start":76.56,"end":76.76},{"text":"pedir","start":76.76,"end":77.13},{"text":"perdón","start":77.13,"end":77.52},{"text":"por","start":77.52,"end":77.88},{"text":"existir,","start":77.88,"end":78.72},{"text":"me","start":78.72,"end":78.88},{"text":"relajé","start":78.88,"end":79.36},{"text":"en","start":79.36,"end":79.52},{"text":"dos","start":79.52,"end":79.76},{"text":"segundos.","start":79.76,"end":80.55}
+      ],75.190,"smile");
+      tl.fromTo("#cam",{scale:1.0},{scale:1.08,duration:5.5,ease:"sine.inOut"},0);
+      tl.fromTo("#hrt",{scale:0.4,opacity:0},{scale:1.08,opacity:1,duration:0.65,ease:"back.out(1.7)"},0.8);
+      window.__timelines["p09"]=tl;tl.seek(0);
+    </script></template>
