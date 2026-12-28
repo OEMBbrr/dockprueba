@@ -1,0 +1,46 @@
+<template><style>
+      #root{position:absolute;inset:0;overflow:hidden;background:#0e0b14;font-family:"Outfit",sans-serif;color:#fef3c7;}
+      #tkt{position:absolute;left:50%;top:76px;transform:translateX(-50%);display:flex;align-items:center;gap:10px;padding:11px 26px;border-radius:16px;background:rgba(69,26,3,0.94);border:2.5px solid #fbbf24;font-family:"JetBrains Mono",monospace;font-size:21px;font-weight:900;color:#fef3c7;white-space:nowrap;z-index:9;box-shadow:0 14px 28px rgba(0,0,0,0.5);}
+      #vig{position:absolute;inset:0;box-shadow:inset 0 0 140px rgba(0,0,0,0.62);pointer-events:none;z-index:9;}
+    </style><div id="root" data-composition-id="z08" data-width="720" data-height="1280">
+      <!-- Fachada nocturna azul índigo con puerta arqueada de madera, luz cálida interior y acera real -->
+      <svg viewBox="0 0 720 1280" width="720" height="1280" style="position:absolute;inset:0;z-index:1;" data-layout-ignore>
+        <defs>
+          <radialGradient id="z8-dg" cx="50%" cy="46%" r="58%"><stop offset="0%" stop-color="#fef3c7"/><stop offset="45%" stop-color="#f59e0b"/><stop offset="100%" stop-color="#92400e"/></radialGradient>
+        </defs>
+        <rect width="720" height="935" fill="#131626"/>
+        <!-- Textura sutil de ladrillo / piedra -->
+        <g stroke="rgba(255,255,255,0.045)" stroke-width="2">
+          <line x1="0" y1="220" x2="720" y2="220"/><line x1="0" y1="360" x2="720" y2="360"/><line x1="0" y1="500" x2="720" y2="500"/><line x1="0" y1="640" x2="720" y2="640"/><line x1="0" y1="780" x2="720" y2="780"/>
+        </g>
+        <!-- Estrellas nocturnas en esquinas -->
+        <circle cx="92" cy="140" r="3" fill="#fde68a" opacity="0.65"/><circle cx="152" cy="210" r="2.5" fill="#fff" opacity="0.5"/><circle cx="628" cy="158" r="3" fill="#fde68a" opacity="0.6"/>
+        <!-- Marco de piedra y puerta arqueada iluminada desde dentro -->
+        <path d="M196,935 L196,320 Q360,128 524,320 L524,935 Z" fill="#3a2315" stroke="#6b4426" stroke-width="10"/>
+        <path d="M222,935 L222,334 Q360,174 498,334 L498,935 Z" fill="url(#z8-dg)"/>
+        <!-- Hoja de puerta entreabierta a la derecha -->
+        <path d="M468,312 L500,322 L500,935 L468,935 Z" fill="#2d1a0f" stroke="#785130" stroke-width="2"/>
+        <!-- Farol lateral cálido -->
+        <rect x="132" y="346" width="28" height="44" rx="5" fill="#fef3c7" stroke="#785130" stroke-width="4"/>
+        <circle cx="146" cy="368" r="46" fill="rgba(251,191,36,0.22)"/>
+        <!-- Umbral y haz de luz derramado en la acera (y=935) -->
+        <rect x="0" y="935" width="720" height="345" fill="#0d0f18"/>
+        <polygon points="222,935 498,935 618,1280 102,1280" fill="rgba(251,191,36,0.22)"/>
+        <line x1="0" y1="935" x2="720" y2="935" stroke="#5c3a21" stroke-width="4"/>
+        <ellipse cx="360" cy="940" rx="92" ry="15" fill="rgba(69,26,3,0.45)"/>
+      </svg>
+      <div id="tkt" data-layout-ignore><img src="assets/stickers/calendar.png" width="38" height="38" alt=""/><span>PT. 2 · JUE 6 PM</span></div>
+      <svg id="z8s" viewBox="0 0 720 1280" width="720" height="1280" style="position:absolute;inset:0;z-index:5;"></svg>
+      <div id="vig" data-layout-ignore></div>
+    </div><script>
+      const R=window.Rig;
+      document.getElementById("z8s").innerHTML=R.svgCharacter("z8m","mateo",{x:360,y:835,facing:1,scale:1.12});
+      const tl=gsap.timeline({paused:true});
+      R.setMood(tl,"z8m",0.05,"laughing");
+      R.addBreath(tl,"z8m",0,5.8,3.0,0.016);
+      R.addBlinks(tl,"z8m",[1.4,4.0]);
+      R.addLipSync(tl,"z8m",[{"text": "Me", "start": 68.4, "end": 68.51}, {"text": "encantó", "start": 68.51, "end": 69.66}, {"text": "esto.", "start": 69.66, "end": 70.11}, {"text": "Te", "start": 70.11, "end": 70.25}, {"text": "debo", "start": 70.25, "end": 70.507}, {"text": "el", "start": 70.507, "end": 70.763}, {"text": "final", "start": 70.763, "end": 71.02}, {"text": "de", "start": 71.02, "end": 71.15}, {"text": "esa", "start": 71.15, "end": 71.51}, {"text": "historia", "start": 71.51, "end": 71.93}, {"text": "el", "start": 71.93, "end": 72.11}, {"text": "jueves", "start": 72.11, "end": 72.48}, {"text": "a", "start": 72.48, "end": 72.56}, {"text": "las", "start": 72.56, "end": 72.77}, {"text": "seis.", "start": 72.77, "end": 73.07}],68.400,"smile");
+      tl.fromTo("#tkt",{scale:0.6,opacity:0},{scale:1,opacity:1,duration:0.45,ease:"back.out(1.6)"},0.5);
+      tl.to("#z8m-arm-front",{rotation:-28,duration:0.45,ease:"back.out(1.4)",svgOrigin:"-14 -130"},1.0);
+      window.__timelines["z08"]=tl;tl.seek(0);
+    </script></template>

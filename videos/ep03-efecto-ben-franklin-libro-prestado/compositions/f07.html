@@ -1,0 +1,71 @@
+<template><style>
+      #root{position:absolute;inset:0;overflow:hidden;background:#0e1522;font-family:"Outfit",sans-serif;color:#f8fafc;}
+      #tag{position:absolute;left:50%;top:88px;transform:translateX(-50%);padding:10px 24px;border-radius:999px;background:rgba(127,29,29,0.92);border:2.5px solid #f87171;font-size:22px;font-weight:900;color:#fecaca;white-space:nowrap;z-index:9;}
+      .stck{position:absolute;right:126px;opacity:0;z-index:8;filter:drop-shadow(0 10px 18px rgba(0,0,0,0.45));}
+      .rcp{position:absolute;right:108px;width:128px;height:18px;border-radius:3px;background:#e2e8f0;border:2px solid #94a3b8;opacity:0;z-index:7;}
+      #vig{position:absolute;inset:0;box-shadow:inset 0 0 130px rgba(0,0,0,0.68);pointer-events:none;z-index:9;}
+    </style><div id="root" data-composition-id="f07" data-width="720" data-height="1280">
+      <div id="tag" data-layout-ignore>YO PAGO · YO ELIJO · YO TODO</div>
+      <!-- Restaurante elegante azul pizarra con cortinas, apliques cálidos y mesa lateral llena de cuentas -->
+      <svg viewBox="0 0 720 1280" width="720" height="1280" style="position:absolute;inset:0;z-index:2;" data-layout-ignore>
+        <defs>
+          <radialGradient id="f7-sp" cx="50%" cy="22%" r="45%"><stop offset="0%" stop-color="#fde68a" stop-opacity="0.22"/><stop offset="100%" stop-color="#fde68a" stop-opacity="0"/></radialGradient>
+        </defs>
+        <rect width="720" height="908" fill="#131c2b"/>
+        <rect width="720" height="908" fill="url(#f7-sp)"/>
+        <!-- Cortinajes y arcos del salón -->
+        <rect x="0" y="0" width="88" height="908" fill="#1f1622"/>
+        <rect x="28" y="0" width="16" height="908" fill="#2c1d30"/>
+        <rect x="632" y="0" width="88" height="908" fill="#1f1622"/>
+        <rect x="660" y="0" width="16" height="908" fill="#2c1d30"/>
+        <path d="M160,640 L160,260 Q360,150 560,260 L560,640 Z" fill="#0f172a" stroke="#2c3a4f" stroke-width="6"/>
+        <!-- Lámpara colgante y apliques cálidos -->
+        <line x1="360" y1="0" x2="360" y2="178" stroke="#94a3b8" stroke-width="4"/>
+        <path d="M312,204 Q360,170 408,204 Z" fill="#334155" stroke="#cbd5e1" stroke-width="3"/>
+        <ellipse cx="360" cy="208" rx="18" ry="6" fill="#fef3c7"/>
+        <circle cx="132" cy="360" r="24" fill="rgba(251,191,36,0.22)"/><circle cx="132" cy="360" r="8" fill="#fde68a"/>
+        <circle cx="588" cy="360" r="24" fill="rgba(251,191,36,0.22)"/><circle cx="588" cy="360" r="8" fill="#fde68a"/>
+        <!-- Zócalo y piso real donde apoyan los pies de Diego (y=908) -->
+        <rect x="0" y="750" width="720" height="158" fill="#1a2436"/>
+        <rect x="0" y="746" width="720" height="8" fill="#3b4d68"/>
+        <rect x="0" y="908" width="720" height="372" fill="#0d121d"/>
+        <line x1="0" y1="908" x2="720" y2="908" stroke="#475569" stroke-width="4"/>
+        <ellipse cx="268" cy="912" rx="88" ry="15" fill="rgba(0,0,0,0.6)"/>
+        <!-- Mesa lateral elegante a la derecha con mantel, copa y pedestal -->
+        <rect x="528" y="642" width="16" height="266" fill="#475569"/>
+        <ellipse cx="536" cy="908" rx="56" ry="12" fill="#334155"/>
+        <rect x="444" y="618" width="184" height="26" rx="8" fill="#f1f5f9" stroke="#94a3b8" stroke-width="3"/>
+        <path d="M448,644 L624,644 L616,694 Q536,708 456,694 Z" fill="#334155" stroke="#64748b" stroke-width="2"/>
+        <!-- Copa y tarjetero -->
+        <path d="M582,566 L608,566 L602,592 L588,592 Z" fill="rgba(226,232,240,0.45)" stroke="#cbd5e1" stroke-width="2"/>
+        <line x1="595" y1="592" x2="595" y2="618" stroke="#cbd5e1" stroke-width="3"/><line x1="583" y1="618" x2="607" y2="618" stroke="#cbd5e1" stroke-width="3"/>
+      </svg>
+      <svg id="f7s" viewBox="0 0 720 1280" width="720" height="1280" style="position:absolute;inset:0;z-index:4;"></svg>
+      <!-- Pila creciente de recibos sobre la mesa lateral derecha (por encima de la mesa, nunca cruzando piernas ni subtítulo) -->
+      <div id="rc1" class="rcp" style="top:598px;" data-layout-ignore></div>
+      <div id="rc2" class="rcp" style="top:578px;" data-layout-ignore></div>
+      <div id="rc3" class="rcp" style="top:558px;background:#fef3c7;border-color:#d97706;" data-layout-ignore></div>
+      <img id="st1" class="stck" src="assets/stickers/briefcase.png" width="68" height="68" alt="" style="top:482px;"/>
+      <img id="st2" class="stck" src="assets/stickers/memo.png" width="68" height="68" alt="" style="top:396px;"/>
+      <img id="st3" class="stck" src="assets/stickers/trophy.png" width="68" height="68" alt="" style="top:310px;"/>
+      <div id="vig" data-layout-ignore></div>
+    </div><script>
+      const R=window.Rig;
+      document.getElementById("f7s").innerHTML=`<g style="filter:saturate(0.18) brightness(0.95);">`+
+        R.svgCharacter("f7d","diego",{x:268,y:810,facing:1,scale:1.12})+`</g>`;
+      const tl=gsap.timeline({paused:true});
+      R.setMood(tl,"f7d",0.05,"cocky");
+      R.addBreath(tl,"f7d",0,7.0,1.7,0.02);
+      R.addBlinks(tl,"f7d",[1.3,3.8,5.8]);
+      R.addLipSync(tl,"f7d",[{"text": "No", "start": 52.68, "end": 52.79}, {"text": "te", "start": 52.79, "end": 52.9}, {"text": "preocupes,", "start": 52.9, "end": 53.67}, {"text": "yo", "start": 53.67, "end": 53.88}, {"text": "hago", "start": 53.88, "end": 54.11}, {"text": "todo,", "start": 54.11, "end": 54.68}, {"text": "yo", "start": 54.68, "end": 54.86}, {"text": "pago", "start": 54.86, "end": 55.2}, {"text": "todo,", "start": 55.2, "end": 55.92}, {"text": "yo", "start": 55.92, "end": 56.06}, {"text": "elijo", "start": 56.06, "end": 57.06}, {"text": "todo,", "start": 57.06, "end": 57.6}, {"text": "tú", "start": 57.6, "end": 57.75}, {"text": "no", "start": 57.75, "end": 57.89}, {"text": "muevas", "start": 57.89, "end": 58.3}, {"text": "ni", "start": 58.3, "end": 58.44}, {"text": "un", "start": 58.44, "end": 58.64}, {"text": "dedo.", "start": 58.64, "end": 58.84}],52.360,"neutral");
+      [["#rc1",0.5],["#rc2",1.7],["#rc3",2.9]].forEach(([s,t])=>{
+        tl.fromTo(s,{y:-36,opacity:0},{y:0,opacity:1,duration:0.35,ease:"bounce.out",immediateRender:false},t);
+      });
+      [["#st1",0.8],["#st2",2.2],["#st3",3.6]].forEach(([s,t])=>{
+        tl.fromTo(s,{y:-70,opacity:0,rotation:-14},{y:0,opacity:1,rotation:6,duration:0.42,ease:"bounce.out",immediateRender:false},t);
+      });
+      tl.to("#f7d-arm-front",{rotation:-34,duration:0.4,ease:"power2.inOut",svgOrigin:"-14 -130"},0.8);
+      tl.to("#f7d-arm-front",{rotation:-8,duration:0.4,ease:"power2.inOut",svgOrigin:"-14 -130"},2.6);
+      tl.to("#f7d-arm-front",{rotation:-36,duration:0.4,ease:"power2.inOut",svgOrigin:"-14 -130"},4.2);
+      window.__timelines["f07"]=tl;tl.seek(0);
+    </script></template>

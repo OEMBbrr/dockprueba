@@ -1,0 +1,1354 @@
+{
+  "titulo": "El laboratorio de las 36 preguntas",
+  "formato": "9:16",
+  "fps": 24,
+  "estimado_sin_audio": true,
+  "total_duration": 95.753,
+  "escenas": [
+    {
+      "id": "e01",
+      "personaje": "narrador",
+      "acto": "s01",
+      "locucion": "¿Se puede acelerar la conexión entre dos desconocidos dentro de un laboratorio en menos de una hora? En 1997, el psicólogo Arthur Aron y su equipo diseñaron tres niveles de preguntas para comprobarlo.",
+      "start": 0.0,
+      "end": 12.453,
+      "duration": 12.453,
+      "pausa_despues": 0.3,
+      "words": [
+        {
+          "text": "¿Se",
+          "start": 0.0,
+          "end": 0.377
+        },
+        {
+          "text": "puede",
+          "start": 0.377,
+          "end": 0.755
+        },
+        {
+          "text": "acelerar",
+          "start": 0.755,
+          "end": 1.132
+        },
+        {
+          "text": "la",
+          "start": 1.132,
+          "end": 1.509
+        },
+        {
+          "text": "conexión",
+          "start": 1.509,
+          "end": 1.887
+        },
+        {
+          "text": "entre",
+          "start": 1.887,
+          "end": 2.264
+        },
+        {
+          "text": "dos",
+          "start": 2.264,
+          "end": 2.642
+        },
+        {
+          "text": "desconocidos",
+          "start": 2.642,
+          "end": 3.019
+        },
+        {
+          "text": "dentro",
+          "start": 3.019,
+          "end": 3.396
+        },
+        {
+          "text": "de",
+          "start": 3.396,
+          "end": 3.774
+        },
+        {
+          "text": "un",
+          "start": 3.774,
+          "end": 4.151
+        },
+        {
+          "text": "laboratorio",
+          "start": 4.151,
+          "end": 4.528
+        },
+        {
+          "text": "en",
+          "start": 4.528,
+          "end": 4.906
+        },
+        {
+          "text": "menos",
+          "start": 4.906,
+          "end": 5.283
+        },
+        {
+          "text": "de",
+          "start": 5.283,
+          "end": 5.66
+        },
+        {
+          "text": "una",
+          "start": 5.66,
+          "end": 6.038
+        },
+        {
+          "text": "hora?",
+          "start": 6.038,
+          "end": 6.415
+        },
+        {
+          "text": "En",
+          "start": 6.415,
+          "end": 6.793
+        },
+        {
+          "text": "1997,",
+          "start": 6.793,
+          "end": 7.17
+        },
+        {
+          "text": "el",
+          "start": 7.17,
+          "end": 7.547
+        },
+        {
+          "text": "psicólogo",
+          "start": 7.547,
+          "end": 7.925
+        },
+        {
+          "text": "Arthur",
+          "start": 7.925,
+          "end": 8.302
+        },
+        {
+          "text": "Aron",
+          "start": 8.302,
+          "end": 8.679
+        },
+        {
+          "text": "y",
+          "start": 8.679,
+          "end": 9.057
+        },
+        {
+          "text": "su",
+          "start": 9.057,
+          "end": 9.434
+        },
+        {
+          "text": "equipo",
+          "start": 9.434,
+          "end": 9.811
+        },
+        {
+          "text": "diseñaron",
+          "start": 9.811,
+          "end": 10.189
+        },
+        {
+          "text": "tres",
+          "start": 10.189,
+          "end": 10.566
+        },
+        {
+          "text": "niveles",
+          "start": 10.566,
+          "end": 10.944
+        },
+        {
+          "text": "de",
+          "start": 10.944,
+          "end": 11.321
+        },
+        {
+          "text": "preguntas",
+          "start": 11.321,
+          "end": 11.698
+        },
+        {
+          "text": "para",
+          "start": 11.698,
+          "end": 12.076
+        },
+        {
+          "text": "comprobarlo.",
+          "start": 12.076,
+          "end": 12.453
+        }
+      ]
+    },
+    {
+      "id": "e02",
+      "personaje": "narrador",
+      "acto": "s01",
+      "locucion": "Nada de frases de seducción ni trucos de película. Solo dos personas sentadas, un sobre tras otro… y una regla de oro: responder ambos al mismo nivel de honestidad.",
+      "start": 12.753,
+      "end": 23.696,
+      "duration": 10.943,
+      "pausa_despues": 0.3,
+      "words": [
+        {
+          "text": "Nada",
+          "start": 12.753,
+          "end": 13.13
+        },
+        {
+          "text": "de",
+          "start": 13.13,
+          "end": 13.508
+        },
+        {
+          "text": "frases",
+          "start": 13.508,
+          "end": 13.885
+        },
+        {
+          "text": "de",
+          "start": 13.885,
+          "end": 14.262
+        },
+        {
+          "text": "seducción",
+          "start": 14.262,
+          "end": 14.64
+        },
+        {
+          "text": "ni",
+          "start": 14.64,
+          "end": 15.017
+        },
+        {
+          "text": "trucos",
+          "start": 15.017,
+          "end": 15.394
+        },
+        {
+          "text": "de",
+          "start": 15.394,
+          "end": 15.772
+        },
+        {
+          "text": "película.",
+          "start": 15.772,
+          "end": 16.149
+        },
+        {
+          "text": "Solo",
+          "start": 16.149,
+          "end": 16.526
+        },
+        {
+          "text": "dos",
+          "start": 16.526,
+          "end": 16.904
+        },
+        {
+          "text": "personas",
+          "start": 16.904,
+          "end": 17.281
+        },
+        {
+          "text": "sentadas,",
+          "start": 17.281,
+          "end": 17.658
+        },
+        {
+          "text": "un",
+          "start": 17.658,
+          "end": 18.036
+        },
+        {
+          "text": "sobre",
+          "start": 18.036,
+          "end": 18.413
+        },
+        {
+          "text": "tras",
+          "start": 18.413,
+          "end": 18.791
+        },
+        {
+          "text": "otro…",
+          "start": 18.791,
+          "end": 19.168
+        },
+        {
+          "text": "y",
+          "start": 19.168,
+          "end": 19.545
+        },
+        {
+          "text": "una",
+          "start": 19.545,
+          "end": 19.923
+        },
+        {
+          "text": "regla",
+          "start": 19.923,
+          "end": 20.3
+        },
+        {
+          "text": "de",
+          "start": 20.3,
+          "end": 20.677
+        },
+        {
+          "text": "oro:",
+          "start": 20.677,
+          "end": 21.055
+        },
+        {
+          "text": "responder",
+          "start": 21.055,
+          "end": 21.432
+        },
+        {
+          "text": "ambos",
+          "start": 21.432,
+          "end": 21.809
+        },
+        {
+          "text": "al",
+          "start": 21.809,
+          "end": 22.187
+        },
+        {
+          "text": "mismo",
+          "start": 22.187,
+          "end": 22.564
+        },
+        {
+          "text": "nivel",
+          "start": 22.564,
+          "end": 22.941
+        },
+        {
+          "text": "de",
+          "start": 22.941,
+          "end": 23.319
+        },
+        {
+          "text": "honestidad.",
+          "start": 23.319,
+          "end": 23.696
+        }
+      ]
+    },
+    {
+      "id": "e03",
+      "personaje": "narrador",
+      "acto": "s02",
+      "locucion": "Las primeras doce preguntas abrían el juego con curiosidad ligera. Las siguientes doce entraban en recuerdos, sueños y momentos difíciles. Las últimas doce hacían que cada uno se sintiera realmente visto por el otro.",
+      "start": 23.996,
+      "end": 36.826,
+      "duration": 12.83,
+      "pausa_despues": 0.3,
+      "words": [
+        {
+          "text": "Las",
+          "start": 23.996,
+          "end": 24.373
+        },
+        {
+          "text": "primeras",
+          "start": 24.373,
+          "end": 24.751
+        },
+        {
+          "text": "doce",
+          "start": 24.751,
+          "end": 25.128
+        },
+        {
+          "text": "preguntas",
+          "start": 25.128,
+          "end": 25.505
+        },
+        {
+          "text": "abrían",
+          "start": 25.505,
+          "end": 25.883
+        },
+        {
+          "text": "el",
+          "start": 25.883,
+          "end": 26.26
+        },
+        {
+          "text": "juego",
+          "start": 26.26,
+          "end": 26.637
+        },
+        {
+          "text": "con",
+          "start": 26.637,
+          "end": 27.015
+        },
+        {
+          "text": "curiosidad",
+          "start": 27.015,
+          "end": 27.392
+        },
+        {
+          "text": "ligera.",
+          "start": 27.392,
+          "end": 27.77
+        },
+        {
+          "text": "Las",
+          "start": 27.77,
+          "end": 28.147
+        },
+        {
+          "text": "siguientes",
+          "start": 28.147,
+          "end": 28.524
+        },
+        {
+          "text": "doce",
+          "start": 28.524,
+          "end": 28.902
+        },
+        {
+          "text": "entraban",
+          "start": 28.902,
+          "end": 29.279
+        },
+        {
+          "text": "en",
+          "start": 29.279,
+          "end": 29.656
+        },
+        {
+          "text": "recuerdos,",
+          "start": 29.656,
+          "end": 30.034
+        },
+        {
+          "text": "sueños",
+          "start": 30.034,
+          "end": 30.411
+        },
+        {
+          "text": "y",
+          "start": 30.411,
+          "end": 30.788
+        },
+        {
+          "text": "momentos",
+          "start": 30.788,
+          "end": 31.166
+        },
+        {
+          "text": "difíciles.",
+          "start": 31.166,
+          "end": 31.543
+        },
+        {
+          "text": "Las",
+          "start": 31.543,
+          "end": 31.92
+        },
+        {
+          "text": "últimas",
+          "start": 31.92,
+          "end": 32.298
+        },
+        {
+          "text": "doce",
+          "start": 32.298,
+          "end": 32.675
+        },
+        {
+          "text": "hacían",
+          "start": 32.675,
+          "end": 33.052
+        },
+        {
+          "text": "que",
+          "start": 33.052,
+          "end": 33.43
+        },
+        {
+          "text": "cada",
+          "start": 33.43,
+          "end": 33.807
+        },
+        {
+          "text": "uno",
+          "start": 33.807,
+          "end": 34.185
+        },
+        {
+          "text": "se",
+          "start": 34.185,
+          "end": 34.562
+        },
+        {
+          "text": "sintiera",
+          "start": 34.562,
+          "end": 34.939
+        },
+        {
+          "text": "realmente",
+          "start": 34.939,
+          "end": 35.317
+        },
+        {
+          "text": "visto",
+          "start": 35.317,
+          "end": 35.694
+        },
+        {
+          "text": "por",
+          "start": 35.694,
+          "end": 36.071
+        },
+        {
+          "text": "el",
+          "start": 36.071,
+          "end": 36.449
+        },
+        {
+          "text": "otro.",
+          "start": 36.449,
+          "end": 36.826
+        }
+      ]
+    },
+    {
+      "id": "e04",
+      "personaje": "narrador",
+      "acto": "s02",
+      "locucion": "Y la pregunta clave: ¿qué produjo tanta cercanía que una de las parejas incluso terminó casándose? ¿A, el tema exacto, o B, la escalera gradual de vulnerabilidad compartida?",
+      "start": 37.126,
+      "end": 47.692,
+      "duration": 10.566,
+      "pausa_despues": 0.3,
+      "words": [
+        {
+          "text": "Y",
+          "start": 37.126,
+          "end": 37.503
+        },
+        {
+          "text": "la",
+          "start": 37.503,
+          "end": 37.881
+        },
+        {
+          "text": "pregunta",
+          "start": 37.881,
+          "end": 38.258
+        },
+        {
+          "text": "clave:",
+          "start": 38.258,
+          "end": 38.635
+        },
+        {
+          "text": "¿qué",
+          "start": 38.635,
+          "end": 39.013
+        },
+        {
+          "text": "produjo",
+          "start": 39.013,
+          "end": 39.39
+        },
+        {
+          "text": "tanta",
+          "start": 39.39,
+          "end": 39.767
+        },
+        {
+          "text": "cercanía",
+          "start": 39.767,
+          "end": 40.145
+        },
+        {
+          "text": "que",
+          "start": 40.145,
+          "end": 40.522
+        },
+        {
+          "text": "una",
+          "start": 40.522,
+          "end": 40.9
+        },
+        {
+          "text": "de",
+          "start": 40.9,
+          "end": 41.277
+        },
+        {
+          "text": "las",
+          "start": 41.277,
+          "end": 41.654
+        },
+        {
+          "text": "parejas",
+          "start": 41.654,
+          "end": 42.032
+        },
+        {
+          "text": "incluso",
+          "start": 42.032,
+          "end": 42.409
+        },
+        {
+          "text": "terminó",
+          "start": 42.409,
+          "end": 42.786
+        },
+        {
+          "text": "casándose?",
+          "start": 42.786,
+          "end": 43.164
+        },
+        {
+          "text": "¿A,",
+          "start": 43.164,
+          "end": 43.541
+        },
+        {
+          "text": "el",
+          "start": 43.541,
+          "end": 43.918
+        },
+        {
+          "text": "tema",
+          "start": 43.918,
+          "end": 44.296
+        },
+        {
+          "text": "exacto,",
+          "start": 44.296,
+          "end": 44.673
+        },
+        {
+          "text": "o",
+          "start": 44.673,
+          "end": 45.05
+        },
+        {
+          "text": "B,",
+          "start": 45.05,
+          "end": 45.428
+        },
+        {
+          "text": "la",
+          "start": 45.428,
+          "end": 45.805
+        },
+        {
+          "text": "escalera",
+          "start": 45.805,
+          "end": 46.183
+        },
+        {
+          "text": "gradual",
+          "start": 46.183,
+          "end": 46.56
+        },
+        {
+          "text": "de",
+          "start": 46.56,
+          "end": 46.937
+        },
+        {
+          "text": "vulnerabilidad",
+          "start": 46.937,
+          "end": 47.315
+        },
+        {
+          "text": "compartida?",
+          "start": 47.315,
+          "end": 47.692
+        }
+      ]
+    },
+    {
+      "id": "e05",
+      "personaje": "narrador",
+      "acto": "s03",
+      "locucion": "Fue la B. Contar algo demasiado íntimo de golpe espanta; quedarse en charla superficial para siempre aburre. La magia vive en bajar un escalón juntos, uno a la vez.",
+      "start": 47.992,
+      "end": 58.935,
+      "duration": 10.943,
+      "pausa_despues": 0.3,
+      "words": [
+        {
+          "text": "Fue",
+          "start": 47.992,
+          "end": 48.369
+        },
+        {
+          "text": "la",
+          "start": 48.369,
+          "end": 48.747
+        },
+        {
+          "text": "B.",
+          "start": 48.747,
+          "end": 49.124
+        },
+        {
+          "text": "Contar",
+          "start": 49.124,
+          "end": 49.501
+        },
+        {
+          "text": "algo",
+          "start": 49.501,
+          "end": 49.879
+        },
+        {
+          "text": "demasiado",
+          "start": 49.879,
+          "end": 50.256
+        },
+        {
+          "text": "íntimo",
+          "start": 50.256,
+          "end": 50.633
+        },
+        {
+          "text": "de",
+          "start": 50.633,
+          "end": 51.011
+        },
+        {
+          "text": "golpe",
+          "start": 51.011,
+          "end": 51.388
+        },
+        {
+          "text": "espanta;",
+          "start": 51.388,
+          "end": 51.765
+        },
+        {
+          "text": "quedarse",
+          "start": 51.765,
+          "end": 52.143
+        },
+        {
+          "text": "en",
+          "start": 52.143,
+          "end": 52.52
+        },
+        {
+          "text": "charla",
+          "start": 52.52,
+          "end": 52.897
+        },
+        {
+          "text": "superficial",
+          "start": 52.897,
+          "end": 53.275
+        },
+        {
+          "text": "para",
+          "start": 53.275,
+          "end": 53.652
+        },
+        {
+          "text": "siempre",
+          "start": 53.652,
+          "end": 54.03
+        },
+        {
+          "text": "aburre.",
+          "start": 54.03,
+          "end": 54.407
+        },
+        {
+          "text": "La",
+          "start": 54.407,
+          "end": 54.784
+        },
+        {
+          "text": "magia",
+          "start": 54.784,
+          "end": 55.162
+        },
+        {
+          "text": "vive",
+          "start": 55.162,
+          "end": 55.539
+        },
+        {
+          "text": "en",
+          "start": 55.539,
+          "end": 55.916
+        },
+        {
+          "text": "bajar",
+          "start": 55.916,
+          "end": 56.294
+        },
+        {
+          "text": "un",
+          "start": 56.294,
+          "end": 56.671
+        },
+        {
+          "text": "escalón",
+          "start": 56.671,
+          "end": 57.048
+        },
+        {
+          "text": "juntos,",
+          "start": 57.048,
+          "end": 57.426
+        },
+        {
+          "text": "uno",
+          "start": 57.426,
+          "end": 57.803
+        },
+        {
+          "text": "a",
+          "start": 57.803,
+          "end": 58.18
+        },
+        {
+          "text": "la",
+          "start": 58.18,
+          "end": 58.558
+        },
+        {
+          "text": "vez.",
+          "start": 58.558,
+          "end": 58.935
+        }
+      ]
+    },
+    {
+      "id": "e06",
+      "personaje": "narrador",
+      "acto": "s03",
+      "locucion": "Cuando tú compartes una verdad pequeña y la otra persona responde igual, el cerebro libera la señal de confianza mutua. Ya no son dos extraños cuidando su imagen.",
+      "start": 59.235,
+      "end": 69.801,
+      "duration": 10.566,
+      "pausa_despues": 0.3,
+      "words": [
+        {
+          "text": "Cuando",
+          "start": 59.235,
+          "end": 59.612
+        },
+        {
+          "text": "tú",
+          "start": 59.612,
+          "end": 59.99
+        },
+        {
+          "text": "compartes",
+          "start": 59.99,
+          "end": 60.367
+        },
+        {
+          "text": "una",
+          "start": 60.367,
+          "end": 60.744
+        },
+        {
+          "text": "verdad",
+          "start": 60.744,
+          "end": 61.122
+        },
+        {
+          "text": "pequeña",
+          "start": 61.122,
+          "end": 61.499
+        },
+        {
+          "text": "y",
+          "start": 61.499,
+          "end": 61.877
+        },
+        {
+          "text": "la",
+          "start": 61.877,
+          "end": 62.254
+        },
+        {
+          "text": "otra",
+          "start": 62.254,
+          "end": 62.631
+        },
+        {
+          "text": "persona",
+          "start": 62.631,
+          "end": 63.009
+        },
+        {
+          "text": "responde",
+          "start": 63.009,
+          "end": 63.386
+        },
+        {
+          "text": "igual,",
+          "start": 63.386,
+          "end": 63.763
+        },
+        {
+          "text": "el",
+          "start": 63.763,
+          "end": 64.141
+        },
+        {
+          "text": "cerebro",
+          "start": 64.141,
+          "end": 64.518
+        },
+        {
+          "text": "libera",
+          "start": 64.518,
+          "end": 64.895
+        },
+        {
+          "text": "la",
+          "start": 64.895,
+          "end": 65.273
+        },
+        {
+          "text": "señal",
+          "start": 65.273,
+          "end": 65.65
+        },
+        {
+          "text": "de",
+          "start": 65.65,
+          "end": 66.027
+        },
+        {
+          "text": "confianza",
+          "start": 66.027,
+          "end": 66.405
+        },
+        {
+          "text": "mutua.",
+          "start": 66.405,
+          "end": 66.782
+        },
+        {
+          "text": "Ya",
+          "start": 66.782,
+          "end": 67.159
+        },
+        {
+          "text": "no",
+          "start": 67.159,
+          "end": 67.537
+        },
+        {
+          "text": "son",
+          "start": 67.537,
+          "end": 67.914
+        },
+        {
+          "text": "dos",
+          "start": 67.914,
+          "end": 68.292
+        },
+        {
+          "text": "extraños",
+          "start": 68.292,
+          "end": 68.669
+        },
+        {
+          "text": "cuidando",
+          "start": 68.669,
+          "end": 69.046
+        },
+        {
+          "text": "su",
+          "start": 69.046,
+          "end": 69.424
+        },
+        {
+          "text": "imagen.",
+          "start": 69.424,
+          "end": 69.801
+        }
+      ]
+    },
+    {
+      "id": "e07",
+      "personaje": "diego",
+      "acto": "s04",
+      "locucion": "Y entonces qué música escuchas, dónde vives y cuál es tu color favorito…",
+      "start": 70.101,
+      "end": 75.007,
+      "duration": 4.906,
+      "pausa_despues": 0.3,
+      "words": [
+        {
+          "text": "Y",
+          "start": 70.101,
+          "end": 70.478
+        },
+        {
+          "text": "entonces",
+          "start": 70.478,
+          "end": 70.856
+        },
+        {
+          "text": "qué",
+          "start": 70.856,
+          "end": 71.233
+        },
+        {
+          "text": "música",
+          "start": 71.233,
+          "end": 71.611
+        },
+        {
+          "text": "escuchas,",
+          "start": 71.611,
+          "end": 71.988
+        },
+        {
+          "text": "dónde",
+          "start": 71.988,
+          "end": 72.365
+        },
+        {
+          "text": "vives",
+          "start": 72.365,
+          "end": 72.743
+        },
+        {
+          "text": "y",
+          "start": 72.743,
+          "end": 73.12
+        },
+        {
+          "text": "cuál",
+          "start": 73.12,
+          "end": 73.497
+        },
+        {
+          "text": "es",
+          "start": 73.497,
+          "end": 73.875
+        },
+        {
+          "text": "tu",
+          "start": 73.875,
+          "end": 74.252
+        },
+        {
+          "text": "color",
+          "start": 74.252,
+          "end": 74.63
+        },
+        {
+          "text": "favorito…",
+          "start": 74.63,
+          "end": 75.007
+        }
+      ]
+    },
+    {
+      "id": "e08",
+      "personaje": "mateo",
+      "acto": "s04",
+      "locucion": "Te cambio la pregunta: ¿cuál es el recuerdo que siempre te calma cuando tienes un día pesado?",
+      "start": 75.307,
+      "end": 81.722,
+      "duration": 6.415,
+      "pausa_despues": 0.3,
+      "words": [
+        {
+          "text": "Te",
+          "start": 75.307,
+          "end": 75.684
+        },
+        {
+          "text": "cambio",
+          "start": 75.684,
+          "end": 76.062
+        },
+        {
+          "text": "la",
+          "start": 76.062,
+          "end": 76.439
+        },
+        {
+          "text": "pregunta:",
+          "start": 76.439,
+          "end": 76.816
+        },
+        {
+          "text": "¿cuál",
+          "start": 76.816,
+          "end": 77.194
+        },
+        {
+          "text": "es",
+          "start": 77.194,
+          "end": 77.571
+        },
+        {
+          "text": "el",
+          "start": 77.571,
+          "end": 77.948
+        },
+        {
+          "text": "recuerdo",
+          "start": 77.948,
+          "end": 78.326
+        },
+        {
+          "text": "que",
+          "start": 78.326,
+          "end": 78.703
+        },
+        {
+          "text": "siempre",
+          "start": 78.703,
+          "end": 79.081
+        },
+        {
+          "text": "te",
+          "start": 79.081,
+          "end": 79.458
+        },
+        {
+          "text": "calma",
+          "start": 79.458,
+          "end": 79.835
+        },
+        {
+          "text": "cuando",
+          "start": 79.835,
+          "end": 80.213
+        },
+        {
+          "text": "tienes",
+          "start": 80.213,
+          "end": 80.59
+        },
+        {
+          "text": "un",
+          "start": 80.59,
+          "end": 80.967
+        },
+        {
+          "text": "día",
+          "start": 80.967,
+          "end": 81.345
+        },
+        {
+          "text": "pesado?",
+          "start": 81.345,
+          "end": 81.722
+        }
+      ]
+    },
+    {
+      "id": "e09",
+      "personaje": "sofia",
+      "acto": "s05",
+      "locucion": "En cinco minutos hablamos más de verdad que con otros en tres meses.",
+      "start": 82.022,
+      "end": 86.928,
+      "duration": 4.906,
+      "pausa_despues": 0.3,
+      "words": [
+        {
+          "text": "En",
+          "start": 82.022,
+          "end": 82.399
+        },
+        {
+          "text": "cinco",
+          "start": 82.399,
+          "end": 82.777
+        },
+        {
+          "text": "minutos",
+          "start": 82.777,
+          "end": 83.154
+        },
+        {
+          "text": "hablamos",
+          "start": 83.154,
+          "end": 83.532
+        },
+        {
+          "text": "más",
+          "start": 83.532,
+          "end": 83.909
+        },
+        {
+          "text": "de",
+          "start": 83.909,
+          "end": 84.286
+        },
+        {
+          "text": "verdad",
+          "start": 84.286,
+          "end": 84.664
+        },
+        {
+          "text": "que",
+          "start": 84.664,
+          "end": 85.041
+        },
+        {
+          "text": "con",
+          "start": 85.041,
+          "end": 85.418
+        },
+        {
+          "text": "otros",
+          "start": 85.418,
+          "end": 85.796
+        },
+        {
+          "text": "en",
+          "start": 85.796,
+          "end": 86.173
+        },
+        {
+          "text": "tres",
+          "start": 86.173,
+          "end": 86.551
+        },
+        {
+          "text": "meses.",
+          "start": 86.551,
+          "end": 86.928
+        }
+      ]
+    },
+    {
+      "id": "e10",
+      "personaje": "narrador",
+      "acto": "s06",
+      "locucion": "No aceleres con datos ni con interrogatorios. Sube la profundidad paso a paso… y siempre cruza el puente primero con honestidad.",
+      "start": 87.228,
+      "end": 95.153,
+      "duration": 7.925,
+      "pausa_despues": 0.6,
+      "words": [
+        {
+          "text": "No",
+          "start": 87.228,
+          "end": 87.605
+        },
+        {
+          "text": "aceleres",
+          "start": 87.605,
+          "end": 87.983
+        },
+        {
+          "text": "con",
+          "start": 87.983,
+          "end": 88.36
+        },
+        {
+          "text": "datos",
+          "start": 88.36,
+          "end": 88.738
+        },
+        {
+          "text": "ni",
+          "start": 88.738,
+          "end": 89.115
+        },
+        {
+          "text": "con",
+          "start": 89.115,
+          "end": 89.492
+        },
+        {
+          "text": "interrogatorios.",
+          "start": 89.492,
+          "end": 89.87
+        },
+        {
+          "text": "Sube",
+          "start": 89.87,
+          "end": 90.247
+        },
+        {
+          "text": "la",
+          "start": 90.247,
+          "end": 90.624
+        },
+        {
+          "text": "profundidad",
+          "start": 90.624,
+          "end": 91.002
+        },
+        {
+          "text": "paso",
+          "start": 91.002,
+          "end": 91.379
+        },
+        {
+          "text": "a",
+          "start": 91.379,
+          "end": 91.757
+        },
+        {
+          "text": "paso…",
+          "start": 91.757,
+          "end": 92.134
+        },
+        {
+          "text": "y",
+          "start": 92.134,
+          "end": 92.511
+        },
+        {
+          "text": "siempre",
+          "start": 92.511,
+          "end": 92.889
+        },
+        {
+          "text": "cruza",
+          "start": 92.889,
+          "end": 93.266
+        },
+        {
+          "text": "el",
+          "start": 93.266,
+          "end": 93.643
+        },
+        {
+          "text": "puente",
+          "start": 93.643,
+          "end": 94.021
+        },
+        {
+          "text": "primero",
+          "start": 94.021,
+          "end": 94.398
+        },
+        {
+          "text": "con",
+          "start": 94.398,
+          "end": 94.776
+        },
+        {
+          "text": "honestidad.",
+          "start": 94.776,
+          "end": 95.153
+        }
+      ]
+    }
+  ]
+}

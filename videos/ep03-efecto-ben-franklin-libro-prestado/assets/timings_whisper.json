@@ -1,0 +1,1251 @@
+{
+  "titulo": "El truco del libro prestado (Ben Franklin)",
+  "motor": "gemini",
+  "sample_rate": 24000,
+  "audio_file": "voz_puro.wav",
+  "total_duration": 77.37,
+  "jumps_gt_15000": 552,
+  "max_jump": 43500,
+  "reparto": {
+    "diego": {
+      "voz": "Algenib",
+      "modelo": "gemini-3.8-flash-tts"
+    },
+    "mateo": {
+      "voz": "Achird",
+      "modelo": "gemini-3.8-flash-tts"
+    },
+    "narrador": {
+      "voz": "Charon",
+      "modelo": "gemini-3.8-flash-tts"
+    },
+    "sofia": {
+      "voz": "Sulafat",
+      "modelo": "gemini-3.8-flash-tts"
+    }
+  },
+  "escenas": [
+    {
+      "id": "e01",
+      "personaje": "narrador",
+      "acto": "s01",
+      "voz": "Charon",
+      "modelo": "gemini-3.8-flash-tts",
+      "locucion": "Casi todos intentamos caer bien regalando cosas, elogiando sin parar o haciendo mil favores. Pero en pleno siglo dieciocho, Benjamin Franklin descubrió que el truco funciona justo al revés.",
+      "start": 0.0,
+      "end": 11.76,
+      "duration": 11.76,
+      "pausa_despues": 0.3,
+      "palabras_clave": [],
+      "words": [
+        {
+          "text": "Casi",
+          "start": 0.01,
+          "end": 0.29
+        },
+        {
+          "text": "todos",
+          "start": 0.29,
+          "end": 0.59
+        },
+        {
+          "text": "intentamos",
+          "start": 0.59,
+          "end": 1.25
+        },
+        {
+          "text": "caer",
+          "start": 1.25,
+          "end": 1.51
+        },
+        {
+          "text": "bien",
+          "start": 1.51,
+          "end": 1.77
+        },
+        {
+          "text": "regalando",
+          "start": 1.77,
+          "end": 2.34
+        },
+        {
+          "text": "cosas,",
+          "start": 2.34,
+          "end": 2.96
+        },
+        {
+          "text": "elogiando",
+          "start": 2.96,
+          "end": 3.46
+        },
+        {
+          "text": "sin",
+          "start": 3.46,
+          "end": 3.65
+        },
+        {
+          "text": "parar",
+          "start": 3.65,
+          "end": 4.11
+        },
+        {
+          "text": "o",
+          "start": 4.11,
+          "end": 4.15
+        },
+        {
+          "text": "haciendo",
+          "start": 4.15,
+          "end": 4.76
+        },
+        {
+          "text": "mil",
+          "start": 4.76,
+          "end": 4.96
+        },
+        {
+          "text": "favores.",
+          "start": 4.96,
+          "end": 6.28
+        },
+        {
+          "text": "Pero",
+          "start": 6.28,
+          "end": 6.57
+        },
+        {
+          "text": "en",
+          "start": 6.57,
+          "end": 6.68
+        },
+        {
+          "text": "pleno",
+          "start": 6.68,
+          "end": 7.01
+        },
+        {
+          "text": "siglo",
+          "start": 7.01,
+          "end": 7.44
+        },
+        {
+          "text": "dieciocho,",
+          "start": 7.44,
+          "end": 7.8
+        },
+        {
+          "text": "Benjamin",
+          "start": 7.8,
+          "end": 8.34
+        },
+        {
+          "text": "Franklin",
+          "start": 8.34,
+          "end": 8.85
+        },
+        {
+          "text": "descubrió",
+          "start": 8.85,
+          "end": 9.48
+        },
+        {
+          "text": "que",
+          "start": 9.48,
+          "end": 9.68
+        },
+        {
+          "text": "el",
+          "start": 9.68,
+          "end": 9.81
+        },
+        {
+          "text": "truco",
+          "start": 9.81,
+          "end": 10.13
+        },
+        {
+          "text": "funciona",
+          "start": 10.13,
+          "end": 10.67
+        },
+        {
+          "text": "justo",
+          "start": 10.67,
+          "end": 11.08
+        },
+        {
+          "text": "al",
+          "start": 11.08,
+          "end": 11.28
+        },
+        {
+          "text": "revés.",
+          "start": 11.28,
+          "end": 11.86
+        }
+      ],
+      "whisper_sim": 0.966
+    },
+    {
+      "id": "e02",
+      "personaje": "narrador",
+      "acto": "s01",
+      "voz": "Charon",
+      "modelo": "gemini-3.8-flash-tts",
+      "locucion": "En su biblioteca y en la política de Filadelfia, un rival inteligente se oponía a él en público. Franklin no discutió ni le rogó amistad: hizo algo rarísimo.",
+      "start": 12.06,
+      "end": 21.37,
+      "duration": 9.31,
+      "pausa_despues": 0.3,
+      "palabras_clave": [],
+      "words": [
+        {
+          "text": "En",
+          "start": 12.08,
+          "end": 12.24
+        },
+        {
+          "text": "su",
+          "start": 12.24,
+          "end": 12.3
+        },
+        {
+          "text": "biblioteca",
+          "start": 12.3,
+          "end": 12.87
+        },
+        {
+          "text": "y",
+          "start": 12.87,
+          "end": 12.93
+        },
+        {
+          "text": "en",
+          "start": 12.93,
+          "end": 13.04
+        },
+        {
+          "text": "la",
+          "start": 13.04,
+          "end": 13.15
+        },
+        {
+          "text": "política",
+          "start": 13.15,
+          "end": 13.62
+        },
+        {
+          "text": "de",
+          "start": 13.62,
+          "end": 13.9
+        },
+        {
+          "text": "Filadelfia,",
+          "start": 13.9,
+          "end": 14.4
+        },
+        {
+          "text": "un",
+          "start": 14.4,
+          "end": 14.54
+        },
+        {
+          "text": "rival",
+          "start": 14.54,
+          "end": 14.8
+        },
+        {
+          "text": "inteligente",
+          "start": 14.8,
+          "end": 15.63
+        },
+        {
+          "text": "se",
+          "start": 15.63,
+          "end": 15.72
+        },
+        {
+          "text": "oponía",
+          "start": 15.72,
+          "end": 16.26
+        },
+        {
+          "text": "a",
+          "start": 16.26,
+          "end": 16.39
+        },
+        {
+          "text": "él",
+          "start": 16.39,
+          "end": 16.55
+        },
+        {
+          "text": "en",
+          "start": 16.55,
+          "end": 16.71
+        },
+        {
+          "text": "público.",
+          "start": 16.71,
+          "end": 17.68
+        },
+        {
+          "text": "Franklin",
+          "start": 17.68,
+          "end": 18.22
+        },
+        {
+          "text": "no",
+          "start": 18.22,
+          "end": 18.68
+        },
+        {
+          "text": "discutió",
+          "start": 18.68,
+          "end": 18.96
+        },
+        {
+          "text": "ni",
+          "start": 18.96,
+          "end": 19.1
+        },
+        {
+          "text": "le",
+          "start": 19.1,
+          "end": 19.24
+        },
+        {
+          "text": "rogó",
+          "start": 19.24,
+          "end": 19.59
+        },
+        {
+          "text": "amistad:",
+          "start": 19.59,
+          "end": 20.28
+        },
+        {
+          "text": "hizo",
+          "start": 20.28,
+          "end": 20.52
+        },
+        {
+          "text": "algo",
+          "start": 20.52,
+          "end": 20.76
+        },
+        {
+          "text": "rarísimo.",
+          "start": 20.76,
+          "end": 21.47
+        }
+      ],
+      "whisper_sim": 0.881
+    },
+    {
+      "id": "e03",
+      "personaje": "narrador",
+      "acto": "s02",
+      "voz": "Charon",
+      "modelo": "gemini-3.8-flash-tts",
+      "locucion": "Sabiendo que ese hombre tenía un libro muy raro, le escribió una nota respetuosa pidiéndoselo prestado unos días. El rival aceptó… y al devolverlo con agradecimiento, se volvieron amigos de por vida.",
+      "start": 21.67,
+      "end": 32.91,
+      "duration": 11.24,
+      "pausa_despues": 0.3,
+      "palabras_clave": [],
+      "words": [
+        {
+          "text": "Sabiendo",
+          "start": 21.78,
+          "end": 22.26
+        },
+        {
+          "text": "que",
+          "start": 22.26,
+          "end": 22.45
+        },
+        {
+          "text": "ese",
+          "start": 22.45,
+          "end": 22.62
+        },
+        {
+          "text": "hombre",
+          "start": 22.62,
+          "end": 22.98
+        },
+        {
+          "text": "tenía",
+          "start": 22.98,
+          "end": 23.28
+        },
+        {
+          "text": "un",
+          "start": 23.28,
+          "end": 23.4
+        },
+        {
+          "text": "libro",
+          "start": 23.4,
+          "end": 23.7
+        },
+        {
+          "text": "muy",
+          "start": 23.7,
+          "end": 23.88
+        },
+        {
+          "text": "raro,",
+          "start": 23.88,
+          "end": 24.23
+        },
+        {
+          "text": "le",
+          "start": 24.23,
+          "end": 24.36
+        },
+        {
+          "text": "escribió",
+          "start": 24.36,
+          "end": 24.84
+        },
+        {
+          "text": "una",
+          "start": 24.84,
+          "end": 25.02
+        },
+        {
+          "text": "nota",
+          "start": 25.02,
+          "end": 25.26
+        },
+        {
+          "text": "respetuosa",
+          "start": 25.26,
+          "end": 25.9
+        },
+        {
+          "text": "pidiéndoselo",
+          "start": 25.9,
+          "end": 26.52
+        },
+        {
+          "text": "prestado",
+          "start": 26.52,
+          "end": 27.14
+        },
+        {
+          "text": "unos",
+          "start": 27.14,
+          "end": 27.52
+        },
+        {
+          "text": "días.",
+          "start": 27.52,
+          "end": 28.01
+        },
+        {
+          "text": "El",
+          "start": 28.01,
+          "end": 28.17
+        },
+        {
+          "text": "rival",
+          "start": 28.17,
+          "end": 28.6
+        },
+        {
+          "text": "aceptó…",
+          "start": 28.6,
+          "end": 29.1
+        },
+        {
+          "text": "y",
+          "start": 29.1,
+          "end": 29.26
+        },
+        {
+          "text": "al",
+          "start": 29.26,
+          "end": 29.32
+        },
+        {
+          "text": "devolverlo",
+          "start": 29.32,
+          "end": 30.03
+        },
+        {
+          "text": "con",
+          "start": 30.03,
+          "end": 30.36
+        },
+        {
+          "text": "agradecimiento,",
+          "start": 30.36,
+          "end": 31.08
+        },
+        {
+          "text": "se",
+          "start": 31.08,
+          "end": 31.36
+        },
+        {
+          "text": "volvieron",
+          "start": 31.36,
+          "end": 31.72
+        },
+        {
+          "text": "amigos",
+          "start": 31.72,
+          "end": 32.17
+        },
+        {
+          "text": "de",
+          "start": 32.17,
+          "end": 32.32
+        },
+        {
+          "text": "por",
+          "start": 32.32,
+          "end": 32.55
+        },
+        {
+          "text": "vida.",
+          "start": 32.55,
+          "end": 32.92
+        }
+      ],
+      "whisper_sim": 0.939
+    },
+    {
+      "id": "e05",
+      "personaje": "narrador",
+      "acto": "s03",
+      "voz": "Charon",
+      "modelo": "gemini-3.8-flash-tts",
+      "locucion": "El cerebro humano detesta las contradicciones internas. Si haces un favor a alguien, tu mente busca sentido y concluye: si lo ayudé por voluntad propia, seguro me agrada.",
+      "start": 33.22,
+      "end": 42.4,
+      "duration": 9.18,
+      "pausa_despues": 0.3,
+      "palabras_clave": [],
+      "words": [
+        {
+          "text": "El",
+          "start": 33.36,
+          "end": 33.48
+        },
+        {
+          "text": "cerebro",
+          "start": 33.48,
+          "end": 33.91
+        },
+        {
+          "text": "humano",
+          "start": 33.91,
+          "end": 34.07
+        },
+        {
+          "text": "detesta",
+          "start": 34.07,
+          "end": 34.4
+        },
+        {
+          "text": "las",
+          "start": 34.4,
+          "end": 34.54
+        },
+        {
+          "text": "contradicciones",
+          "start": 34.54,
+          "end": 35.32
+        },
+        {
+          "text": "internas.",
+          "start": 35.32,
+          "end": 36.09
+        },
+        {
+          "text": "Si",
+          "start": 36.09,
+          "end": 36.23
+        },
+        {
+          "text": "haces",
+          "start": 36.23,
+          "end": 36.58
+        },
+        {
+          "text": "un",
+          "start": 36.58,
+          "end": 36.76
+        },
+        {
+          "text": "favor",
+          "start": 36.76,
+          "end": 37.07
+        },
+        {
+          "text": "a",
+          "start": 37.07,
+          "end": 37.14
+        },
+        {
+          "text": "alguien,",
+          "start": 37.14,
+          "end": 37.77
+        },
+        {
+          "text": "tu",
+          "start": 37.77,
+          "end": 37.91
+        },
+        {
+          "text": "mente",
+          "start": 37.91,
+          "end": 38.28
+        },
+        {
+          "text": "busca",
+          "start": 38.28,
+          "end": 38.61
+        },
+        {
+          "text": "sentido",
+          "start": 38.61,
+          "end": 39.1
+        },
+        {
+          "text": "y",
+          "start": 39.1,
+          "end": 39.17
+        },
+        {
+          "text": "concluye:",
+          "start": 39.17,
+          "end": 40.0
+        },
+        {
+          "text": "si",
+          "start": 40.0,
+          "end": 40.09
+        },
+        {
+          "text": "lo",
+          "start": 40.09,
+          "end": 40.17
+        },
+        {
+          "text": "ayudé",
+          "start": 40.17,
+          "end": 40.46
+        },
+        {
+          "text": "por",
+          "start": 40.46,
+          "end": 40.6
+        },
+        {
+          "text": "voluntad",
+          "start": 40.61,
+          "end": 41.09
+        },
+        {
+          "text": "propia,",
+          "start": 41.09,
+          "end": 41.58
+        },
+        {
+          "text": "seguro",
+          "start": 41.58,
+          "end": 41.95
+        },
+        {
+          "text": "me",
+          "start": 41.95,
+          "end": 42.07
+        },
+        {
+          "text": "agrada.",
+          "start": 42.07,
+          "end": 42.5
+        }
+      ],
+      "whisper_sim": 0.952
+    },
+    {
+      "id": "e06",
+      "personaje": "narrador",
+      "acto": "s03",
+      "voz": "Charon",
+      "modelo": "gemini-3.8-flash-tts",
+      "locucion": "Por eso dar demasiado desde el minuto uno agota la química. Permitir que la otra persona también aporte una opinión o un detalle pequeño crea reciprocidad real.",
+      "start": 42.7,
+      "end": 52.06,
+      "duration": 9.36,
+      "pausa_despues": 0.3,
+      "palabras_clave": [],
+      "words": [
+        {
+          "text": "Por",
+          "start": 42.7,
+          "end": 42.84
+        },
+        {
+          "text": "eso",
+          "start": 42.84,
+          "end": 43.1
+        },
+        {
+          "text": "dar",
+          "start": 43.1,
+          "end": 43.56
+        },
+        {
+          "text": "demasiado",
+          "start": 43.56,
+          "end": 43.84
+        },
+        {
+          "text": "desde",
+          "start": 43.84,
+          "end": 44.21
+        },
+        {
+          "text": "el",
+          "start": 44.21,
+          "end": 44.27
+        },
+        {
+          "text": "minuto",
+          "start": 44.27,
+          "end": 44.71
+        },
+        {
+          "text": "uno",
+          "start": 44.71,
+          "end": 44.81
+        },
+        {
+          "text": "agota",
+          "start": 44.81,
+          "end": 45.24
+        },
+        {
+          "text": "la",
+          "start": 45.24,
+          "end": 45.36
+        },
+        {
+          "text": "química.",
+          "start": 45.36,
+          "end": 45.96
+        },
+        {
+          "text": "Permitir",
+          "start": 45.96,
+          "end": 46.45
+        },
+        {
+          "text": "que",
+          "start": 46.45,
+          "end": 46.68
+        },
+        {
+          "text": "la",
+          "start": 46.68,
+          "end": 46.76
+        },
+        {
+          "text": "otra",
+          "start": 46.76,
+          "end": 47.01
+        },
+        {
+          "text": "persona",
+          "start": 47.01,
+          "end": 47.47
+        },
+        {
+          "text": "también",
+          "start": 47.47,
+          "end": 48.2
+        },
+        {
+          "text": "aporte",
+          "start": 48.2,
+          "end": 48.92
+        },
+        {
+          "text": "una",
+          "start": 48.92,
+          "end": 49.02
+        },
+        {
+          "text": "opinión",
+          "start": 49.02,
+          "end": 49.38
+        },
+        {
+          "text": "o",
+          "start": 49.38,
+          "end": 49.43
+        },
+        {
+          "text": "un",
+          "start": 49.43,
+          "end": 49.53
+        },
+        {
+          "text": "detalle",
+          "start": 49.53,
+          "end": 49.92
+        },
+        {
+          "text": "pequeño",
+          "start": 49.92,
+          "end": 50.92
+        },
+        {
+          "text": "crea",
+          "start": 50.92,
+          "end": 51.22
+        },
+        {
+          "text": "reciprocidad",
+          "start": 51.22,
+          "end": 52.12
+        },
+        {
+          "text": "real.",
+          "start": 52.12,
+          "end": 52.16
+        }
+      ],
+      "whisper_sim": 0.926
+    },
+    {
+      "id": "e07",
+      "personaje": "diego",
+      "acto": "s04",
+      "voz": "Algenib",
+      "modelo": "gemini-3.8-flash-tts",
+      "locucion": "No te preocupes, yo hago todo, yo pago todo, yo elijo todo, tú no muevas ni un dedo.",
+      "start": 52.36,
+      "end": 58.84,
+      "duration": 6.48,
+      "pausa_despues": 0.26,
+      "palabras_clave": [],
+      "words": [
+        {
+          "text": "No",
+          "start": 52.68,
+          "end": 52.79
+        },
+        {
+          "text": "te",
+          "start": 52.79,
+          "end": 52.9
+        },
+        {
+          "text": "preocupes,",
+          "start": 52.9,
+          "end": 53.67
+        },
+        {
+          "text": "yo",
+          "start": 53.67,
+          "end": 53.88
+        },
+        {
+          "text": "hago",
+          "start": 53.88,
+          "end": 54.11
+        },
+        {
+          "text": "todo,",
+          "start": 54.11,
+          "end": 54.68
+        },
+        {
+          "text": "yo",
+          "start": 54.68,
+          "end": 54.86
+        },
+        {
+          "text": "pago",
+          "start": 54.86,
+          "end": 55.2
+        },
+        {
+          "text": "todo,",
+          "start": 55.2,
+          "end": 55.92
+        },
+        {
+          "text": "yo",
+          "start": 55.92,
+          "end": 56.06
+        },
+        {
+          "text": "elijo",
+          "start": 56.06,
+          "end": 57.06
+        },
+        {
+          "text": "todo,",
+          "start": 57.06,
+          "end": 57.6
+        },
+        {
+          "text": "tú",
+          "start": 57.6,
+          "end": 57.75
+        },
+        {
+          "text": "no",
+          "start": 57.75,
+          "end": 57.89
+        },
+        {
+          "text": "muevas",
+          "start": 57.89,
+          "end": 58.3
+        },
+        {
+          "text": "ni",
+          "start": 58.3,
+          "end": 58.44
+        },
+        {
+          "text": "un",
+          "start": 58.44,
+          "end": 58.64
+        },
+        {
+          "text": "dedo.",
+          "start": 58.64,
+          "end": 58.84
+        }
+      ],
+      "whisper_sim": 0.889
+    },
+    {
+      "id": "e08",
+      "personaje": "mateo",
+      "acto": "s04",
+      "voz": "Achird",
+      "modelo": "gemini-3.8-flash-tts",
+      "locucion": "Oye, dame tu criterio: entre estas dos canciones, ¿cuál pondrías para empezar la noche?",
+      "start": 59.1,
+      "end": 63.44,
+      "duration": 4.34,
+      "pausa_despues": 0.26,
+      "palabras_clave": [],
+      "words": [
+        {
+          "text": "Oye,",
+          "start": 59.2,
+          "end": 59.5
+        },
+        {
+          "text": "dame",
+          "start": 59.5,
+          "end": 59.75
+        },
+        {
+          "text": "tu",
+          "start": 59.75,
+          "end": 59.87
+        },
+        {
+          "text": "criterio:",
+          "start": 59.87,
+          "end": 60.6
+        },
+        {
+          "text": "entre",
+          "start": 60.6,
+          "end": 60.88
+        },
+        {
+          "text": "estas",
+          "start": 60.88,
+          "end": 61.12
+        },
+        {
+          "text": "dos",
+          "start": 61.12,
+          "end": 61.24
+        },
+        {
+          "text": "canciones,",
+          "start": 61.24,
+          "end": 62.09
+        },
+        {
+          "text": "¿cuál",
+          "start": 62.09,
+          "end": 62.16
+        },
+        {
+          "text": "pondrías",
+          "start": 62.16,
+          "end": 62.66
+        },
+        {
+          "text": "para",
+          "start": 62.66,
+          "end": 62.91
+        },
+        {
+          "text": "empezar",
+          "start": 62.91,
+          "end": 63.35
+        },
+        {
+          "text": "la",
+          "start": 63.35,
+          "end": 63.47
+        },
+        {
+          "text": "noche?",
+          "start": 63.47,
+          "end": 63.54
+        }
+      ],
+      "whisper_sim": 0.966
+    },
+    {
+      "id": "e09",
+      "personaje": "sofia",
+      "acto": "s05",
+      "voz": "Sulafat",
+      "modelo": "gemini-3.8-flash-tts",
+      "locucion": "Cuando te piden algo pequeño y valoran tu gusto, sientes que ya estás dentro de la historia.",
+      "start": 63.7,
+      "end": 69.27,
+      "duration": 5.57,
+      "pausa_despues": 0.26,
+      "palabras_clave": [],
+      "words": [
+        {
+          "text": "Cuando",
+          "start": 63.98,
+          "end": 64.4
+        },
+        {
+          "text": "te",
+          "start": 64.4,
+          "end": 64.48
+        },
+        {
+          "text": "piden",
+          "start": 64.48,
+          "end": 65.04
+        },
+        {
+          "text": "algo",
+          "start": 65.04,
+          "end": 65.12
+        },
+        {
+          "text": "pequeño",
+          "start": 65.12,
+          "end": 65.48
+        },
+        {
+          "text": "y",
+          "start": 65.48,
+          "end": 65.62
+        },
+        {
+          "text": "valoran",
+          "start": 65.62,
+          "end": 66.08
+        },
+        {
+          "text": "tu",
+          "start": 66.08,
+          "end": 66.28
+        },
+        {
+          "text": "gusto,",
+          "start": 66.28,
+          "end": 67.12
+        },
+        {
+          "text": "sientes",
+          "start": 67.12,
+          "end": 67.265
+        },
+        {
+          "text": "que",
+          "start": 67.265,
+          "end": 67.41
+        },
+        {
+          "text": "ya",
+          "start": 67.41,
+          "end": 67.56
+        },
+        {
+          "text": "estás",
+          "start": 67.56,
+          "end": 67.95
+        },
+        {
+          "text": "dentro",
+          "start": 67.95,
+          "end": 68.39
+        },
+        {
+          "text": "de",
+          "start": 68.39,
+          "end": 68.56
+        },
+        {
+          "text": "la",
+          "start": 68.56,
+          "end": 68.69
+        },
+        {
+          "text": "historia.",
+          "start": 68.69,
+          "end": 69.37
+        }
+      ],
+      "whisper_sim": 0.833
+    },
+    {
+      "id": "e10",
+      "personaje": "narrador",
+      "acto": "s06",
+      "voz": "Charon",
+      "modelo": "gemini-3.8-flash-tts",
+      "locucion": "No compres afecto dando de más. Haz espacio para pequeños aportes mutuos… porque la gente valora aquello en lo que también invierte.",
+      "start": 69.53,
+      "end": 76.77,
+      "duration": 7.24,
+      "pausa_despues": 0.6,
+      "palabras_clave": [],
+      "words": [
+        {
+          "text": "No",
+          "start": 69.53,
+          "end": 69.66
+        },
+        {
+          "text": "compres",
+          "start": 69.66,
+          "end": 70.18
+        },
+        {
+          "text": "afecto",
+          "start": 70.18,
+          "end": 70.63
+        },
+        {
+          "text": "dando",
+          "start": 70.63,
+          "end": 71.1
+        },
+        {
+          "text": "de",
+          "start": 71.1,
+          "end": 71.24
+        },
+        {
+          "text": "más.",
+          "start": 71.24,
+          "end": 71.67
+        },
+        {
+          "text": "Haz",
+          "start": 71.67,
+          "end": 72.0
+        },
+        {
+          "text": "espacio",
+          "start": 72.0,
+          "end": 72.28
+        },
+        {
+          "text": "para",
+          "start": 72.28,
+          "end": 72.57
+        },
+        {
+          "text": "pequeños",
+          "start": 72.57,
+          "end": 72.99
+        },
+        {
+          "text": "aportes",
+          "start": 72.99,
+          "end": 73.44
+        },
+        {
+          "text": "mutuos…",
+          "start": 73.44,
+          "end": 73.9
+        },
+        {
+          "text": "porque",
+          "start": 73.9,
+          "end": 74.25
+        },
+        {
+          "text": "la",
+          "start": 74.25,
+          "end": 74.37
+        },
+        {
+          "text": "gente",
+          "start": 74.37,
+          "end": 74.65
+        },
+        {
+          "text": "valora",
+          "start": 74.65,
+          "end": 75.2
+        },
+        {
+          "text": "aquello",
+          "start": 75.2,
+          "end": 75.47
+        },
+        {
+          "text": "en",
+          "start": 75.47,
+          "end": 75.55
+        },
+        {
+          "text": "lo",
+          "start": 75.55,
+          "end": 75.66
+        },
+        {
+          "text": "que",
+          "start": 75.66,
+          "end": 75.89
+        },
+        {
+          "text": "también",
+          "start": 75.89,
+          "end": 76.4
+        },
+        {
+          "text": "invierte.",
+          "start": 76.4,
+          "end": 76.76
+        }
+      ],
+      "whisper_sim": 0.909
+    }
+  ],
+  "interactive_pause_added": true,
+  "whisper_engine": "whisper.cpp b5907 ggml-base.bin",
+  "avg_sim": 0.917
+}

@@ -1,0 +1,29 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: linear-gradient(180deg,#24150e,#120a07); font-family: "Outfit", sans-serif; color: #f8fafc; }
+    #hdr { position: absolute; left: 48px; right: 48px; top: 96px; text-align: center; font-size: 36px; font-weight: 900; }
+    #beam { position: absolute; left: 110px; top: 470px; width: 500px; height: 14px; border-radius: 99px; background: linear-gradient(90deg,#94a3b8,#fbbf24,#94a3b8); transform-origin: 50% 50%; }
+    #base { position: absolute; left: 348px; top: 480px; width: 24px; height: 220px; background: #78350f; border-radius: 10px; }
+    #pl { position: absolute; left: 115px; top: 375px; display: flex; flex-direction: column; align-items: center; gap: 6px; }
+    #pr { position: absolute; right: 115px; top: 375px; display: flex; flex-direction: column; align-items: center; gap: 6px; }
+    .plbl { font-size: 22px; font-weight: 800; color: #fde68a; }
+    #cap { position: absolute; left: 56px; right: 56px; top: 940px; text-align: center; font-size: 25px; font-weight: 700; color: #fde68a; }
+  </style>
+  <div id="root" data-composition-id="s05" data-width="720" data-height="1280">
+    <div id="hdr" data-layout-ignore>La balanza de inversión</div>
+    <div id="base" data-layout-ignore></div>
+    <div id="beam" data-layout-ignore></div>
+    <div id="pl" data-layout-ignore><img src="assets/stickers/heart.png" width="76" height="76" alt="" style="display:block;width:76px;height:76px;object-fit:contain;filter:drop-shadow(0 10px 20px rgba(0,0,0,0.46));"/><span class="plbl">Aporte mutuo</span></div>
+    <div id="pr" data-layout-ignore><img src="assets/stickers/bulb.png" width="76" height="76" alt="" style="display:block;width:76px;height:76px;object-fit:contain;filter:drop-shadow(0 10px 20px rgba(0,0,0,0.46));"/><span class="plbl">Aprecio real</span></div>
+    <div id="cap" data-layout-ignore>Cuando ambos aportan, la relación pesa y dura</div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#beam", { rotation: -16 }, { rotation: 0, duration: 1.5, ease: "elastic.out(1, 0.55)" }, 0.3);
+      tl.fromTo("#pl", { y: 42 }, { y: 0, duration: 1.5, ease: "elastic.out(1, 0.55)" }, 0.3);
+      tl.fromTo("#pr", { y: -42 }, { y: 0, duration: 1.5, ease: "elastic.out(1, 0.55)" }, 0.3);
+      window.__timelines["s05"] = tl; tl.seek(0);
+    })();
+  </script>
+</template>

@@ -1,0 +1,40 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: linear-gradient(180deg,#12172b,#090c16); font-family: "Outfit", sans-serif; color: #f8fafc; }
+    #hdr { position: absolute; left: 48px; right: 48px; top: 88px; text-align: center; font-size: 34px; font-weight: 900; }
+    .pan { position: absolute; top: 205px; width: 310px; height: 530px; border-radius: 26px; padding: 20px 18px; display: flex; flex-direction: column; gap: 14px; }
+    #pl { left: 36px; background: rgba(69,10,10,0.42); border: 2.5px solid #f43f5e; }
+    #pr { right: 36px; background: rgba(6,78,59,0.42); border: 2.5px solid #34d399; }
+    .pt { font-size: 20px; font-weight: 900; text-align: center; }
+    .tb { background: rgba(255,255,255,0.08); border-radius: 12px; padding: 11px 14px; font-size: 18px; font-weight: 700; display: flex; justify-content: space-between; }
+    #bat { margin-top: auto; height: 22px; border-radius: 99px; background: rgba(255,255,255,0.12); overflow: hidden; }
+    #bf { height: 100%; width: 92%; background: #f43f5e; }
+  </style>
+  <div id="root" data-composition-id="s04" data-width="720" data-height="1280">
+    <div id="hdr" data-layout-ignore>Tu mente = navegador</div>
+    <div id="pl" class="pan" data-layout-ignore>
+      <div class="pt" style="color:#fda4af;">CASI ALGO · ABIERTO</div>
+      <div class="tb"><span>Visto 22:14</span><span>●</span></div>
+      <div class="tb"><span>¿Qué quiso decir?</span><span>●</span></div>
+      <div class="tb"><span>¿Le escribo?</span><span>●</span></div>
+      <div class="tb"><span>Historia a medias</span><span>●</span></div>
+      <div style="font-size:16px;font-weight:800;color:#fda4af;">RAM MENTAL: 92%</div>
+      <div id="bat"><div id="bf"></div></div>
+    </div>
+    <div id="pr" class="pan" data-layout-ignore>
+      <div class="pt" style="color:#6ee7b7;">CLARO · CERRADO</div>
+      <div style="display:flex;justify-content:center;margin:28px 0;"><img src="assets/stickers/check.png" width="92" height="92" alt="" style="display:block;width:92px;height:92px;object-fit:contain;filter:drop-shadow(0 10px 20px rgba(0,0,0,0.46));"/></div>
+      <div class="tb" style="border:1.5px solid #34d399;"><span>Jueves · 18:00</span><span>✓</span></div>
+      <div style="margin-top:auto;font-size:16px;font-weight:800;color:#6ee7b7;text-align:center;">CALMA MENTAL</div>
+    </div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#bf", { scaleX: 0.2, transformOrigin: "left center" }, { scaleX: 1, duration: 1.6, ease: "power2.out" }, 0.3);
+      tl.fromTo("#pl", { x: -30, opacity: 0 }, { x: 0, opacity: 1, duration: 0.5 }, 0.1);
+      tl.fromTo("#pr", { x: 30, opacity: 0 }, { x: 0, opacity: 1, duration: 0.5 }, 0.6);
+      window.__timelines["s04"] = tl; tl.seek(0);
+    })();
+  </script>
+</template>

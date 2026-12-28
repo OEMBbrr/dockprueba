@@ -1,0 +1,24 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: linear-gradient(180deg,#120e29,#0a0818); font-family: "Outfit", sans-serif; color: #f8fafc; }
+    #hdr { position: absolute; left: 48px; right: 48px; top: 86px; text-align: center; font-size: 34px; font-weight: 900; }
+    .st { position: absolute; border-radius: 16px 16px 0 0; border-top: 5px solid #a78bfa; padding: 14px 18px; font-weight: 800; font-size: 20px; text-align: center; }
+    #st1 { left: 52px; top: 615px; width: 196px; height: 140px; background: rgba(96,165,250,0.20); border-color: #60a5fa; }
+    #st2 { left: 262px; top: 475px; width: 196px; height: 280px; background: rgba(167,139,250,0.24); border-color: #a78bfa; }
+    #st3 { left: 472px; top: 335px; width: 196px; height: 420px; background: rgba(244,114,182,0.28); border-color: #f472b6; }
+    .si { display: flex; justify-content: center; margin-bottom: 8px; }
+  </style>
+  <div id="root" data-composition-id="s04" data-width="720" data-height="1280">
+    <div id="hdr" data-layout-ignore>3 escalones de intimidad</div>
+    <div id="st1" class="st" data-layout-ignore><div class="si"><img src="assets/stickers/question.png" width="46" height="46" alt="" style="display:block;width:46px;height:46px;object-fit:contain;filter:drop-shadow(0 10px 20px rgba(0,0,0,0.46));"/></div>1–12<br/>Ligero</div>
+    <div id="st2" class="st" data-layout-ignore><div class="si"><img src="assets/stickers/compass.png" width="46" height="46" alt="" style="display:block;width:46px;height:46px;object-fit:contain;filter:drop-shadow(0 10px 20px rgba(0,0,0,0.46));"/></div>13–24<br/>Personal</div>
+    <div id="st3" class="st" data-layout-ignore><div class="si"><img src="assets/stickers/heart.png" width="46" height="46" alt="" style="display:block;width:46px;height:46px;object-fit:contain;filter:drop-shadow(0 10px 20px rgba(0,0,0,0.46));"/></div>25–36<br/>Espejo</div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      ["#st1","#st2","#st3"].forEach((s, i) => tl.fromTo(s, { y: 90, opacity: 0 }, { y: 0, opacity: 1, duration: 0.65, ease: "back.out(1.5)" }, 0.35 + i * 0.7));
+      window.__timelines["s04"] = tl; tl.seek(0);
+    })();
+  </script>
+</template>

@@ -1,0 +1,36 @@
+<template><style>
+      #root{position:absolute;inset:0;overflow:hidden;background:radial-gradient(circle at 50% 42%,#241b40,#080b16 78%);font-family:"Outfit",sans-serif;color:#f8fafc;}
+      #hdr{position:absolute;left:44px;right:44px;top:88px;text-align:center;font-size:36px;font-weight:900;line-height:1.1;z-index:8;}
+      #tag{position:absolute;left:50%;top:640px;transform:translateX(-50%);padding:12px 28px;border-radius:999px;background:rgba(120,53,15,0.92);border:2.5px solid #fbbf24;font-size:23px;font-weight:900;color:#fef3c7;opacity:0;white-space:nowrap;box-shadow:0 16px 32px rgba(0,0,0,0.45);}
+      #vig{position:absolute;inset:0;box-shadow:inset 0 0 140px rgba(0,0,0,0.62);pointer-events:none;z-index:9;}
+    </style><div id="root" data-composition-id="q06" data-width="720" data-height="1280">
+      <div id="hdr" data-layout-ignore>Señal de confianza mutua</div>
+      <svg viewBox="0 0 720 1280" width="720" height="1280" style="position:absolute;inset:0;" data-layout-ignore>
+        <defs>
+          <radialGradient id="q6-g" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#fde68a" stop-opacity="0.72"/><stop offset="100%" stop-color="#fbbf24" stop-opacity="0"/></radialGradient>
+        </defs>
+        <!-- Órbitas de fondo concéntricas -->
+        <circle cx="360" cy="435" r="245" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="2" stroke-dasharray="8 8"/>
+        <circle cx="360" cy="435" r="185" fill="none" stroke="rgba(251,191,36,0.12)" stroke-width="2"/>
+        <line x1="80" y1="435" x2="640" y2="435" stroke="rgba(255,255,255,0.08)" stroke-width="2"/>
+        <!-- Resplandor del núcleo -->
+        <circle id="halo" cx="360" cy="435" r="135" fill="url(#q6-g)" opacity="0"/>
+        <g id="o1"><circle cx="215" cy="435" r="112" fill="rgba(56,189,248,0.18)" stroke="#38bdf8" stroke-width="5"/><text x="172" y="446" fill="#bae6fd" font-size="32" font-weight="900" text-anchor="middle">YO</text></g>
+        <g id="o2"><circle cx="505" cy="435" r="112" fill="rgba(244,114,182,0.18)" stroke="#f472b6" stroke-width="5"/><text x="548" y="446" fill="#fbcfe8" font-size="32" font-weight="900" text-anchor="middle">TÚ</text></g>
+        <circle id="core" cx="360" cy="435" r="56" fill="#fbbf24" opacity="0"/>
+        <circle id="sp1" cx="250" cy="435" r="14" fill="#7dd3fc" opacity="0"/>
+        <circle id="sp2" cx="470" cy="435" r="14" fill="#f9a8d4" opacity="0"/>
+      </svg>
+      <div id="tag" data-layout-ignore>CONFIANZA MUTUA</div>
+      <div id="vig" data-layout-ignore></div>
+    </div><script>
+      const tl=gsap.timeline({paused:true});
+      tl.fromTo("#sp1",{x:0,opacity:0},{x:110,opacity:1,duration:1.0,ease:"power2.inOut",immediateRender:false},0.8);
+      tl.fromTo("#sp2",{x:0,opacity:0},{x:-110,opacity:1,duration:1.0,ease:"power2.inOut",immediateRender:false},1.6);
+      tl.to("#o1",{x:95,duration:2.2,ease:"power2.inOut"},3.2);
+      tl.to("#o2",{x:-95,duration:2.2,ease:"power2.inOut"},3.2);
+      tl.fromTo("#halo",{scale:0.4,opacity:0,svgOrigin:"360 435"},{scale:1.2,opacity:1,duration:0.9,ease:"power2.out",immediateRender:false},4.7);
+      tl.fromTo("#core",{scale:0.2,opacity:0,svgOrigin:"360 435"},{scale:1.12,opacity:0.95,duration:0.8,ease:"back.out(1.7)",immediateRender:false},4.8);
+      tl.fromTo("#tag",{y:24,opacity:0},{y:0,opacity:1,duration:0.5,ease:"back.out(1.5)",immediateRender:false},5.2);
+      window.__timelines["q06"]=tl;tl.seek(0);
+    </script></template>

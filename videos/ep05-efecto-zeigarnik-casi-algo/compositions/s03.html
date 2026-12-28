@@ -1,0 +1,35 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #f7efe3; font-family: "Outfit", sans-serif; color: #1c120d; }
+    #w3 { position: absolute; inset: 0; width: 720px; height: 1280px; }
+    #hdr { position: absolute; left: 48px; right: 48px; top: 68px; text-align: center; z-index: 8; }
+    #hk { display: inline-block; padding: 6px 18px; border-radius: 999px; background: #1c120d; color: #fde68a; font-size: 19px; font-weight: 800; }
+    #ht { font-size: 34px; font-weight: 900; margin-top: 10px; }
+    #fl { position: absolute; left: 52px; right: 52px; top: 204px; display: flex; flex-direction: column; gap: 14px; z-index: 9; }
+    .fr { display: flex; align-items: center; gap: 18px; background: #ffffff; border: 2px solid rgba(28,18,13,0.10); border-radius: 20px; padding: 10px 18px; box-shadow: 0 10px 22px rgba(28,18,13,0.08); opacity: 0; }
+    .fr.win { border-color: #d97706; background: #fffbeb; }
+    .ft { font-size: 24px; font-weight: 800; }
+    .fs { font-size: 17px; color: #57534e; font-weight: 600; }
+    #res { position: absolute; left: 40px; right: 40px; top: 965px; text-align: center; font-size: 21px; font-weight: 800; color: #9a3412; background: rgba(251,191,36,0.22); border: 2px solid #d97706; border-radius: 16px; padding: 14px 16px; z-index: 9; opacity: 0; }
+  </style>
+  <div id="root" data-composition-id="s03" data-width="720" data-height="1280">
+    <svg id="w3" viewBox="0 0 720 1280"></svg>
+    <div id="hdr" data-layout-ignore><div id="hk">RESPUESTA: B</div><div id="ht">Por qué funciona</div></div>
+    <div id="fl" data-layout-ignore>
+      <div id="f1" class="fr"><img src="assets/stickers/warning.png" width="56" height="56" alt="" style="display:block;width:56px;height:56px;object-fit:contain;filter:drop-shadow(0 10px 20px rgba(0,0,0,0.46));"/><div><div class="ft">1. Historia sin final</div><div class="fs">Un mensaje ambiguo o un adiós seco</div></div></div>
+      <div id="f2" class="fr"><img src="assets/stickers/brain.png" width="56" height="56" alt="" style="display:block;width:56px;height:56px;object-fit:contain;filter:drop-shadow(0 10px 20px rgba(0,0,0,0.46));"/><div><div class="ft">2. Pestaña abierta</div><div class="fs">Tu mente gasta energía buscando cierre</div></div></div>
+      <div id="f3" class="fr"><img src="assets/stickers/anxious.png" width="56" height="56" alt="" style="display:block;width:56px;height:56px;object-fit:contain;filter:drop-shadow(0 10px 20px rgba(0,0,0,0.46));"/><div><div class="ft">3. Bucle mental</div><div class="fs">Confundes obsesión con amor real</div></div></div>
+      <div id="f4" class="fr win"><img src="assets/stickers/check.png" width="56" height="56" alt="" style="display:block;width:56px;height:56px;object-fit:contain;filter:drop-shadow(0 10px 20px rgba(0,0,0,0.46));"/><div><div class="ft">4. Dos usos opuestos</div><div class="fs">Dejar ganas sanas vs cerrar ciclos</div></div></div>
+    </div>
+    <div id="res" data-layout-ignore>Efecto Zeigarnik: las tareas incompletas dominan la memoria</div>
+  </div>
+  <script>
+    (function () {
+      document.getElementById("w3").innerHTML = window.Sets.svgCreamLab("w3");
+      const tl = gsap.timeline({ paused: true });
+      ["#f1","#f2","#f3","#f4"].forEach((s, i) => tl.fromTo(s, { opacity: 0, x: i % 2 === 0 ? -36 : 36 }, { opacity: 1, x: 0, duration: 0.5, ease: "back.out(1.4)", immediateRender: false }, 0.5 + i * 4.63));
+      tl.fromTo("#res", { opacity: 0, y: 18 }, { opacity: 1, y: 0, duration: 0.45, ease: "expo.out", immediateRender: false }, 17.55);
+      window.__timelines["s03"] = tl; tl.seek(0);
+    })();
+  </script>
+</template>

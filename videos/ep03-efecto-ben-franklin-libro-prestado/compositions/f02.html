@@ -1,0 +1,63 @@
+<template><style>
+      #root{position:absolute;inset:0;overflow:hidden;background:#101725;font-family:"Outfit",sans-serif;color:#f5ece0;}
+      #badge{position:absolute;left:50%;top:82px;transform:translateX(-50%);padding:9px 24px;border-radius:999px;background:rgba(15,23,42,0.88);border:2px solid #fbbf24;font-family:"JetBrains Mono",monospace;font-size:21px;font-weight:800;letter-spacing:0.08em;white-space:nowrap;z-index:8;}
+      #rival-tag{position:absolute;right:52px;top:372px;padding:9px 20px;border-radius:12px;background:#7f1d1d;border:3px solid #f87171;font-family:"JetBrains Mono",monospace;font-size:22px;font-weight:900;color:#fecaca;transform:rotate(8deg);opacity:0;z-index:9;}
+      #frank-tag{position:absolute;left:52px;top:372px;padding:8px 18px;border-radius:12px;background:rgba(120,53,15,0.92);border:2.5px solid #fbbf24;font-family:"JetBrains Mono",monospace;font-size:19px;font-weight:900;color:#fef3c7;opacity:0;z-index:9;}
+      #cam{position:absolute;inset:0;transform-origin:50% 60%;}
+      #vig{position:absolute;inset:0;box-shadow:inset 0 0 130px rgba(0,0,0,0.62);pointer-events:none;z-index:8;}
+    </style><div id="root" data-composition-id="f02" data-width="720" data-height="1280">
+      <div id="badge" data-layout-ignore>FILADELFIA · 1736</div>
+      <div id="frank-tag" data-layout-ignore>FRANKLIN</div>
+      <div id="rival-tag" data-layout-ignore>RIVAL</div>
+      <div id="cam"><svg id="f2s" viewBox="0 0 720 1280" width="720" height="1280"></svg></div>
+      <div id="vig" data-layout-ignore></div>
+    </div><script>
+      const R=window.Rig;
+      let bg=`<defs>
+          <radialGradient id="cg" cx="50%" cy="38%" r="52%"><stop offset="0%" stop-color="#fbbf24" stop-opacity="0.34"/><stop offset="100%" stop-color="#fbbf24" stop-opacity="0"/></radialGradient>
+          <linearGradient id="winSky" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#0b132b"/><stop offset="100%" stop-color="#1e293b"/></linearGradient>
+        </defs>
+        <rect width="720" height="1280" fill="#182235"/>
+        <circle cx="360" cy="480" r="340" fill="url(#cg)"/>
+        <!-- Ventanal colonial con parteluces y luna -->
+        <path d="M120,760 L120,295 Q360,138 600,295 L600,760 Z" fill="url(#winSky)" stroke="#6b4426" stroke-width="12"/>
+        <circle cx="465" cy="290" r="30" fill="#fef3c7" opacity="0.72"/>
+        <g stroke="#5c3a21" stroke-width="5" opacity="0.85">
+          <line x1="360" y1="168" x2="360" y2="760"/><line x1="240" y1="225" x2="240" y2="760"/><line x1="480" y1="225" x2="480" y2="760"/>
+          <line x1="120" y1="380" x2="600" y2="380"/><line x1="120" y1="540" x2="600" y2="540"/>
+        </g>
+        <!-- Piso de tablones de roble con perspectiva -->
+        <rect x="0" y="900" width="720" height="380" fill="#231710"/>
+        <line x1="0" y1="900" x2="720" y2="900" stroke="#8a5a32" stroke-width="4"/>
+        <g stroke="rgba(255,255,255,0.06)" stroke-width="2"><line x1="180" y1="900" x2="0" y2="1280"/><line x1="360" y1="900" x2="360" y2="1280"/><line x1="540" y1="900" x2="720" y2="1280"/></g>
+        <!-- Columnas estriadas -->
+        <rect x="28" y="205" width="64" height="695" fill="#3a2618"/><rect x="44" y="205" width="10" height="695" fill="#4f331f"/><rect x="70" y="205" width="8" height="695" fill="#291a10"/>
+        <rect x="628" y="205" width="64" height="695" fill="#3a2618"/><rect x="644" y="205" width="10" height="695" fill="#4f331f"/><rect x="670" y="205" width="8" height="695" fill="#291a10"/>
+        <rect x="18" y="192" width="84" height="24" rx="4" fill="#6b4426"/><rect x="618" y="192" width="84" height="24" rx="4" fill="#6b4426"/>
+        <rect x="18" y="886" width="84" height="20" rx="4" fill="#6b4426"/><rect x="618" y="886" width="84" height="20" rx="4" fill="#6b4426"/>
+        <!-- Candelabro central de techo -->
+        <line x1="360" y1="0" x2="360" y2="196" stroke="#b45309" stroke-width="4"/>
+        <path d="M296,214 Q360,240 424,214" fill="none" stroke="#d97706" stroke-width="5"/>
+        <circle cx="300" cy="206" r="14" fill="rgba(251,191,36,0.28)"/><circle cx="360" cy="212" r="16" fill="rgba(251,191,36,0.34)"/><circle cx="420" cy="206" r="14" fill="rgba(251,191,36,0.28)"/>
+        <ellipse cx="300" cy="206" rx="4" ry="7" fill="#fde68a"/><ellipse cx="360" cy="210" rx="4" ry="8" fill="#fef3c7"/><ellipse cx="420" cy="206" rx="4" ry="7" fill="#fde68a"/>
+        <!-- Sombras en el suelo -->
+        <ellipse cx="215" cy="903" rx="68" ry="12" fill="rgba(0,0,0,0.52)"/><ellipse cx="515" cy="903" rx="68" ry="12" fill="rgba(0,0,0,0.52)"/>
+        <!-- Atriles con velas -->
+        <rect x="115" y="720" width="90" height="180" rx="6" fill="#4f311b" stroke="#26170c" stroke-width="3"/>
+        <rect x="515" y="720" width="90" height="180" rx="6" fill="#4f311b" stroke="#26170c" stroke-width="3"/>
+        <g id="f2-flames"><circle cx="160" cy="696" r="28" fill="rgba(251,191,36,0.32)"/><rect x="155" y="698" width="10" height="24" fill="#f5ece0"/><ellipse cx="160" cy="690" rx="5" ry="9" fill="#fde68a"/>
+        <circle cx="560" cy="696" r="28" fill="rgba(251,191,36,0.32)"/><rect x="555" y="698" width="10" height="24" fill="#f5ece0"/><ellipse cx="560" cy="690" rx="5" ry="9" fill="#fde68a"/></g>`;
+      document.getElementById("f2s").innerHTML=bg+
+        R.svgCharacter("f2fr","mateo",{x:215,y:815,facing:1,scale:0.94})+
+        `<g style="filter:saturate(0.18) brightness(0.92);">`+
+        R.svgCharacter("f2rv","diego",{x:515,y:815,facing:1,scale:0.94})+`</g>`;
+      const tl=gsap.timeline({paused:true});
+      R.setMood(tl,"f2fr",0.1,"calm");R.setMood(tl,"f2rv",0.1,"cocky");
+      R.addBreath(tl,"f2fr",0,11.0,3.0,0.016);R.addBreath(tl,"f2rv",0,11.0,2.2,0.018);
+      R.addBlinks(tl,"f2fr",[1.8,5.2,8.4]);R.addBlinks(tl,"f2rv",[2.4,6.1]);
+      tl.fromTo("#cam",{scale:1.0},{scale:1.08,duration:10.0,ease:"sine.inOut"},0);
+      tl.fromTo("#frank-tag",{y:-16,opacity:0},{y:0,opacity:1,duration:0.45,ease:"expo.out",immediateRender:false},0.8);
+      tl.fromTo("#rival-tag",{scale:2.2,opacity:0},{scale:1,opacity:1,duration:0.35,ease:"back.out(1.7)",immediateRender:false},2.2);
+      tl.to("#f2fr-arm-front",{rotation:-22,duration:0.6,ease:"sine.inOut",svgOrigin:"-14 -130"},5.6);
+      window.__timelines["f02"]=tl;tl.seek(0);
+    </script></template>

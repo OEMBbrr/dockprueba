@@ -1,0 +1,68 @@
+<template><style>
+      #root{position:absolute;inset:0;overflow:hidden;background:#1a110b;font-family:"Outfit",sans-serif;color:#fef3c7;}
+      #tt{position:absolute;left:54px;top:378px;width:278px;height:186px;border-radius:16px;background:linear-gradient(180deg,#3d2616,#26180f);border:4px solid #8a5a32;box-shadow:0 22px 42px rgba(0,0,0,0.62);z-index:6;}
+      #choices{position:absolute;left:54px;top:292px;display:flex;gap:14px;z-index:8;}
+      .ch{padding:9px 18px;border-radius:14px;background:rgba(251,191,36,0.18);border:2.5px solid #fbbf24;font-family:"JetBrains Mono",monospace;font-size:20px;font-weight:900;color:#fde68a;box-shadow:0 10px 22px rgba(0,0,0,0.45);}
+      #hdr{position:absolute;left:44px;right:44px;top:84px;text-align:center;font-family:"JetBrains Mono",monospace;font-size:21px;font-weight:900;color:#fbbf24;letter-spacing:0.1em;z-index:8;}
+      #vig{position:absolute;inset:0;box-shadow:inset 0 0 130px rgba(0,0,0,0.62);pointer-events:none;z-index:9;}
+    </style><div id="root" data-composition-id="f08" data-width="720" data-height="1280">
+      <div id="hdr" data-layout-ignore>PEDIR UN CRITERIO PEQUEÑO</div>
+      <!-- Sala cálida con repisa de vinilos, lámpara colgante, credenza de nogal y suelo -->
+      <svg viewBox="0 0 720 1280" width="720" height="1280" style="position:absolute;inset:0;z-index:2;" data-layout-ignore>
+        <defs>
+          <radialGradient id="f8-sp" cx="62%" cy="32%" r="54%"><stop offset="0%" stop-color="#fbbf24" stop-opacity="0.32"/><stop offset="100%" stop-color="#fbbf24" stop-opacity="0"/></radialGradient>
+        </defs>
+        <rect width="720" height="924" fill="#23160f"/>
+        <rect width="720" height="924" fill="url(#f8-sp)"/>
+        <!-- Paneles de madera vertical -->
+        <g stroke="rgba(255,255,255,0.04)" stroke-width="2">
+          <line x1="90" y1="0" x2="90" y2="924"/><line x1="180" y1="0" x2="180" y2="924"/><line x1="270" y1="0" x2="270" y2="924"/><line x1="360" y1="0" x2="360" y2="924"/><line x1="450" y1="0" x2="450" y2="924"/><line x1="540" y1="0" x2="540" y2="924"/><line x1="630" y1="0" x2="630" y2="924"/>
+        </g>
+        <!-- Estante con portadas de discos arriba izquierda -->
+        <rect x="46" y="264" width="308" height="12" rx="4" fill="#6b4426"/>
+        <rect x="64" y="168" width="94" height="96" rx="6" fill="#1e3a5f" stroke="#7dd3fc" stroke-width="3"/>
+        <circle cx="111" cy="216" r="24" fill="#0f172a"/><circle cx="111" cy="216" r="7" fill="#fbbf24"/>
+        <rect x="176" y="168" width="94" height="96" rx="6" fill="#7c2d12" stroke="#fdba74" stroke-width="3"/>
+        <circle cx="223" cy="216" r="24" fill="#0f172a"/><circle cx="223" cy="216" r="7" fill="#34d399"/>
+        <!-- Lámpara colgante cálida sobre Mateo -->
+        <line x1="510" y1="0" x2="510" y2="176" stroke="#b45309" stroke-width="4"/>
+        <path d="M446,216 Q510,168 574,216 Z" fill="#92400e" stroke="#fbbf24" stroke-width="3"/>
+        <ellipse cx="510" cy="218" rx="34" ry="8" fill="#fef3c7"/>
+        <!-- Credenza de nogal donde apoya realmente el tocadiscos -->
+        <rect x="34" y="564" width="322" height="222" rx="10" fill="#4f311b" stroke="#26170c" stroke-width="5"/>
+        <rect x="50" y="582" width="138" height="186" rx="6" fill="#3a2313" stroke="#785130" stroke-width="3"/>
+        <rect x="202" y="582" width="138" height="186" rx="6" fill="#3a2313" stroke="#785130" stroke-width="3"/>
+        <circle cx="168" cy="675" r="7" fill="#fbbf24"/><circle cx="222" cy="675" r="7" fill="#fbbf24"/>
+        <rect x="64" y="786" width="18" height="138" fill="#29180d"/><rect x="306" y="786" width="18" height="138" fill="#29180d"/>
+        <!-- Suelo cálido de madera -->
+        <rect x="0" y="924" width="720" height="356" fill="#170e09"/>
+        <line x1="0" y1="924" x2="720" y2="924" stroke="#785130" stroke-width="4"/>
+        <ellipse cx="505" cy="928" rx="90" ry="15" fill="rgba(0,0,0,0.6)"/>
+      </svg>
+      <div id="choices" data-layout-ignore><div id="ch1" class="ch">PISTA A</div><div id="ch2" class="ch">PISTA B</div></div>
+      <div id="tt" data-layout-ignore>
+        <svg viewBox="0 0 278 186" width="278" height="186">
+          <g id="disc"><circle cx="110" cy="93" r="74" fill="#0f172a" stroke="#475569" stroke-width="5"/><circle cx="110" cy="93" r="54" fill="none" stroke="rgba(255,255,255,0.14)" stroke-width="2"/><circle cx="110" cy="93" r="38" fill="none" stroke="rgba(255,255,255,0.14)" stroke-width="2"/><circle cx="110" cy="93" r="22" fill="#fbbf24"/><line x1="98" y1="84" x2="122" y2="102" stroke="#78350f" stroke-width="3"/><circle cx="110" cy="93" r="6" fill="#0f172a"/></g>
+          <circle cx="228" cy="34" r="14" fill="#64748b" stroke="#cbd5e1" stroke-width="3"/>
+          <line x1="228" y1="34" x2="176" y2="104" stroke="#e2e8f0" stroke-width="6" stroke-linecap="round"/>
+          <rect x="166" y="96" width="14" height="18" rx="3" fill="#fbbf24" transform="rotate(34 173 105)"/>
+          <circle cx="228" cy="146" r="10" fill="#d97706" stroke="#fde68a" stroke-width="2"/>
+          <circle cx="204" cy="146" r="4" fill="#34d399"/>
+        </svg>
+      </div>
+      <svg id="f8s" viewBox="0 0 720 1280" width="720" height="1280" style="position:absolute;inset:0;z-index:5;"></svg>
+      <div id="vig" data-layout-ignore></div>
+    </div><script>
+      const R=window.Rig;
+      document.getElementById("f8s").innerHTML=R.svgCharacter("f8m","mateo",{x:505,y:825,facing:-1,scale:1.12});
+      const tl=gsap.timeline({paused:true});
+      R.setMood(tl,"f8m",0.05,"engaged");
+      R.addBreath(tl,"f8m",0,6.0,3.0,0.016);
+      R.addBlinks(tl,"f8m",[1.5,4.2]);
+      tl.to("#disc",{rotation:720,duration:6.0,ease:"none",svgOrigin:"110 93"},0);
+      tl.fromTo("#ch1",{scale:0.7,opacity:0},{scale:1,opacity:1,duration:0.4,ease:"back.out(1.6)"},0.9);
+      tl.fromTo("#ch2",{scale:0.7,opacity:0},{scale:1,opacity:1,duration:0.4,ease:"back.out(1.6)"},1.5);
+      R.addLipSync(tl,"f8m",[{"text": "Oye,", "start": 59.2, "end": 59.5}, {"text": "dame", "start": 59.5, "end": 59.75}, {"text": "tu", "start": 59.75, "end": 59.87}, {"text": "criterio:", "start": 59.87, "end": 60.6}, {"text": "entre", "start": 60.6, "end": 60.88}, {"text": "estas", "start": 60.88, "end": 61.12}, {"text": "dos", "start": 61.12, "end": 61.24}, {"text": "canciones,", "start": 61.24, "end": 62.09}, {"text": "¿cuál", "start": 62.09, "end": 62.16}, {"text": "pondrías", "start": 62.16, "end": 62.66}, {"text": "para", "start": 62.66, "end": 62.91}, {"text": "empezar", "start": 62.91, "end": 63.35}, {"text": "la", "start": 63.35, "end": 63.47}, {"text": "noche?", "start": 63.47, "end": 63.54}],59.100,"smile");
+      tl.to("#f8m-arm-front",{rotation:-24,duration:0.45,ease:"back.out(1.4)",svgOrigin:"-14 -130"},0.8);
+      window.__timelines["f08"]=tl;tl.seek(0);
+    </script></template>

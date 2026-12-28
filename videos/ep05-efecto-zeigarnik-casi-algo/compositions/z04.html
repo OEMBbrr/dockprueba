@@ -1,0 +1,31 @@
+<template><style>
+      #root{position:absolute;inset:0;overflow:hidden;background:#0d1324;font-family:"Outfit",sans-serif;color:#f8fafc;}
+      #q{position:absolute;left:44px;right:44px;top:90px;text-align:center;font-size:35px;font-weight:900;line-height:1.1;}
+      .bx{position:absolute;left:50px;right:50px;padding:24px;border-radius:22px;display:flex;flex-direction:column;gap:14px;}
+      #ba{top:235px;background:#1e293b;border:3px solid #64748b;}
+      #bb{top:425px;background:#3a1524;border:3.5px solid #fb7185;}
+      .top-r{display:flex;justify-content:space-between;align-items:center;font-size:26px;font-weight:900;}
+      .tr{height:24px;border-radius:99px;background:rgba(255,255,255,0.12);overflow:hidden;}
+      .fl{height:100%;border-radius:99px;}
+      #cd{position:absolute;left:50%;top:605px;margin-left:-42px;width:84px;height:84px;border-radius:999px;background:#0f172a;border:4px solid #fbbf24;display:flex;align-items:center;justify-content:center;font-family:"JetBrains Mono",monospace;font-size:44px;font-weight:900;color:#fde68a;opacity:0;z-index:9;}
+      #cta{position:absolute;left:50%;top:705px;transform:translateX(-50%);padding:11px 28px;border-radius:999px;background:#fbbf24;color:#111827;font-size:22px;font-weight:900;letter-spacing:0.06em;white-space:nowrap;}
+    </style><div id="root" data-composition-id="z04" data-width="720" data-height="1280">
+      <div id="q" data-layout-ignore>¿Qué retiene más tu memoria?</div>
+      <div id="ba" class="bx" data-layout-ignore><div class="top-r"><span>A · Historia cerrada</span><span style="color:#94a3b8;">100%</span></div><div class="tr"><div class="fl" style="width:100%;background:#64748b;"></div></div></div>
+      <div id="bb" class="bx" data-layout-ignore><div class="top-r"><span>B · Capítulo inconcluso</span><span style="color:#fda4af;">72%…</span></div><div class="tr"><div id="fb" class="fl" style="width:72%;background:linear-gradient(90deg,#fb7185,#fbbf24);"></div></div></div>
+      <div id="cd" data-layout-ignore>3</div>
+      <div id="cta" data-layout-ignore>COMENTA: ¿A o B?</div>
+    </div><script>
+      const tl=gsap.timeline({paused:true});
+      const cd=document.getElementById("cd");
+      tl.fromTo("#ba",{x:-70,opacity:0},{x:0,opacity:1,duration:0.5,ease:"expo.out"},0.25);
+      tl.fromTo("#bb",{x:70,opacity:0},{x:0,opacity:1,duration:0.5,ease:"expo.out"},0.85);
+      tl.fromTo("#cta",{scale:0.7,opacity:0},{scale:1,opacity:1,duration:0.4,ease:"back.out(1.6)"},1.5);
+      // __COUNTDOWN__
+      [[9.99,"3"],[10.59,"2"],[11.19,"1"]].forEach(([t,n])=>{
+        tl.set(cd,{textContent:n},t);
+        tl.fromTo("#cd",{scale:1.4,opacity:0},{scale:1,opacity:1,duration:0.28,ease:"back.out(1.8)",immediateRender:false},t);
+        tl.to("#cta",{scale:1.08,duration:0.22,yoyo:true,repeat:1,ease:"sine.inOut"},t);
+      });
+      window.__timelines["z04"]=tl;tl.seek(0);
+    </script></template>

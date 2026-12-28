@@ -1,0 +1,32 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #0f0d24; font-family: "Outfit", sans-serif; color: #f8fafc; }
+    #w1 { position: absolute; inset: 0; width: 720px; height: 1280px; }
+    #b1 { position: absolute; left: 50%; top: 88px; transform: translateX(-50%); padding: 9px 22px; border-radius: 999px; background: rgba(9,11,16,0.78); border: 2px solid #a78bfa; font-size: 22px; font-weight: 800; letter-spacing: 0.06em; white-space: nowrap; z-index: 8; }
+    #t1 { position: absolute; left: 48px; right: 48px; top: 158px; text-align: center; font-size: 36px; font-weight: 900; line-height: 1.12; text-shadow: 0 8px 26px rgba(0,0,0,0.75); z-index: 8; }
+    #ic1 { position: absolute; left: 50%; top: 318px; margin-left: -58px; z-index: 9; }
+    #ic2 { position: absolute; right: 86px; top: 440px; z-index: 9; opacity: 0; }
+  </style>
+  <div id="root" data-composition-id="s01" data-width="720" data-height="1280">
+    <svg id="w1" viewBox="0 0 720 1280"></svg>
+    <div id="b1" data-layout-ignore>ARON · 1997</div>
+    <div id="t1" data-layout-ignore>El laboratorio de las 36 preguntas</div>
+    <div id="ic1" data-layout-ignore><img src="assets/stickers/question.png" width="116" height="116" alt="" style="display:block;width:116px;height:116px;object-fit:contain;filter:drop-shadow(0 10px 20px rgba(0,0,0,0.46));"/></div>
+    <div id="ic2" data-layout-ignore><img src="assets/stickers/compass.png" width="88" height="88" alt="" style="display:block;width:88px;height:88px;object-fit:contain;filter:drop-shadow(0 10px 20px rgba(0,0,0,0.46));"/></div>
+  </div>
+  <script>
+    (function () {
+      const R = window.Rig, S30 = window.Sets30;
+      document.getElementById("w1").innerHTML = S30["lab_vault"]("w1") +
+        R.svgCharacter("a1-d", "diego", { x: 190, y: 900, facing: 1, scale: 0.88 }) +
+        R.svgCharacter("a1-m", "mateo", { x: 530, y: 900, facing: -1, scale: 0.88 });
+      const tl = gsap.timeline({ paused: true });
+      R.addBreath(tl, "a1-d", 0, 23.996, 2.3, 0.018); R.addBreath(tl, "a1-m", 0, 23.996, 3.0, 0.016);
+      R.setMood(tl, "a1-d", 0.2, "cocky"); R.setMood(tl, "a1-m", 0.2, "calm");
+      tl.fromTo("#ic1", { scale: 0.4, y: 30 }, { scale: 1.05, y: 0, duration: 0.6, ease: "back.out(1.7)" }, 0.3);
+      tl.to("#ic1", { y: -14, duration: 1.8, ease: "sine.inOut" }, 1.1);
+      tl.fromTo("#ic2", { opacity: 0, scale: 0.3, rotation: -18 }, { opacity: 1, scale: 1.05, rotation: 8, duration: 0.5, ease: "back.out(1.7)", immediateRender: false }, 10.08);
+      window.__timelines["s01"] = tl; tl.seek(0);
+    })();
+  </script>
+</template>

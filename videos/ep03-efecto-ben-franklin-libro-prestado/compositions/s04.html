@@ -1,0 +1,24 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: radial-gradient(circle at 50% 35%,#352015,#140c08 78%); font-family: "Outfit", sans-serif; color: #f8fafc; }
+    #hdr { position: absolute; left: 48px; right: 48px; top: 96px; text-align: center; font-size: 34px; font-weight: 900; }
+    .card { position: absolute; left: 56px; right: 56px; border-radius: 24px; padding: 20px 24px; display: flex; align-items: center; gap: 20px; box-shadow: 0 20px 40px rgba(0,0,0,0.45); }
+    #c1 { top: 245px; background: #1e293b; border: 2.5px solid #64748b; }
+    #c2 { top: 470px; background: #3b2316; border: 2.5px solid #fbbf24; }
+    .ct { font-size: 26px; font-weight: 800; line-height: 1.2; }
+    .cs { font-size: 19px; color: #cbd5e1; margin-top: 4px; }
+  </style>
+  <div id="root" data-composition-id="s04" data-width="720" data-height="1280">
+    <div id="hdr" data-layout-ignore>Dos notas sobre el escritorio</div>
+    <div id="c1" class="card" data-layout-ignore><img src="assets/stickers/cross.png" width="68" height="68" alt="" style="display:block;width:68px;height:68px;object-fit:contain;filter:drop-shadow(0 10px 20px rgba(0,0,0,0.46));"/><div><div class="ct">"Yo pago todo, tú no hagas nada"</div><div class="cs">Cero inversión de la otra persona</div></div></div>
+    <div id="c2" class="card" data-layout-ignore><img src="assets/stickers/book.png" width="68" height="68" alt="" style="display:block;width:68px;height:68px;object-fit:contain;filter:drop-shadow(0 10px 20px rgba(0,0,0,0.46));"/><div><div class="ct">"Elige tú la canción de hoy"</div><div class="cs">Un pequeño aporte crea vínculo</div></div></div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#c1", { opacity: 0, x: -40, rotation: -3 }, { opacity: 1, x: 0, rotation: -1, duration: 0.55, ease: "back.out(1.4)" }, 0.4);
+      tl.fromTo("#c2", { opacity: 0, x: 40, rotation: 3 }, { opacity: 1, x: 0, rotation: 1, duration: 0.55, ease: "back.out(1.4)" }, 5.32);
+      window.__timelines["s04"] = tl; tl.seek(0);
+    })();
+  </script>
+</template>

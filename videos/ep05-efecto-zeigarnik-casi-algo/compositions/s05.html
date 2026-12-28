@@ -1,0 +1,24 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: radial-gradient(circle at 50% 34%,#1e1738,#090b14 78%); font-family: "Outfit", sans-serif; color: #f8fafc; }
+    #hdr { position: absolute; left: 48px; right: 48px; top: 96px; text-align: center; font-size: 36px; font-weight: 900; }
+    .tk { position: absolute; left: 68px; right: 68px; border-radius: 20px; padding: 20px 24px; display: flex; align-items: center; gap: 18px; background: #f7efe3; color: #1c120d; border: 3px dashed #94a3b8; }
+    #tk1 { top: 245px; border-color: #f43f5e; }
+    #tk2 { top: 470px; border-color: #10b981; }
+    .tt { font-size: 26px; font-weight: 900; }
+    .ts { font-size: 18px; color: #57534e; font-weight: 700; }
+  </style>
+  <div id="root" data-composition-id="s05" data-width="720" data-height="1280">
+    <div id="hdr" data-layout-ignore>La cuenta del mesero</div>
+    <div id="tk1" class="tk" data-layout-ignore><img src="assets/stickers/warning.png" width="66" height="66" alt="" style="display:block;width:66px;height:66px;object-fit:contain;filter:drop-shadow(0 10px 20px rgba(0,0,0,0.46));"/><div><div class="tt">Cuenta SIN cerrar</div><div class="ts">Se queda grabada en la memoria</div></div></div>
+    <div id="tk2" class="tk" data-layout-ignore><img src="assets/stickers/check.png" width="66" height="66" alt="" style="display:block;width:66px;height:66px;object-fit:contain;filter:drop-shadow(0 10px 20px rgba(0,0,0,0.46));"/><div><div class="tt">Cuenta PAGADA</div><div class="ts">El cerebro la archiva y descansa</div></div></div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#tk1", { opacity: 0, y: 28, rotation: -3 }, { opacity: 1, y: 0, rotation: -1.5, duration: 0.55, ease: "back.out(1.5)" }, 0.3);
+      tl.fromTo("#tk2", { opacity: 0, y: 28, rotation: 3 }, { opacity: 1, y: 0, rotation: 1.5, duration: 0.55, ease: "back.out(1.5)" }, 1.1);
+      window.__timelines["s05"] = tl; tl.seek(0);
+    })();
+  </script>
+</template>

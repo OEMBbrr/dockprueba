@@ -1,0 +1,1246 @@
+{
+  "titulo": "El laboratorio de las 36 preguntas",
+  "motor": "gemini",
+  "sample_rate": 24000,
+  "audio_file": "voz_puro.wav",
+  "total_duration": 84.02,
+  "jumps_gt_15000": 1582,
+  "max_jump": 41866,
+  "reparto": {
+    "diego": {
+      "voz": "Algenib",
+      "modelo": "gemini-3.8-flash-tts"
+    },
+    "mateo": {
+      "voz": "Achird",
+      "modelo": "gemini-3.8-flash-tts"
+    },
+    "narrador": {
+      "voz": "Charon",
+      "modelo": "gemini-3.1-flash-tts-preview"
+    },
+    "sofia": {
+      "voz": "Sulafat",
+      "modelo": "gemini-3.8-flash-tts"
+    }
+  },
+  "escenas": [
+    {
+      "id": "e01",
+      "personaje": "narrador",
+      "acto": "s01",
+      "voz": "Charon",
+      "modelo": "gemini-3.1-flash-tts-preview",
+      "locucion": "¿Se puede acelerar la conexión entre dos desconocidos dentro de un laboratorio en menos de una hora? En 1997, el psicólogo Arthur Aron y su equipo diseñaron tres niveles de preguntas para comprobarlo.",
+      "start": 0.0,
+      "end": 13.64,
+      "duration": 13.64,
+      "pausa_despues": 0.3,
+      "palabras_clave": [],
+      "words": [
+        {
+          "text": "¿Se",
+          "start": 0.04,
+          "end": 0.3
+        },
+        {
+          "text": "puede",
+          "start": 0.3,
+          "end": 0.49
+        },
+        {
+          "text": "acelerar",
+          "start": 0.49,
+          "end": 0.98
+        },
+        {
+          "text": "la",
+          "start": 0.98,
+          "end": 1.1
+        },
+        {
+          "text": "conexión",
+          "start": 1.1,
+          "end": 1.64
+        },
+        {
+          "text": "entre",
+          "start": 1.64,
+          "end": 2.05
+        },
+        {
+          "text": "dos",
+          "start": 2.05,
+          "end": 2.26
+        },
+        {
+          "text": "desconocidos",
+          "start": 2.26,
+          "end": 3.08
+        },
+        {
+          "text": "dentro",
+          "start": 3.08,
+          "end": 3.54
+        },
+        {
+          "text": "de",
+          "start": 3.54,
+          "end": 3.6
+        },
+        {
+          "text": "un",
+          "start": 3.6,
+          "end": 3.74
+        },
+        {
+          "text": "laboratorio",
+          "start": 3.74,
+          "end": 4.54
+        },
+        {
+          "text": "en",
+          "start": 4.54,
+          "end": 4.66
+        },
+        {
+          "text": "menos",
+          "start": 4.66,
+          "end": 5.04
+        },
+        {
+          "text": "de",
+          "start": 5.04,
+          "end": 5.16
+        },
+        {
+          "text": "una",
+          "start": 5.16,
+          "end": 5.4
+        },
+        {
+          "text": "hora?",
+          "start": 5.4,
+          "end": 5.92
+        },
+        {
+          "text": "En",
+          "start": 6.32,
+          "end": 6.36
+        },
+        {
+          "text": "1997,",
+          "start": 6.36,
+          "end": 8.37
+        },
+        {
+          "text": "el",
+          "start": 8.37,
+          "end": 8.46
+        },
+        {
+          "text": "psicólogo",
+          "start": 8.46,
+          "end": 9.06
+        },
+        {
+          "text": "Arthur",
+          "start": 9.06,
+          "end": 9.5
+        },
+        {
+          "text": "Aron",
+          "start": 9.5,
+          "end": 9.86
+        },
+        {
+          "text": "y",
+          "start": 9.86,
+          "end": 9.94
+        },
+        {
+          "text": "su",
+          "start": 9.94,
+          "end": 10.14
+        },
+        {
+          "text": "equipo",
+          "start": 10.14,
+          "end": 10.74
+        },
+        {
+          "text": "diseñaron",
+          "start": 10.74,
+          "end": 11.32
+        },
+        {
+          "text": "tres",
+          "start": 11.32,
+          "end": 11.58
+        },
+        {
+          "text": "niveles",
+          "start": 11.58,
+          "end": 12.03
+        },
+        {
+          "text": "de",
+          "start": 12.03,
+          "end": 12.76
+        },
+        {
+          "text": "preguntas",
+          "start": 12.76,
+          "end": 12.82
+        },
+        {
+          "text": "para",
+          "start": 12.82,
+          "end": 13.06
+        },
+        {
+          "text": "comprobarlo.",
+          "start": 13.06,
+          "end": 13.74
+        }
+      ],
+      "whisper_sim": 0.955
+    },
+    {
+      "id": "e02",
+      "personaje": "narrador",
+      "acto": "s01",
+      "voz": "Charon",
+      "modelo": "gemini-3.1-flash-tts-preview",
+      "locucion": "Nada de frases de seducción ni trucos de película. Solo dos personas sentadas, un sobre tras otro… y una regla de oro: responder ambos al mismo nivel de honestidad.",
+      "start": 13.94,
+      "end": 25.0,
+      "duration": 11.06,
+      "pausa_despues": 0.3,
+      "palabras_clave": [],
+      "words": [
+        {
+          "text": "Nada",
+          "start": 13.94,
+          "end": 14.05
+        },
+        {
+          "text": "de",
+          "start": 14.05,
+          "end": 14.22
+        },
+        {
+          "text": "frases",
+          "start": 14.22,
+          "end": 14.62
+        },
+        {
+          "text": "de",
+          "start": 14.62,
+          "end": 14.76
+        },
+        {
+          "text": "seducción",
+          "start": 14.76,
+          "end": 15.41
+        },
+        {
+          "text": "ni",
+          "start": 15.41,
+          "end": 15.55
+        },
+        {
+          "text": "trucos",
+          "start": 15.55,
+          "end": 15.98
+        },
+        {
+          "text": "de",
+          "start": 15.98,
+          "end": 16.18
+        },
+        {
+          "text": "película.",
+          "start": 16.18,
+          "end": 16.92
+        },
+        {
+          "text": "Solo",
+          "start": 16.92,
+          "end": 17.24
+        },
+        {
+          "text": "dos",
+          "start": 17.24,
+          "end": 17.49
+        },
+        {
+          "text": "personas",
+          "start": 17.49,
+          "end": 18.15
+        },
+        {
+          "text": "sentadas,",
+          "start": 18.15,
+          "end": 19.01
+        },
+        {
+          "text": "un",
+          "start": 19.01,
+          "end": 19.2
+        },
+        {
+          "text": "sobre",
+          "start": 19.2,
+          "end": 19.7
+        },
+        {
+          "text": "tras",
+          "start": 19.7,
+          "end": 20.12
+        },
+        {
+          "text": "otro…",
+          "start": 20.12,
+          "end": 20.53
+        },
+        {
+          "text": "y",
+          "start": 20.53,
+          "end": 20.62
+        },
+        {
+          "text": "una",
+          "start": 20.62,
+          "end": 20.91
+        },
+        {
+          "text": "regla",
+          "start": 20.91,
+          "end": 21.39
+        },
+        {
+          "text": "de",
+          "start": 21.39,
+          "end": 21.66
+        },
+        {
+          "text": "oro:",
+          "start": 21.66,
+          "end": 21.92
+        },
+        {
+          "text": "responder",
+          "start": 22.24,
+          "end": 22.68
+        },
+        {
+          "text": "ambos",
+          "start": 22.68,
+          "end": 23.1
+        },
+        {
+          "text": "al",
+          "start": 23.1,
+          "end": 23.27
+        },
+        {
+          "text": "mismo",
+          "start": 23.27,
+          "end": 23.69
+        },
+        {
+          "text": "nivel",
+          "start": 23.69,
+          "end": 24.11
+        },
+        {
+          "text": "de",
+          "start": 24.11,
+          "end": 24.29
+        },
+        {
+          "text": "honestidad.",
+          "start": 24.29,
+          "end": 25.1
+        }
+      ],
+      "whisper_sim": 0.949
+    },
+    {
+      "id": "e03",
+      "personaje": "narrador",
+      "acto": "s02",
+      "voz": "Charon",
+      "modelo": "gemini-3.1-flash-tts-preview",
+      "locucion": "Las primeras doce preguntas abrían el juego con curiosidad ligera. Las siguientes doce entraban en recuerdos, sueños y momentos difíciles. Las últimas doce hacían que cada uno se sintiera realmente visto por el otro.",
+      "start": 25.3,
+      "end": 39.26,
+      "duration": 13.96,
+      "pausa_despues": 0.3,
+      "palabras_clave": [],
+      "words": [
+        {
+          "text": "Las",
+          "start": 25.3,
+          "end": 25.36
+        },
+        {
+          "text": "primeras",
+          "start": 25.36,
+          "end": 25.88
+        },
+        {
+          "text": "doce",
+          "start": 25.88,
+          "end": 26.08
+        },
+        {
+          "text": "preguntas",
+          "start": 26.08,
+          "end": 26.73
+        },
+        {
+          "text": "abrían",
+          "start": 26.73,
+          "end": 27.14
+        },
+        {
+          "text": "el",
+          "start": 27.14,
+          "end": 27.33
+        },
+        {
+          "text": "juego",
+          "start": 27.33,
+          "end": 27.6
+        },
+        {
+          "text": "con",
+          "start": 27.6,
+          "end": 27.8
+        },
+        {
+          "text": "curiosidad",
+          "start": 27.8,
+          "end": 28.46
+        },
+        {
+          "text": "ligera.",
+          "start": 28.46,
+          "end": 29.12
+        },
+        {
+          "text": "Las",
+          "start": 29.48,
+          "end": 29.74
+        },
+        {
+          "text": "siguientes",
+          "start": 29.74,
+          "end": 30.39
+        },
+        {
+          "text": "doce",
+          "start": 30.39,
+          "end": 30.75
+        },
+        {
+          "text": "entraban",
+          "start": 30.75,
+          "end": 31.33
+        },
+        {
+          "text": "en",
+          "start": 31.33,
+          "end": 31.49
+        },
+        {
+          "text": "recuerdos,",
+          "start": 31.49,
+          "end": 32.27
+        },
+        {
+          "text": "sueños",
+          "start": 32.27,
+          "end": 32.71
+        },
+        {
+          "text": "y",
+          "start": 32.71,
+          "end": 32.78
+        },
+        {
+          "text": "momentos",
+          "start": 32.78,
+          "end": 33.37
+        },
+        {
+          "text": "difíciles.",
+          "start": 33.37,
+          "end": 34.32
+        },
+        {
+          "text": "Las",
+          "start": 34.64,
+          "end": 34.68
+        },
+        {
+          "text": "últimas",
+          "start": 34.68,
+          "end": 35.09
+        },
+        {
+          "text": "doce",
+          "start": 35.09,
+          "end": 35.47
+        },
+        {
+          "text": "hacían",
+          "start": 35.47,
+          "end": 35.93
+        },
+        {
+          "text": "que",
+          "start": 35.93,
+          "end": 36.16
+        },
+        {
+          "text": "cada",
+          "start": 36.16,
+          "end": 36.49
+        },
+        {
+          "text": "uno",
+          "start": 36.49,
+          "end": 36.7
+        },
+        {
+          "text": "se",
+          "start": 36.7,
+          "end": 36.9
+        },
+        {
+          "text": "sintiera",
+          "start": 36.9,
+          "end": 37.47
+        },
+        {
+          "text": "realmente",
+          "start": 37.47,
+          "end": 38.18
+        },
+        {
+          "text": "visto",
+          "start": 38.18,
+          "end": 38.56
+        },
+        {
+          "text": "por",
+          "start": 38.56,
+          "end": 38.79
+        },
+        {
+          "text": "el",
+          "start": 38.79,
+          "end": 38.94
+        },
+        {
+          "text": "otro.",
+          "start": 38.94,
+          "end": 39.26
+        }
+      ],
+      "whisper_sim": 0.833
+    },
+    {
+      "id": "e05",
+      "personaje": "narrador",
+      "acto": "s03",
+      "voz": "Charon",
+      "modelo": "gemini-3.1-flash-tts-preview",
+      "locucion": "Contar algo demasiado íntimo de golpe espanta; quedarse en charla superficial para siempre aburre. La magia vive en bajar un escalón juntos, uno a la vez.",
+      "start": 39.56,
+      "end": 49.66,
+      "duration": 10.1,
+      "pausa_despues": 0.3,
+      "palabras_clave": [],
+      "words": [
+        {
+          "text": "Contar",
+          "start": 39.56,
+          "end": 39.6
+        },
+        {
+          "text": "algo",
+          "start": 39.56,
+          "end": 39.85
+        },
+        {
+          "text": "demasiado",
+          "start": 39.85,
+          "end": 40.54
+        },
+        {
+          "text": "íntimo",
+          "start": 40.54,
+          "end": 40.99
+        },
+        {
+          "text": "de",
+          "start": 40.99,
+          "end": 41.14
+        },
+        {
+          "text": "golpe",
+          "start": 41.14,
+          "end": 41.72
+        },
+        {
+          "text": "espanta;",
+          "start": 41.72,
+          "end": 42.5
+        },
+        {
+          "text": "quedarse",
+          "start": 42.74,
+          "end": 43.04
+        },
+        {
+          "text": "en",
+          "start": 43.04,
+          "end": 43.29
+        },
+        {
+          "text": "charla",
+          "start": 43.29,
+          "end": 43.54
+        },
+        {
+          "text": "superficial",
+          "start": 43.54,
+          "end": 44.26
+        },
+        {
+          "text": "para",
+          "start": 44.26,
+          "end": 44.52
+        },
+        {
+          "text": "siempre",
+          "start": 44.52,
+          "end": 45.0
+        },
+        {
+          "text": "aburre.",
+          "start": 45.0,
+          "end": 45.58
+        },
+        {
+          "text": "La",
+          "start": 45.82,
+          "end": 45.94
+        },
+        {
+          "text": "magia",
+          "start": 45.94,
+          "end": 46.35
+        },
+        {
+          "text": "vive",
+          "start": 46.35,
+          "end": 46.68
+        },
+        {
+          "text": "en",
+          "start": 46.68,
+          "end": 46.84
+        },
+        {
+          "text": "bajar",
+          "start": 46.84,
+          "end": 47.25
+        },
+        {
+          "text": "un",
+          "start": 47.25,
+          "end": 47.41
+        },
+        {
+          "text": "escalón",
+          "start": 47.41,
+          "end": 48.04
+        },
+        {
+          "text": "juntos,",
+          "start": 48.04,
+          "end": 48.65
+        },
+        {
+          "text": "uno",
+          "start": 48.65,
+          "end": 48.89
+        },
+        {
+          "text": "a",
+          "start": 48.89,
+          "end": 48.98
+        },
+        {
+          "text": "la",
+          "start": 48.98,
+          "end": 49.19
+        },
+        {
+          "text": "vez.",
+          "start": 49.19,
+          "end": 49.74
+        }
+      ],
+      "whisper_sim": 0.929
+    },
+    {
+      "id": "e06",
+      "personaje": "narrador",
+      "acto": "s03",
+      "voz": "Charon",
+      "modelo": "gemini-3.1-flash-tts-preview",
+      "locucion": "Cuando tú compartes una verdad pequeña y la otra persona responde igual, el cerebro libera la señal de confianza mutua. Ya no son dos extraños cuidando su imagen.",
+      "start": 49.96,
+      "end": 59.55,
+      "duration": 9.59,
+      "pausa_despues": 0.3,
+      "palabras_clave": [],
+      "words": [
+        {
+          "text": "Cuando",
+          "start": 49.96,
+          "end": 50.2
+        },
+        {
+          "text": "tú",
+          "start": 50.2,
+          "end": 50.24
+        },
+        {
+          "text": "compartes",
+          "start": 50.24,
+          "end": 50.86
+        },
+        {
+          "text": "una",
+          "start": 50.86,
+          "end": 51.05
+        },
+        {
+          "text": "verdad",
+          "start": 51.05,
+          "end": 51.43
+        },
+        {
+          "text": "pequeña",
+          "start": 51.43,
+          "end": 51.95
+        },
+        {
+          "text": "y",
+          "start": 51.95,
+          "end": 52.01
+        },
+        {
+          "text": "la",
+          "start": 52.01,
+          "end": 52.16
+        },
+        {
+          "text": "otra",
+          "start": 52.16,
+          "end": 52.43
+        },
+        {
+          "text": "persona",
+          "start": 52.43,
+          "end": 52.98
+        },
+        {
+          "text": "responde",
+          "start": 52.98,
+          "end": 53.48
+        },
+        {
+          "text": "igual,",
+          "start": 53.48,
+          "end": 53.9
+        },
+        {
+          "text": "el",
+          "start": 54.06,
+          "end": 54.1
+        },
+        {
+          "text": "cerebro",
+          "start": 54.1,
+          "end": 54.55
+        },
+        {
+          "text": "libera",
+          "start": 54.55,
+          "end": 54.99
+        },
+        {
+          "text": "la",
+          "start": 54.99,
+          "end": 55.13
+        },
+        {
+          "text": "señal",
+          "start": 55.13,
+          "end": 55.51
+        },
+        {
+          "text": "de",
+          "start": 55.51,
+          "end": 55.63
+        },
+        {
+          "text": "confianza",
+          "start": 55.63,
+          "end": 56.32
+        },
+        {
+          "text": "mutua.",
+          "start": 56.32,
+          "end": 56.94
+        },
+        {
+          "text": "Ya",
+          "start": 57.22,
+          "end": 57.26
+        },
+        {
+          "text": "no",
+          "start": 57.26,
+          "end": 57.3
+        },
+        {
+          "text": "son",
+          "start": 57.3,
+          "end": 57.52
+        },
+        {
+          "text": "dos",
+          "start": 57.52,
+          "end": 57.7
+        },
+        {
+          "text": "extraños",
+          "start": 57.7,
+          "end": 58.3
+        },
+        {
+          "text": "cuidando",
+          "start": 58.3,
+          "end": 58.9
+        },
+        {
+          "text": "su",
+          "start": 58.9,
+          "end": 59.07
+        },
+        {
+          "text": "imagen.",
+          "start": 59.07,
+          "end": 59.65
+        }
+      ],
+      "whisper_sim": 0.947
+    },
+    {
+      "id": "e07",
+      "personaje": "diego",
+      "acto": "s04",
+      "voz": "Algenib",
+      "modelo": "gemini-3.8-flash-tts",
+      "locucion": "Y entonces qué música escuchas, dónde vives y cuál es tu color favorito…",
+      "start": 59.85,
+      "end": 64.57,
+      "duration": 4.72,
+      "pausa_despues": 0.26,
+      "palabras_clave": [],
+      "words": [
+        {
+          "text": "Y",
+          "start": 60.1,
+          "end": 60.14
+        },
+        {
+          "text": "entonces",
+          "start": 60.14,
+          "end": 60.64
+        },
+        {
+          "text": "qué",
+          "start": 60.64,
+          "end": 60.9
+        },
+        {
+          "text": "música",
+          "start": 60.9,
+          "end": 61.42
+        },
+        {
+          "text": "escuchas,",
+          "start": 61.42,
+          "end": 62.42
+        },
+        {
+          "text": "dónde",
+          "start": 62.58,
+          "end": 62.88
+        },
+        {
+          "text": "vives",
+          "start": 62.88,
+          "end": 63.01
+        },
+        {
+          "text": "y",
+          "start": 63.01,
+          "end": 63.14
+        },
+        {
+          "text": "cuál",
+          "start": 63.14,
+          "end": 63.38
+        },
+        {
+          "text": "es",
+          "start": 63.38,
+          "end": 63.5
+        },
+        {
+          "text": "tu",
+          "start": 63.5,
+          "end": 63.62
+        },
+        {
+          "text": "color",
+          "start": 63.62,
+          "end": 63.93
+        },
+        {
+          "text": "favorito…",
+          "start": 63.93,
+          "end": 64.66
+        }
+      ],
+      "whisper_sim": 0.815
+    },
+    {
+      "id": "e08",
+      "personaje": "mateo",
+      "acto": "s04",
+      "voz": "Achird",
+      "modelo": "gemini-3.8-flash-tts",
+      "locucion": "Te cambio la pregunta: ¿cuál es el recuerdo que siempre te calma cuando tienes un día pesado?",
+      "start": 64.83,
+      "end": 70.1,
+      "duration": 5.27,
+      "pausa_despues": 0.26,
+      "palabras_clave": [],
+      "words": [
+        {
+          "text": "Te",
+          "start": 64.83,
+          "end": 64.87
+        },
+        {
+          "text": "cambio",
+          "start": 64.86,
+          "end": 65.22
+        },
+        {
+          "text": "la",
+          "start": 65.22,
+          "end": 65.36
+        },
+        {
+          "text": "pregunta:",
+          "start": 65.36,
+          "end": 66.14
+        },
+        {
+          "text": "¿cuál",
+          "start": 66.34,
+          "end": 66.46
+        },
+        {
+          "text": "es",
+          "start": 66.46,
+          "end": 66.64
+        },
+        {
+          "text": "el",
+          "start": 66.64,
+          "end": 66.72
+        },
+        {
+          "text": "recuerdo",
+          "start": 66.72,
+          "end": 67.25
+        },
+        {
+          "text": "que",
+          "start": 67.25,
+          "end": 67.45
+        },
+        {
+          "text": "siempre",
+          "start": 67.45,
+          "end": 67.92
+        },
+        {
+          "text": "te",
+          "start": 67.92,
+          "end": 68.05
+        },
+        {
+          "text": "calma",
+          "start": 68.05,
+          "end": 68.39
+        },
+        {
+          "text": "cuando",
+          "start": 68.39,
+          "end": 68.78
+        },
+        {
+          "text": "tienes",
+          "start": 68.78,
+          "end": 69.18
+        },
+        {
+          "text": "un",
+          "start": 69.18,
+          "end": 69.34
+        },
+        {
+          "text": "día",
+          "start": 69.34,
+          "end": 69.52
+        },
+        {
+          "text": "pesado?",
+          "start": 69.52,
+          "end": 70.1
+        }
+      ],
+      "whisper_sim": 0.971
+    },
+    {
+      "id": "e10",
+      "personaje": "narrador",
+      "acto": "s06",
+      "voz": "Charon",
+      "modelo": "gemini-3.1-flash-tts-preview",
+      "locucion": "No aceleres con datos ni con interrogatorios. Sube la profundidad paso a paso… y siempre cruza el puente primero con honestidad.",
+      "start": 70.44,
+      "end": 78.72,
+      "duration": 8.28,
+      "pausa_despues": 0.6,
+      "palabras_clave": [],
+      "words": [
+        {
+          "text": "No",
+          "start": 70.46,
+          "end": 70.56
+        },
+        {
+          "text": "aceleres",
+          "start": 70.56,
+          "end": 71.12
+        },
+        {
+          "text": "con",
+          "start": 71.12,
+          "end": 71.33
+        },
+        {
+          "text": "datos",
+          "start": 71.33,
+          "end": 71.69
+        },
+        {
+          "text": "ni",
+          "start": 71.69,
+          "end": 71.87
+        },
+        {
+          "text": "con",
+          "start": 71.87,
+          "end": 72.04
+        },
+        {
+          "text": "interrogatorios.",
+          "start": 72.04,
+          "end": 73.38
+        },
+        {
+          "text": "Sube",
+          "start": 73.38,
+          "end": 73.84
+        },
+        {
+          "text": "la",
+          "start": 73.84,
+          "end": 73.9
+        },
+        {
+          "text": "profundidad",
+          "start": 73.9,
+          "end": 74.88
+        },
+        {
+          "text": "paso",
+          "start": 74.88,
+          "end": 75.18
+        },
+        {
+          "text": "a",
+          "start": 75.18,
+          "end": 75.25
+        },
+        {
+          "text": "paso…",
+          "start": 75.25,
+          "end": 75.82
+        },
+        {
+          "text": "y",
+          "start": 76.02,
+          "end": 76.06
+        },
+        {
+          "text": "siempre",
+          "start": 76.06,
+          "end": 76.39
+        },
+        {
+          "text": "cruza",
+          "start": 76.39,
+          "end": 76.74
+        },
+        {
+          "text": "el",
+          "start": 76.74,
+          "end": 76.88
+        },
+        {
+          "text": "puente",
+          "start": 76.88,
+          "end": 77.31
+        },
+        {
+          "text": "primero",
+          "start": 77.31,
+          "end": 77.87
+        },
+        {
+          "text": "con",
+          "start": 77.87,
+          "end": 78.07
+        },
+        {
+          "text": "honestidad.",
+          "start": 78.07,
+          "end": 78.74
+        }
+      ],
+      "whisper_sim": 0.952
+    },
+    {
+      "id": "e09",
+      "personaje": "sofia",
+      "acto": "s05",
+      "voz": "Sulafat",
+      "modelo": "gemini-3.8-flash-tts",
+      "locucion": "En cinco minutos hablamos más de verdad que con otros en tres meses.",
+      "start": 79.11,
+      "end": 83.2,
+      "duration": 4.09,
+      "pausa_despues": 0.26,
+      "palabras_clave": [],
+      "words": [
+        {
+          "text": "En",
+          "start": 79.11,
+          "end": 79.15
+        },
+        {
+          "text": "cinco",
+          "start": 79.15,
+          "end": 79.44
+        },
+        {
+          "text": "minutos",
+          "start": 79.44,
+          "end": 79.97
+        },
+        {
+          "text": "hablamos",
+          "start": 79.97,
+          "end": 80.55
+        },
+        {
+          "text": "más",
+          "start": 80.55,
+          "end": 80.77
+        },
+        {
+          "text": "de",
+          "start": 80.77,
+          "end": 80.93
+        },
+        {
+          "text": "verdad",
+          "start": 80.93,
+          "end": 81.4
+        },
+        {
+          "text": "que",
+          "start": 81.4,
+          "end": 81.62
+        },
+        {
+          "text": "con",
+          "start": 81.62,
+          "end": 81.84
+        },
+        {
+          "text": "otros",
+          "start": 81.84,
+          "end": 82.21
+        },
+        {
+          "text": "en",
+          "start": 82.21,
+          "end": 82.36
+        },
+        {
+          "text": "tres",
+          "start": 82.36,
+          "end": 82.66
+        },
+        {
+          "text": "meses.",
+          "start": 82.66,
+          "end": 83.22
+        }
+      ],
+      "whisper_sim": 0.963
+    }
+  ],
+  "interactive_pause_added": true,
+  "whisper_engine": "whisper.cpp b5907 ggml-base.bin",
+  "avg_sim": 0.93
+}

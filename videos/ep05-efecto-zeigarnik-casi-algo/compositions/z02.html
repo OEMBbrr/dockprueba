@@ -1,0 +1,53 @@
+<template><style>
+      #root{position:absolute;inset:0;overflow:hidden;background:#1a120d;font-family:"Outfit",sans-serif;color:#f5ece0;}
+      #yr{position:absolute;left:0;right:0;top:76px;text-align:center;font-family:"JetBrains Mono",monospace;font-size:21px;font-weight:900;color:#fbbf24;letter-spacing:0.12em;z-index:8;}
+      #brd{position:absolute;left:54px;right:54px;top:160px;height:520px;border-radius:22px;background:#1c2922;border:10px solid #6b4426;padding:24px;display:flex;flex-direction:column;gap:16px;box-shadow:0 30px 60px rgba(0,0,0,0.62);z-index:5;}
+      .ord{padding:17px 22px;border-radius:14px;background:rgba(255,255,255,0.06);border:2px solid #94a3b8;display:flex;justify-content:space-between;align-items:center;font-family:"JetBrains Mono",monospace;font-size:23px;font-weight:800;}
+      .open{border-color:#fde68a;color:#fef3c7;background:rgba(251,191,36,0.12);}
+      #o4{border-color:#34d399;color:#a7f3d0;}
+      #vig{position:absolute;inset:0;box-shadow:inset 0 0 150px rgba(0,0,0,0.66);pointer-events:none;z-index:9;}
+    </style><div id="root" data-composition-id="z02" data-width="720" data-height="1280">
+      <!-- Pared de café vienés 1927: paneles de madera, lámpara Edison y taza humeante -->
+      <svg viewBox="0 0 720 1280" width="720" height="1280" style="position:absolute;inset:0;z-index:1;" data-layout-ignore>
+        <defs>
+          <radialGradient id="z2-lg" cx="50%" cy="18%" r="54%"><stop offset="0%" stop-color="#fbbf24" stop-opacity="0.34"/><stop offset="100%" stop-color="#1a120d" stop-opacity="0"/></radialGradient>
+        </defs>
+        <rect width="720" height="1280" fill="#251811"/>
+        <rect width="720" height="1280" fill="url(#z2-lg)"/>
+        <!-- Molduras de pared vienesa -->
+        <rect x="0" y="700" width="720" height="580" fill="#18100b"/>
+        <rect x="0" y="694" width="720" height="10" fill="#5c3a21"/>
+        <!-- Lámpara colgante de latón arriba de la pizarra -->
+        <line x1="360" y1="0" x2="360" y2="112" stroke="#b45309" stroke-width="4"/>
+        <path d="M308,144 Q360,104 412,144 Z" fill="#92400e" stroke="#fbbf24" stroke-width="3"/>
+        <ellipse cx="360" cy="146" rx="22" ry="6" fill="#fef3c7"/>
+        <!-- Repisa de tizas bajo la pizarra -->
+        <rect x="110" y="684" width="46" height="10" rx="3" fill="#f5ece0" opacity="0.82"/>
+        <rect x="172" y="676" width="58" height="18" rx="4" fill="#3f2718" stroke="#8a5a32" stroke-width="2"/>
+        <!-- Taza de porcelana y vapor sutil -->
+        <rect x="556" y="654" width="48" height="40" rx="8" fill="#f5ece0"/>
+        <path d="M604,664 Q620,664 620,674 Q620,684 604,684" fill="none" stroke="#f5ece0" stroke-width="5"/>
+        <path d="M570,646 Q562,628 574,612" fill="none" stroke="rgba(245,236,224,0.38)" stroke-width="3" stroke-linecap="round"/>
+        <path d="M588,646 Q596,626 584,608" fill="none" stroke="rgba(245,236,224,0.32)" stroke-width="3" stroke-linecap="round"/>
+      </svg>
+      <div id="yr" data-layout-ignore>VIENA · BLUMA ZEIGARNIK · 1927</div>
+      <div id="brd" data-layout-ignore>
+        <div id="o1" class="ord open"><span>MESA 1 · ABIERTA</span><span>98%</span></div>
+        <div id="o2" class="ord open"><span>MESA 2 · ABIERTA</span><span>98%</span></div>
+        <div id="o3" class="ord open"><span>MESA 3 · ABIERTA</span><span>98%</span></div>
+        <div id="o4" class="ord"><span>MESA 4 · PAGADA ✓</span><span id="p4">98%</span></div>
+      </div>
+      <div id="vig" data-layout-ignore></div>
+    </div><script>
+      const tl=gsap.timeline({paused:true});
+      const p4=document.getElementById("p4");
+      ["#o1","#o2","#o3","#o4"].forEach((s,i)=>{
+        tl.fromTo(s,{x:-40,opacity:0},{x:0,opacity:1,duration:0.45,ease:"expo.out"},0.2+i*0.35);
+      });
+      tl.to("#o4",{opacity:0.18,x:24,duration:1.4,ease:"power2.inOut"},4.6);
+      tl.set(p4,{textContent:"0%"},5.4);
+      [5.0,6.4,7.8].forEach((t)=>{
+        tl.to("#o1,#o2,#o3",{scale:1.03,duration:0.25,yoyo:true,repeat:1,ease:"sine.inOut"},t);
+      });
+      window.__timelines["z02"]=tl;tl.seek(0);
+    </script></template>

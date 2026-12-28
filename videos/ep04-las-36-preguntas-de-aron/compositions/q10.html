@@ -1,0 +1,30 @@
+<template><style>
+      #root{position:absolute;inset:0;overflow:hidden;background:linear-gradient(180deg,#0b1120 0%,#2e1b4b 54%,#b45309 100%);font-family:"Outfit",sans-serif;color:#f8fafc;}
+      #ln{position:absolute;left:44px;right:44px;top:148px;text-align:center;font-size:42px;font-weight:900;line-height:1.12;text-shadow:0 8px 26px rgba(0,0,0,0.52);z-index:8;}
+      #ln em{font-family:"Playfair Display",serif;font-style:italic;color:#fde68a;}
+      #vig{position:absolute;inset:0;box-shadow:inset 0 0 140px rgba(0,0,0,0.5);pointer-events:none;z-index:9;}
+    </style><div id="root" data-composition-id="q10" data-width="720" data-height="1280">
+      <div id="ln" data-layout-ignore>Un escalón a la vez.<br/>Cruza primero con <em>verdad</em>.</div>
+      <svg viewBox="0 0 720 1280" width="720" height="1280" style="position:absolute;inset:0;" data-layout-ignore>
+        <defs>
+          <radialGradient id="q10-sun" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#fde68a" stop-opacity="0.58"/><stop offset="48%" stop-color="#f59e0b" stop-opacity="0.24"/><stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/></radialGradient>
+        </defs>
+        <!-- Estrellas suaves y resplandor radial de horizonte -->
+        <circle cx="120" cy="96" r="3" fill="#fff" opacity="0.6"/><circle cx="290" cy="70" r="2.5" fill="#fde68a" opacity="0.5"/><circle cx="580" cy="112" r="3" fill="#fff" opacity="0.55"/><circle cx="640" cy="210" r="2" fill="#bae6fd" opacity="0.5"/>
+        <circle cx="360" cy="430" r="220" fill="url(#q10-sun)"/>
+        <!-- Escalera luminosa en perspectiva real -->
+        <polygon id="s1" points="70,690 650,690 620,645 100,645" fill="#38bdf8" opacity="0"/>
+        <polygon id="s2" points="118,626 602,626 574,585 146,585" fill="#818cf8" opacity="0"/>
+        <polygon id="s3" points="164,566 556,566 530,528 190,528" fill="#a855f7" opacity="0"/>
+        <polygon id="s4" points="208,508 512,508 488,474 232,474" fill="#f472b6" opacity="0"/>
+        <polygon id="s5" points="252,454 468,454 446,424 274,424" fill="#fbbf24" opacity="0"/>
+      </svg>
+      <div id="vig" data-layout-ignore></div>
+    </div><script>
+      const tl=gsap.timeline({paused:true});
+      ["#s1","#s2","#s3","#s4","#s5"].forEach((s,i)=>{
+        tl.fromTo(s,{opacity:0,y:26},{opacity:1,y:0,duration:0.45,ease:"back.out(1.5)",immediateRender:false},0.25+i*0.45);
+      });
+      tl.fromTo("#ln",{opacity:0,y:20},{opacity:1,y:0,duration:0.75,ease:"expo.out"},0.5);
+      window.__timelines["q10"]=tl;tl.seek(0);
+    </script></template>

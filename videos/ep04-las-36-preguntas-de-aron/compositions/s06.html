@@ -1,0 +1,22 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: radial-gradient(circle at 50% 35%, #0f0d24, #07090f 82%); font-family: "Outfit", sans-serif; color: #f8fafc; }
+    #box { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 36px; padding-bottom: 180px; }
+    #row { display: flex; gap: 36px; }
+    #tt { font-size: 36px; font-weight: 900; text-align: center; max-width: 600px; line-height: 1.15; border: 2px solid #a78bfa; border-radius: 22px; padding: 14px 26px; background: rgba(9,11,16,0.5); }
+  </style>
+  <div id="root" data-composition-id="s06" data-width="720" data-height="1280">
+    <div id="box" data-layout-ignore>
+      <div id="row"><div id="c1"><img src="assets/stickers/spark.png" width="92" height="92" alt="" style="display:block;width:92px;height:92px;object-fit:contain;filter:drop-shadow(0 10px 20px rgba(0,0,0,0.46));"/></div><div id="c2"><img src="assets/stickers/heart.png" width="92" height="92" alt="" style="display:block;width:92px;height:92px;object-fit:contain;filter:drop-shadow(0 10px 20px rgba(0,0,0,0.46));"/></div><div id="c3"><img src="assets/stickers/check.png" width="92" height="92" alt="" style="display:block;width:92px;height:92px;object-fit:contain;filter:drop-shadow(0 10px 20px rgba(0,0,0,0.46));"/></div></div>
+      <div id="tt">El laboratorio de las 36 preguntas</div>
+    </div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      ["#c1","#c2","#c3"].forEach((s, i) => tl.fromTo(s, { opacity: 0, y: 24, scale: 0.6 }, { opacity: 1, y: 0, scale: 1, duration: 0.45, ease: "back.out(1.7)" }, 0.3 + i * 0.45));
+      tl.fromTo("#tt", { opacity: 0, scale: 0.9 }, { opacity: 1, scale: 1, duration: 0.5, ease: "expo.out" }, 1.8);
+      window.__timelines["s06"] = tl; tl.seek(0);
+    })();
+  </script>
+</template>

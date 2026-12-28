@@ -1,0 +1,30 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #0d1220; font-family: "Outfit", sans-serif; color: #f8fafc; }
+    #w2 { position: absolute; inset: 0; width: 720px; height: 1280px; }
+    #qbox { position: absolute; left: 42px; right: 42px; top: 175px; background: rgba(9,13,20,0.90); border: 2.5px solid #f43f5e; border-radius: 26px; padding: 18px 22px; z-index: 10; box-shadow: 0 22px 44px rgba(0,0,0,0.55); opacity: 0; }
+    #qt { font-size: 26px; font-weight: 800; text-align: center; color: #fde68a; margin-bottom: 14px; }
+    .qo { display: flex; align-items: center; gap: 12px; background: rgba(255,255,255,0.06); border: 1.5px solid rgba(255,255,255,0.14); border-radius: 14px; padding: 10px 14px; font-size: 22px; font-weight: 700; margin-bottom: 8px; }
+  </style>
+  <div id="root" data-composition-id="s02" data-width="720" data-height="1280">
+    <svg id="w2" viewBox="0 0 720 1280"></svg>
+    <div id="qbox" data-layout-ignore>
+      <div id="qt">¿Qué recuerda mejor tu cerebro según Zeigarnik?</div>
+      <div id="oa" class="qo"><img src="assets/stickers/anxious.png" width="42" height="42" alt="" style="display:block;width:42px;height:42px;object-fit:contain;filter:drop-shadow(0 10px 20px rgba(0,0,0,0.46));"/><span>A · Lo que terminó cerrado</span></div>
+      <div id="ob" class="qo"><img src="assets/stickers/bulb.png" width="42" height="42" alt="" style="display:block;width:42px;height:42px;object-fit:contain;filter:drop-shadow(0 10px 20px rgba(0,0,0,0.46));"/><span>B · Lo que quedó a medias</span></div>
+    </div>
+  </div>
+  <script>
+    (function () {
+      const R = window.Rig, S30 = window.Sets30;
+      document.getElementById("w2").innerHTML = S30["mind_browser"]("w2") +
+        R.svgCharacter("a2-d", "diego", { x: 195, y: 925, facing: 1, scale: 0.86 }) +
+        R.svgCharacter("a2-s", "sofia", { x: 525, y: 925, facing: -1, scale: 0.86 });
+      const tl = gsap.timeline({ paused: true });
+      R.setMood(tl, "a2-d", 0.2, "nervous"); R.setMood(tl, "a2-s", 0.2, "skeptical");
+      tl.fromTo("#qbox", { opacity: 0, y: 26, scale: 0.9 }, { opacity: 1, y: 0, scale: 1, duration: 0.5, ease: "back.out(1.6)", immediateRender: false }, 4.96);
+      tl.to("#ob", { borderColor: "#f43f5e", backgroundColor: "rgba(251,191,36,0.16)", duration: 0.35 }, 14.29);
+      window.__timelines["s02"] = tl; tl.seek(0);
+    })();
+  </script>
+</template>

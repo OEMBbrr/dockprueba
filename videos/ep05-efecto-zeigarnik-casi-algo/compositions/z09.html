@@ -1,0 +1,58 @@
+<template><style>
+      #root{position:absolute;inset:0;overflow:hidden;background:#100b18;font-family:"Outfit",sans-serif;color:#fef3c7;}
+      .bt{position:absolute;padding:8px 15px;border-radius:10px;font-family:"JetBrains Mono",monospace;font-size:17px;font-weight:800;z-index:7;}
+      #g1{left:50px;top:172px;background:#1e293b;border:2px solid #64748b;color:#94a3b8;}
+      #g2{right:50px;top:210px;background:#1e293b;border:2px solid #64748b;color:#94a3b8;}
+      #g3{left:64px;top:308px;background:#1e293b;border:2px solid #64748b;color:#94a3b8;}
+      #gold{left:50%;top:96px;transform:translateX(-50%);background:rgba(120,53,15,0.94);border:2.5px solid #fbbf24;color:#fde68a;font-size:21px;white-space:nowrap;box-shadow:0 12px 26px rgba(0,0,0,0.48);}
+      #cam{position:absolute;inset:0;transform-origin:50% 58%;}
+      #cliff{position:absolute;left:50%;top:178px;transform:translateX(-50%);width:560px;padding:22px 26px;border-radius:20px;background:rgba(15,23,42,0.96);border:3px solid #fbbf24;box-shadow:0 28px 64px rgba(0,0,0,0.72);display:flex;align-items:center;justify-content:space-between;font-family:"JetBrains Mono",monospace;opacity:0;z-index:11;}
+      #cliff-t{font-size:24px;font-weight:900;color:#fde68a;}
+      #cliff-x{width:34px;height:34px;border-radius:999px;border:2px solid #fbbf24;display:flex;align-items:center;justify-content:center;color:#fbbf24;font-size:20px;font-weight:900;}
+      #vig{position:absolute;inset:0;box-shadow:inset 0 0 150px rgba(0,0,0,0.68);pointer-events:none;z-index:9;}
+    </style><div id="root" data-composition-id="z09" data-width="720" data-height="1280">
+      <div id="g1" class="bt" data-layout-ignore>Duda ×</div>
+      <div id="g2" class="bt" data-layout-ignore>Visto ×</div>
+      <div id="g3" class="bt" data-layout-ignore>Casi algo ×</div>
+      <div id="gold" class="bt" data-layout-ignore>Continuará… ★</div>
+      <div id="cam">
+        <!-- Sala al atardecer con guirnalda cálida desenfocada y bokeh real -->
+        <svg id="z9s" viewBox="0 0 720 1280" width="720" height="1280">
+          <defs>
+            <filter id="z9-blur" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="8"/></filter>
+            <radialGradient id="z9-rg" cx="50%" cy="42%" r="54%"><stop offset="0%" stop-color="#fbbf24" stop-opacity="0.22"/><stop offset="60%" stop-color="#4c1d95" stop-opacity="0.18"/><stop offset="100%" stop-color="#100b18" stop-opacity="0"/></radialGradient>
+          </defs>
+          <rect width="720" height="906" fill="#181226"/>
+          <rect width="720" height="906" fill="url(#z9-rg)"/>
+          <!-- Guirnalda de luces cálidas en arco -->
+          <path d="M-20,255 Q360,365 740,255" fill="none" stroke="rgba(255,255,255,0.18)" stroke-width="3"/>
+          <g filter="url(#z9-blur)">
+            <circle cx="90" cy="285" r="24" fill="#fde68a" opacity="0.45"/>
+            <circle cx="210" cy="316" r="28" fill="#fbbf24" opacity="0.38"/>
+            <circle cx="515" cy="314" r="28" fill="#fbbf24" opacity="0.4"/>
+            <circle cx="635" cy="282" r="24" fill="#fde68a" opacity="0.42"/>
+            <circle cx="155" cy="520" r="56" fill="#a855f7" opacity="0.2"/>
+            <circle cx="565" cy="535" r="64" fill="#fbbf24" opacity="0.18"/>
+          </g>
+          <rect x="0" y="906" width="720" height="374" fill="#0d0914"/>
+          <line x1="0" y1="906" x2="720" y2="906" stroke="#5b336b" stroke-width="4"/>
+          <ellipse cx="360" cy="911" rx="115" ry="17" fill="rgba(0,0,0,0.6)"/>
+        </svg>
+      </div>
+      <div id="cliff" data-layout-ignore><span id="cliff-t">● JUEVES · 6 PM · Continuará…</span><span id="cliff-x">×</span></div>
+      <div id="vig" data-layout-ignore></div>
+    </div><script>
+      const R=window.Rig;
+      document.getElementById("z9s").innerHTML+=R.svgCharacter("z9sf","sofia",{x:360,y:785,facing:-1,scale:1.36});
+      const tl=gsap.timeline({paused:true});
+      R.setMood(tl,"z9sf",0.05,"laughing");
+      R.addBreath(tl,"z9sf",0,5.5,2.8,0.016);
+      R.addBlinks(tl,"z9sf",[1.5,3.9]);
+      R.addLipSync(tl,"z9sf",[{"text": "No", "start": 73.33, "end": 73.41}, {"text": "se", "start": 73.41, "end": 73.61}, {"text": "sintió", "start": 73.61, "end": 74.6}, {"text": "como", "start": 74.6, "end": 74.64}, {"text": "juego", "start": 74.64, "end": 75.21}, {"text": "frío…", "start": 75.21, "end": 75.83}, {"text": "me", "start": 75.83, "end": 75.99}, {"text": "dejó", "start": 75.99, "end": 76.31}, {"text": "con", "start": 76.31, "end": 76.55}, {"text": "ganas", "start": 76.55, "end": 76.96}, {"text": "de", "start": 76.96, "end": 77.23}, {"text": "volver", "start": 77.23, "end": 77.59}, {"text": "a", "start": 77.59, "end": 77.67}, {"text": "escucharlo.", "start": 77.67, "end": 78.33}],73.330,"smile");
+      tl.to("#g1,#g2,#g3",{scale:0.35,opacity:0,duration:0.45,ease:"power2.in",stagger:0.18},1.2);
+      tl.fromTo("#gold",{scale:0.7,opacity:0},{scale:1,opacity:1,duration:0.5,ease:"back.out(1.6)"},0.5);
+      tl.fromTo("#cam",{scale:1.0},{scale:1.08,duration:5.2,ease:"sine.inOut"},0);
+      tl.to("#gold",{opacity:0,scale:0.7,duration:0.25},4.95);
+      tl.fromTo("#cliff",{scale:0.7,y:24,opacity:0},{scale:1,y:0,opacity:1,duration:0.48,ease:"back.out(1.6)",immediateRender:false},5.05);
+      window.__timelines["z09"]=tl;tl.seek(0);
+    </script></template>

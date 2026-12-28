@@ -1,0 +1,30 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: radial-gradient(circle at 50% 42%,#241b4e,#0a0818 76%); font-family: "Outfit", sans-serif; color: #f8fafc; }
+    #ring { position: absolute; left: 160px; top: 340px; width: 400px; height: 400px; border-radius: 999px; border: 4px dashed rgba(167,139,250,0.65); background: rgba(167,139,250,0.08); }
+    #hdr { position: absolute; left: 48px; right: 48px; top: 96px; text-align: center; font-size: 36px; font-weight: 900; }
+    #tm { position: absolute; left: 50%; top: 185px; margin-left: -82px; width: 164px; text-align: center; font-family: "JetBrains Mono", monospace; font-size: 34px; font-weight: 800; color: #fde68a; border: 2px solid #a78bfa; border-radius: 16px; padding: 6px 12px; }
+    #svg5 { position: absolute; inset: 0; width: 720px; height: 1280px; }
+    #beam { position: absolute; left: 222px; top: 530px; width: 276px; height: 6px; background: linear-gradient(90deg,#a78bfa,#f472b6); border-radius: 99px; }
+  </style>
+  <div id="root" data-composition-id="s05" data-width="720" data-height="1280">
+    <div id="hdr" data-layout-ignore>4 minutos mirándose</div>
+    <div id="tm" data-layout-ignore>04:00</div>
+    <div id="ring" data-layout-ignore></div>
+    <svg id="svg5" viewBox="0 0 720 1280"></svg>
+    <div id="beam" data-layout-ignore></div>
+  </div>
+  <script>
+    (function () {
+      const R = window.Rig;
+      document.getElementById("svg5").innerHTML =
+        R.svgCharacter("m5a", "mateo", { x: 185, y: 745, facing: 1, scale: 0.96 }) +
+        R.svgCharacter("s5a", "sofia", { x: 535, y: 745, facing: -1, scale: 0.96 });
+      const tl = gsap.timeline({ paused: true });
+      R.setMood(tl, "m5a", 0.2, "calm"); R.setMood(tl, "s5a", 0.2, "engaged");
+      tl.fromTo("#ring", { scale: 0.65, opacity: 0.2 }, { scale: 1.08, opacity: 0.95, duration: 2.2, ease: "sine.inOut" }, 0.2);
+      tl.fromTo("#beam", { scaleX: 0 }, { scaleX: 1, duration: 1.0, ease: "power3.out" }, 0.4);
+      window.__timelines["s05"] = tl; tl.seek(0);
+    })();
+  </script>
+</template>

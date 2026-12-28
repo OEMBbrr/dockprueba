@@ -1,0 +1,115 @@
+<template><style>
+      #root{position:absolute;inset:0;overflow:hidden;background:#0a0f1c;font-family:"Outfit",sans-serif;color:#f8fafc;}
+      #dots{position:absolute;left:50%;top:76px;transform:translateX(-50%);display:flex;gap:14px;z-index:10;}
+      .dot{width:14px;height:14px;border-radius:999px;background:rgba(255,255,255,0.22);}
+      #hdr{position:absolute;left:44px;right:44px;top:114px;text-align:center;font-family:"JetBrains Mono",monospace;font-size:20px;font-weight:900;letter-spacing:0.12em;color:#94a3b8;z-index:10;}
+      .stage{position:absolute;inset:0;z-index:5;}
+      #st2,#st3{opacity:0;visibility:hidden;}
+      .hero-card{position:absolute;left:50%;top:220px;margin-left:-272px;width:544px;border-radius:28px;padding:34px 28px;text-align:center;box-shadow:0 28px 60px rgba(0,0,0,0.58);border:3.5px solid rgba(255,255,255,0.28);}
+      .big-n{font-family:"JetBrains Mono",monospace;font-size:78px;font-weight:900;line-height:1;}
+      .big-t{font-size:34px;font-weight:900;margin-top:8px;line-height:1.1;}
+      .chips{position:absolute;left:46px;right:46px;top:510px;display:flex;justify-content:center;gap:14px;flex-wrap:wrap;}
+      .ch{padding:12px 20px;border-radius:16px;font-size:21px;font-weight:800;box-shadow:0 12px 24px rgba(0,0,0,0.42);}
+      .mini-trail{position:absolute;left:50%;transform:translateX(-50%);top:618px;display:flex;gap:12px;z-index:9;}
+      .mp{padding:6px 14px;border-radius:999px;font-family:"JetBrains Mono",monospace;font-size:15px;font-weight:900;opacity:0;}
+      #vig{position:absolute;inset:0;box-shadow:inset 0 0 140px rgba(0,0,0,0.62);pointer-events:none;z-index:9;}
+    </style><div id="root" data-composition-id="q03" data-width="720" data-height="1280">
+      <!-- Escalera arquitectónica de fondo que sube -->
+      <svg viewBox="0 0 720 1280" width="720" height="1280" style="position:absolute;inset:0;z-index:1;" data-layout-ignore>
+        <defs>
+          <radialGradient id="s3-bg1" cx="50%" cy="38%" r="54%"><stop offset="0%" stop-color="#0ea5e9" stop-opacity="0.34"/><stop offset="100%" stop-color="#0a0f1c" stop-opacity="0"/></radialGradient>
+          <radialGradient id="s3-bg2" cx="50%" cy="38%" r="54%"><stop offset="0%" stop-color="#a855f7" stop-opacity="0.38"/><stop offset="100%" stop-color="#0a0f1c" stop-opacity="0"/></radialGradient>
+          <radialGradient id="s3-bg3" cx="50%" cy="38%" r="54%"><stop offset="0%" stop-color="#f59e0b" stop-opacity="0.42"/><stop offset="100%" stop-color="#0a0f1c" stop-opacity="0"/></radialGradient>
+        </defs>
+        <rect id="glow1" width="720" height="1280" fill="url(#s3-bg1)"/>
+        <rect id="glow2" width="720" height="1280" fill="url(#s3-bg2)" opacity="0"/>
+        <rect id="glow3" width="720" height="1280" fill="url(#s3-bg3)" opacity="0"/>
+        <!-- Silueta geométrica de peldaños ascendentes -->
+        <path d="M0,1040 L180,1040 L180,820 L380,820 L380,600 L560,600 L560,380 L720,380" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="5"/>
+      </svg>
+      <div id="dots" data-layout-ignore>
+        <span id="d1" class="dot" style="background:#38bdf8;"></span>
+        <span id="d2" class="dot"></span>
+        <span id="d3" class="dot"></span>
+      </div>
+      <div id="hdr" data-layout-ignore>NIVEL 1 DE 3</div>
+
+      <!-- Escalón 1 (0.00 - 4.18 s): Preguntas 1-12 -->
+      <div id="st1" class="stage" data-layout-ignore>
+        <div id="c1" class="hero-card" style="background:linear-gradient(145deg,#0c4a6e,#0284c7);">
+          <img src="assets/stickers/spark.png" width="74" height="74" alt="" style="margin-bottom:8px;"/>
+          <div class="big-n" style="color:#e0f2fe;">01–12</div>
+          <div class="big-t" style="color:#fff;">Curiosidad ligera</div>
+        </div>
+        <div class="chips">
+          <div id="p1a" class="ch" style="background:rgba(14,165,233,0.22);border:2px solid #38bdf8;color:#e0f2fe;">¿Tu plan ideal?</div>
+          <div id="p1b" class="ch" style="background:rgba(14,165,233,0.22);border:2px solid #38bdf8;color:#e0f2fe;">¿Día perfecto?</div>
+        </div>
+      </div>
+
+      <!-- Escalón 2 (4.18 - 9.34 s): Preguntas 13-24 -->
+      <div id="st2" class="stage" data-layout-ignore>
+        <div id="c2" class="hero-card" style="background:linear-gradient(145deg,#4c1d95,#9333ea);">
+          <img src="assets/stickers/compass.png" width="74" height="74" alt="" style="margin-bottom:8px;"/>
+          <div class="big-n" style="color:#f3e8ff;">13–24</div>
+          <div class="big-t" style="color:#fff;">Recuerdos y miedos</div>
+        </div>
+        <div class="chips">
+          <div id="p2a" class="ch" style="background:rgba(168,85,247,0.24);border:2px solid #c084fc;color:#f5f3ff;">¿Mayor logro?</div>
+          <div id="p2b" class="ch" style="background:rgba(168,85,247,0.24);border:2px solid #c084fc;color:#f5f3ff;">¿Un día difícil?</div>
+        </div>
+      </div>
+
+      <!-- Escalón 3 (9.34 - 14.26 s): Preguntas 25-36 -->
+      <div id="st3" class="stage" data-layout-ignore>
+        <div id="c3" class="hero-card" style="background:linear-gradient(145deg,#92400e,#f59e0b);color:#111827;">
+          <img src="assets/stickers/heart.png" width="74" height="74" alt="" style="margin-bottom:8px;"/>
+          <div class="big-n" style="color:#1c120d;">25–36</div>
+          <div class="big-t" style="color:#1c120d;">Sentirse visto</div>
+        </div>
+        <div class="chips">
+          <div id="p3a" class="ch" style="background:rgba(251,191,36,0.22);border:2px solid #fbbf24;color:#fef3c7;">¿Qué te conmueve?</div>
+          <div id="p3b" class="ch" style="background:rgba(251,191,36,0.22);border:2px solid #fbbf24;color:#fef3c7;">¿Qué valoras hoy?</div>
+        </div>
+      </div>
+
+      <!-- Mini rastro de escalones ya subidos -->
+      <div class="mini-trail" data-layout-ignore>
+        <div id="m1" class="mp" style="background:#0c4a6e;border:2px solid #38bdf8;color:#bae6fd;">01–12 ✓</div>
+        <div id="m2" class="mp" style="background:#581c87;border:2px solid #c084fc;color:#f3e8ff;">13–24 ✓</div>
+      </div>
+      <div id="vig" data-layout-ignore></div>
+    </div><script>
+      const tl=gsap.timeline({paused:true});
+      const hdr=document.getElementById("hdr");
+      // Beat 1: 01-12 (0.00 -> 4.18 s, Whisper exacto "Las primeras doce...")
+      tl.fromTo("#c1",{y:90,scale:0.86,opacity:0},{y:0,scale:1,opacity:1,duration:0.55,ease:"back.out(1.4)"},0.12);
+      tl.fromTo("#p1a",{y:28,opacity:0},{y:0,opacity:1,duration:0.42,ease:"expo.out",immediateRender:false},0.95);
+      tl.fromTo("#p1b",{y:28,opacity:0},{y:0,opacity:1,duration:0.42,ease:"expo.out",immediateRender:false},1.65);
+
+      // Corte seco ascendente -> Beat 2: 13-24 (4.18 s, Whisper "Las siguientes doce...")
+      tl.set("#st1",{opacity:0,visibility:"hidden"},4.18);
+      tl.set("#glow1",{opacity:0},4.18);
+      tl.set("#glow2",{opacity:1},4.18);
+      tl.set("#st2",{opacity:1,visibility:"visible"},4.18);
+      tl.set("#d2",{background:"#a855f7"},4.18);
+      tl.set(hdr,{textContent:"NIVEL 2 DE 3"},4.18);
+      tl.fromTo("#m1",{scale:0.6,opacity:0},{scale:1,opacity:1,duration:0.38,ease:"back.out(1.6)",immediateRender:false},4.22);
+      tl.fromTo("#c2",{y:90,scale:0.86,opacity:0},{y:0,scale:1,opacity:1,duration:0.55,ease:"back.out(1.4)",immediateRender:false},4.22);
+      tl.fromTo("#p2a",{y:28,opacity:0},{y:0,opacity:1,duration:0.42,ease:"expo.out",immediateRender:false},5.2);
+      tl.fromTo("#p2b",{y:28,opacity:0},{y:0,opacity:1,duration:0.42,ease:"expo.out",immediateRender:false},6.1);
+
+      // Corte seco ascendente -> Beat 3: 25-36 (9.34 s, Whisper "Las últimas doce...")
+      tl.set("#st2",{opacity:0,visibility:"hidden"},9.34);
+      tl.set("#glow2",{opacity:0},9.34);
+      tl.set("#glow3",{opacity:1},9.34);
+      tl.set("#st3",{opacity:1,visibility:"visible"},9.34);
+      tl.set("#d3",{background:"#fbbf24"},9.34);
+      tl.set(hdr,{textContent:"NIVEL 3 DE 3"},9.34);
+      tl.fromTo("#m2",{scale:0.6,opacity:0},{scale:1,opacity:1,duration:0.38,ease:"back.out(1.6)",immediateRender:false},9.38);
+      tl.fromTo("#c3",{y:90,scale:0.86,opacity:0},{y:0,scale:1,opacity:1,duration:0.55,ease:"back.out(1.4)",immediateRender:false},9.38);
+      tl.fromTo("#p3a",{y:28,opacity:0},{y:0,opacity:1,duration:0.42,ease:"expo.out",immediateRender:false},10.25);
+      tl.fromTo("#p3b",{y:28,opacity:0},{y:0,opacity:1,duration:0.42,ease:"expo.out",immediateRender:false},11.15);
+
+      window.__timelines["q03"]=tl;tl.seek(0);
+    </script></template>

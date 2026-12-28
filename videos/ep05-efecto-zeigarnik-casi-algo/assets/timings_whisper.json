@@ -1,0 +1,1367 @@
+{
+  "titulo": "Por qué duele más un 'casi algo'",
+  "motor": "gemini",
+  "sample_rate": 24000,
+  "audio_file": "voz_puro.wav",
+  "total_duration": 79.73,
+  "jumps_gt_15000": 1086,
+  "max_jump": 41078,
+  "reparto": {
+    "diego": {
+      "voz": "Algenib",
+      "modelo": "gemini-3.8-flash-tts"
+    },
+    "mateo": {
+      "voz": "Achird",
+      "modelo": "gemini-3.8-flash-tts"
+    },
+    "narrador": {
+      "voz": "Charon",
+      "modelo": "gemini-3.8-flash-tts"
+    },
+    "sofia": {
+      "voz": "Sulafat",
+      "modelo": "gemini-3.8-flash-tts"
+    }
+  },
+  "escenas": [
+    {
+      "id": "e01",
+      "personaje": "narrador",
+      "acto": "s01",
+      "voz": "Charon",
+      "modelo": "gemini-3.8-flash-tts",
+      "locucion": "Piensa en esto: ¿por qué una historia que ni siquiera empezó puede darte más vueltas en la cabeza que una relación larga que ya terminó bien?",
+      "start": 0.0,
+      "end": 7.63,
+      "duration": 7.63,
+      "pausa_despues": 0.3,
+      "palabras_clave": [],
+      "words": [
+        {
+          "text": "Piensa",
+          "start": 0.01,
+          "end": 0.49
+        },
+        {
+          "text": "en",
+          "start": 0.49,
+          "end": 0.65
+        },
+        {
+          "text": "esto:",
+          "start": 0.65,
+          "end": 1.42
+        },
+        {
+          "text": "¿por",
+          "start": 1.42,
+          "end": 1.61
+        },
+        {
+          "text": "qué",
+          "start": 1.61,
+          "end": 1.76
+        },
+        {
+          "text": "una",
+          "start": 1.76,
+          "end": 2.0
+        },
+        {
+          "text": "historia",
+          "start": 2.0,
+          "end": 2.37
+        },
+        {
+          "text": "que",
+          "start": 2.37,
+          "end": 2.52
+        },
+        {
+          "text": "ni",
+          "start": 2.52,
+          "end": 2.66
+        },
+        {
+          "text": "siquiera",
+          "start": 2.66,
+          "end": 3.18
+        },
+        {
+          "text": "empezó",
+          "start": 3.18,
+          "end": 3.62
+        },
+        {
+          "text": "puede",
+          "start": 3.62,
+          "end": 3.78
+        },
+        {
+          "text": "darte",
+          "start": 3.78,
+          "end": 4.09
+        },
+        {
+          "text": "más",
+          "start": 4.09,
+          "end": 4.28
+        },
+        {
+          "text": "vueltas",
+          "start": 4.28,
+          "end": 4.7
+        },
+        {
+          "text": "en",
+          "start": 4.7,
+          "end": 4.82
+        },
+        {
+          "text": "la",
+          "start": 4.82,
+          "end": 5.18
+        },
+        {
+          "text": "cabeza",
+          "start": 5.18,
+          "end": 5.33
+        },
+        {
+          "text": "que",
+          "start": 5.33,
+          "end": 5.52
+        },
+        {
+          "text": "una",
+          "start": 5.52,
+          "end": 5.78
+        },
+        {
+          "text": "relación",
+          "start": 5.78,
+          "end": 6.22
+        },
+        {
+          "text": "larga",
+          "start": 6.22,
+          "end": 6.62
+        },
+        {
+          "text": "que",
+          "start": 6.62,
+          "end": 6.8
+        },
+        {
+          "text": "ya",
+          "start": 6.8,
+          "end": 7.0
+        },
+        {
+          "text": "terminó",
+          "start": 7.0,
+          "end": 7.4
+        },
+        {
+          "text": "bien?",
+          "start": 7.4,
+          "end": 7.73
+        }
+      ],
+      "whisper_sim": 0.981
+    },
+    {
+      "id": "e02",
+      "personaje": "narrador",
+      "acto": "s01",
+      "voz": "Charon",
+      "modelo": "gemini-3.8-flash-tts",
+      "locucion": "La psicóloga Bluma Zeigarnik notó en un restaurante que los meseros recordaban con precisión los pedidos sin pagar… y los olvidaban segundos después de cerrar la cuenta.",
+      "start": 7.93,
+      "end": 17.35,
+      "duration": 9.42,
+      "pausa_despues": 0.3,
+      "palabras_clave": [],
+      "words": [
+        {
+          "text": "La",
+          "start": 7.93,
+          "end": 7.97
+        },
+        {
+          "text": "psicóloga",
+          "start": 7.97,
+          "end": 8.56
+        },
+        {
+          "text": "Bluma",
+          "start": 8.56,
+          "end": 9.08
+        },
+        {
+          "text": "Zeigarnik",
+          "start": 9.08,
+          "end": 9.62
+        },
+        {
+          "text": "notó",
+          "start": 9.62,
+          "end": 9.89
+        },
+        {
+          "text": "en",
+          "start": 9.89,
+          "end": 10.12
+        },
+        {
+          "text": "un",
+          "start": 10.12,
+          "end": 10.19
+        },
+        {
+          "text": "restaurante",
+          "start": 10.19,
+          "end": 11.06
+        },
+        {
+          "text": "que",
+          "start": 11.06,
+          "end": 11.36
+        },
+        {
+          "text": "los",
+          "start": 11.36,
+          "end": 11.45
+        },
+        {
+          "text": "meseros",
+          "start": 11.45,
+          "end": 11.9
+        },
+        {
+          "text": "recordaban",
+          "start": 11.9,
+          "end": 12.47
+        },
+        {
+          "text": "con",
+          "start": 12.47,
+          "end": 12.55
+        },
+        {
+          "text": "precisión",
+          "start": 12.55,
+          "end": 13.33
+        },
+        {
+          "text": "los",
+          "start": 13.33,
+          "end": 13.38
+        },
+        {
+          "text": "pedidos",
+          "start": 13.38,
+          "end": 13.84
+        },
+        {
+          "text": "sin",
+          "start": 13.84,
+          "end": 14.0
+        },
+        {
+          "text": "pagar…",
+          "start": 14.0,
+          "end": 14.64
+        },
+        {
+          "text": "y",
+          "start": 14.64,
+          "end": 14.7
+        },
+        {
+          "text": "los",
+          "start": 14.7,
+          "end": 14.93
+        },
+        {
+          "text": "olvidaban",
+          "start": 14.93,
+          "end": 15.99
+        },
+        {
+          "text": "segundos",
+          "start": 15.99,
+          "end": 16.04
+        },
+        {
+          "text": "después",
+          "start": 16.04,
+          "end": 16.44
+        },
+        {
+          "text": "de",
+          "start": 16.44,
+          "end": 16.64
+        },
+        {
+          "text": "cerrar",
+          "start": 16.64,
+          "end": 17.01
+        },
+        {
+          "text": "la",
+          "start": 17.01,
+          "end": 17.08
+        },
+        {
+          "text": "cuenta.",
+          "start": 17.08,
+          "end": 17.45
+        }
+      ],
+      "whisper_sim": 0.909
+    },
+    {
+      "id": "e03",
+      "personaje": "narrador",
+      "acto": "s02",
+      "voz": "Charon",
+      "modelo": "gemini-3.8-flash-tts",
+      "locucion": "Tu mente funciona igual que un navegador lleno de pestañas. Cada historia sin final claro queda abierta en segundo plano consumiendo atención todo el día.",
+      "start": 17.65,
+      "end": 25.22,
+      "duration": 7.57,
+      "pausa_despues": 0.3,
+      "palabras_clave": [],
+      "words": [
+        {
+          "text": "Tu",
+          "start": 17.65,
+          "end": 17.69
+        },
+        {
+          "text": "mente",
+          "start": 17.69,
+          "end": 17.91
+        },
+        {
+          "text": "funciona",
+          "start": 17.91,
+          "end": 18.34
+        },
+        {
+          "text": "igual",
+          "start": 18.34,
+          "end": 18.81
+        },
+        {
+          "text": "que",
+          "start": 18.81,
+          "end": 18.91
+        },
+        {
+          "text": "un",
+          "start": 18.91,
+          "end": 19.14
+        },
+        {
+          "text": "navegador",
+          "start": 19.14,
+          "end": 19.37
+        },
+        {
+          "text": "lleno",
+          "start": 19.37,
+          "end": 19.65
+        },
+        {
+          "text": "de",
+          "start": 19.65,
+          "end": 19.76
+        },
+        {
+          "text": "pestañas.",
+          "start": 19.76,
+          "end": 20.42
+        },
+        {
+          "text": "Cada",
+          "start": 20.42,
+          "end": 20.71
+        },
+        {
+          "text": "historia",
+          "start": 20.71,
+          "end": 21.11
+        },
+        {
+          "text": "sin",
+          "start": 21.11,
+          "end": 21.3
+        },
+        {
+          "text": "final",
+          "start": 21.3,
+          "end": 21.81
+        },
+        {
+          "text": "claro",
+          "start": 21.81,
+          "end": 21.97
+        },
+        {
+          "text": "queda",
+          "start": 21.97,
+          "end": 22.22
+        },
+        {
+          "text": "abierta",
+          "start": 22.22,
+          "end": 22.64
+        },
+        {
+          "text": "en",
+          "start": 22.64,
+          "end": 22.79
+        },
+        {
+          "text": "segundo",
+          "start": 22.79,
+          "end": 23.24
+        },
+        {
+          "text": "plano",
+          "start": 23.24,
+          "end": 23.54
+        },
+        {
+          "text": "consumiendo",
+          "start": 23.54,
+          "end": 24.04
+        },
+        {
+          "text": "atención",
+          "start": 24.04,
+          "end": 24.62
+        },
+        {
+          "text": "todo",
+          "start": 24.62,
+          "end": 24.87
+        },
+        {
+          "text": "el",
+          "start": 24.87,
+          "end": 25.01
+        },
+        {
+          "text": "día.",
+          "start": 25.01,
+          "end": 25.32
+        }
+      ],
+      "whisper_sim": 0.902
+    },
+    {
+      "id": "e04",
+      "personaje": "narrador",
+      "acto": "s02",
+      "voz": "Charon",
+      "modelo": "gemini-3.8-flash-tts",
+      "locucion": "Cuando alguien desaparece sin explicación o deja una frase a medias, ¿qué retiene más tu memoria? ¿A, el recuerdo bonito cerrado, o B, el capítulo interrumpido?",
+      "start": 25.52,
+      "end": 35.26,
+      "duration": 9.74,
+      "pausa_despues": 2.1,
+      "palabras_clave": [],
+      "words": [
+        {
+          "text": "Cuando",
+          "start": 25.52,
+          "end": 25.79
+        },
+        {
+          "text": "alguien",
+          "start": 25.79,
+          "end": 26.22
+        },
+        {
+          "text": "desaparece",
+          "start": 26.22,
+          "end": 26.83
+        },
+        {
+          "text": "sin",
+          "start": 26.83,
+          "end": 27.01
+        },
+        {
+          "text": "explicación",
+          "start": 27.01,
+          "end": 27.74
+        },
+        {
+          "text": "o",
+          "start": 27.74,
+          "end": 27.79
+        },
+        {
+          "text": "deja",
+          "start": 27.79,
+          "end": 27.98
+        },
+        {
+          "text": "una",
+          "start": 27.98,
+          "end": 28.24
+        },
+        {
+          "text": "frase",
+          "start": 28.24,
+          "end": 28.46
+        },
+        {
+          "text": "a",
+          "start": 28.46,
+          "end": 28.54
+        },
+        {
+          "text": "medias,",
+          "start": 28.54,
+          "end": 29.06
+        },
+        {
+          "text": "¿qué",
+          "start": 29.07,
+          "end": 29.35
+        },
+        {
+          "text": "retiene",
+          "start": 29.35,
+          "end": 30.04
+        },
+        {
+          "text": "más",
+          "start": 30.04,
+          "end": 30.08
+        },
+        {
+          "text": "tu",
+          "start": 30.08,
+          "end": 30.39
+        },
+        {
+          "text": "memoria?",
+          "start": 30.39,
+          "end": 30.9
+        },
+        {
+          "text": "¿A,",
+          "start": 30.9,
+          "end": 31.62
+        },
+        {
+          "text": "el",
+          "start": 31.62,
+          "end": 31.81
+        },
+        {
+          "text": "recuerdo",
+          "start": 31.81,
+          "end": 32.32
+        },
+        {
+          "text": "bonito",
+          "start": 32.32,
+          "end": 32.7
+        },
+        {
+          "text": "cerrado,",
+          "start": 32.7,
+          "end": 33.36
+        },
+        {
+          "text": "o",
+          "start": 33.36,
+          "end": 33.72
+        },
+        {
+          "text": "B,",
+          "start": 33.72,
+          "end": 34.08
+        },
+        {
+          "text": "el",
+          "start": 34.08,
+          "end": 34.35
+        },
+        {
+          "text": "capítulo",
+          "start": 34.35,
+          "end": 34.76
+        },
+        {
+          "text": "interrumpido?",
+          "start": 34.76,
+          "end": 35.36
+        }
+      ],
+      "whisper_sim": 0.83
+    },
+    {
+      "id": "e05",
+      "personaje": "narrador",
+      "acto": "s03",
+      "voz": "Charon",
+      "modelo": "gemini-3.8-flash-tts",
+      "locucion": "Exacto: la B. Por eso muchos confunden un casi algo con el amor de su vida. A veces no extrañas tanto a la persona… sino el final que nunca te dieron.",
+      "start": 37.36,
+      "end": 46.53,
+      "duration": 9.17,
+      "pausa_despues": 0.3,
+      "palabras_clave": [],
+      "words": [
+        {
+          "text": "Exacto:",
+          "start": 37.83,
+          "end": 38.08
+        },
+        {
+          "text": "la",
+          "start": 38.08,
+          "end": 38.31
+        },
+        {
+          "text": "B.",
+          "start": 38.31,
+          "end": 39.0
+        },
+        {
+          "text": "Por",
+          "start": 39.0,
+          "end": 39.29
+        },
+        {
+          "text": "eso",
+          "start": 39.29,
+          "end": 39.44
+        },
+        {
+          "text": "muchos",
+          "start": 39.44,
+          "end": 39.88
+        },
+        {
+          "text": "confunden",
+          "start": 39.88,
+          "end": 40.58
+        },
+        {
+          "text": "un",
+          "start": 40.58,
+          "end": 40.71
+        },
+        {
+          "text": "casi",
+          "start": 40.71,
+          "end": 41.01
+        },
+        {
+          "text": "algo",
+          "start": 41.01,
+          "end": 41.37
+        },
+        {
+          "text": "con",
+          "start": 41.37,
+          "end": 41.52
+        },
+        {
+          "text": "el",
+          "start": 41.52,
+          "end": 41.68
+        },
+        {
+          "text": "amor",
+          "start": 41.68,
+          "end": 41.98
+        },
+        {
+          "text": "de",
+          "start": 41.98,
+          "end": 42.12
+        },
+        {
+          "text": "su",
+          "start": 42.12,
+          "end": 42.28
+        },
+        {
+          "text": "vida.",
+          "start": 42.28,
+          "end": 42.86
+        },
+        {
+          "text": "A",
+          "start": 42.86,
+          "end": 42.93
+        },
+        {
+          "text": "veces",
+          "start": 42.93,
+          "end": 43.28
+        },
+        {
+          "text": "no",
+          "start": 43.28,
+          "end": 43.41
+        },
+        {
+          "text": "extrañas",
+          "start": 43.41,
+          "end": 44.25
+        },
+        {
+          "text": "tanto",
+          "start": 44.25,
+          "end": 44.33
+        },
+        {
+          "text": "a",
+          "start": 44.33,
+          "end": 44.41
+        },
+        {
+          "text": "la",
+          "start": 44.41,
+          "end": 44.54
+        },
+        {
+          "text": "persona…",
+          "start": 44.54,
+          "end": 45.23
+        },
+        {
+          "text": "sino",
+          "start": 45.23,
+          "end": 45.39
+        },
+        {
+          "text": "el",
+          "start": 45.39,
+          "end": 45.52
+        },
+        {
+          "text": "final",
+          "start": 45.52,
+          "end": 45.8
+        },
+        {
+          "text": "que",
+          "start": 45.8,
+          "end": 45.98
+        },
+        {
+          "text": "nunca",
+          "start": 45.98,
+          "end": 46.26
+        },
+        {
+          "text": "te",
+          "start": 46.26,
+          "end": 46.48
+        },
+        {
+          "text": "dieron.",
+          "start": 46.48,
+          "end": 46.62
+        }
+      ],
+      "whisper_sim": 0.921
+    },
+    {
+      "id": "e06",
+      "personaje": "narrador",
+      "acto": "s03",
+      "voz": "Charon",
+      "modelo": "gemini-3.8-flash-tts",
+      "locucion": "Y en el buen sentido, lo mismo explica el arte de despedirse en un punto alto: si dejas una conversación viva con una promesa clara para el jueves, la curiosidad sigue brillando.",
+      "start": 46.83,
+      "end": 55.47,
+      "duration": 8.64,
+      "pausa_despues": 0.3,
+      "palabras_clave": [],
+      "words": [
+        {
+          "text": "Y",
+          "start": 46.83,
+          "end": 46.87
+        },
+        {
+          "text": "en",
+          "start": 46.87,
+          "end": 46.91
+        },
+        {
+          "text": "el",
+          "start": 46.91,
+          "end": 47.0
+        },
+        {
+          "text": "buen",
+          "start": 47.0,
+          "end": 47.24
+        },
+        {
+          "text": "sentido,",
+          "start": 47.24,
+          "end": 47.6
+        },
+        {
+          "text": "lo",
+          "start": 47.6,
+          "end": 48.09
+        },
+        {
+          "text": "mismo",
+          "start": 48.09,
+          "end": 48.13
+        },
+        {
+          "text": "explica",
+          "start": 48.12,
+          "end": 48.58
+        },
+        {
+          "text": "el",
+          "start": 48.58,
+          "end": 48.7
+        },
+        {
+          "text": "arte",
+          "start": 48.7,
+          "end": 48.93
+        },
+        {
+          "text": "de",
+          "start": 48.93,
+          "end": 49.07
+        },
+        {
+          "text": "despedirse",
+          "start": 49.07,
+          "end": 49.68
+        },
+        {
+          "text": "en",
+          "start": 49.68,
+          "end": 49.82
+        },
+        {
+          "text": "un",
+          "start": 49.82,
+          "end": 49.92
+        },
+        {
+          "text": "punto",
+          "start": 49.92,
+          "end": 50.32
+        },
+        {
+          "text": "alto:",
+          "start": 50.32,
+          "end": 50.6
+        },
+        {
+          "text": "si",
+          "start": 50.6,
+          "end": 50.72
+        },
+        {
+          "text": "dejas",
+          "start": 50.72,
+          "end": 51.02
+        },
+        {
+          "text": "una",
+          "start": 51.02,
+          "end": 51.22
+        },
+        {
+          "text": "conversación",
+          "start": 51.22,
+          "end": 51.98
+        },
+        {
+          "text": "viva",
+          "start": 51.98,
+          "end": 52.18
+        },
+        {
+          "text": "con",
+          "start": 52.18,
+          "end": 52.35
+        },
+        {
+          "text": "una",
+          "start": 52.35,
+          "end": 52.6
+        },
+        {
+          "text": "promesa",
+          "start": 52.6,
+          "end": 52.98
+        },
+        {
+          "text": "clara",
+          "start": 52.98,
+          "end": 53.19
+        },
+        {
+          "text": "para",
+          "start": 53.19,
+          "end": 53.42
+        },
+        {
+          "text": "el",
+          "start": 53.42,
+          "end": 53.52
+        },
+        {
+          "text": "jueves,",
+          "start": 53.52,
+          "end": 53.94
+        },
+        {
+          "text": "la",
+          "start": 53.94,
+          "end": 54.22
+        },
+        {
+          "text": "curiosidad",
+          "start": 54.22,
+          "end": 54.72
+        },
+        {
+          "text": "sigue",
+          "start": 54.72,
+          "end": 55.05
+        },
+        {
+          "text": "brillando.",
+          "start": 55.05,
+          "end": 55.48
+        }
+      ],
+      "whisper_sim": 0.97
+    },
+    {
+      "id": "e10",
+      "personaje": "narrador",
+      "acto": "s06",
+      "voz": "Charon",
+      "modelo": "gemini-3.8-flash-tts",
+      "locucion": "Distingue entre misterio sano y falta de claridad. Cierra tus pestañas tóxicas… y termina las buenas charlas antes de que se apague la chispa.",
+      "start": 55.81,
+      "end": 63.71,
+      "duration": 7.9,
+      "pausa_despues": 0.6,
+      "palabras_clave": [],
+      "words": [
+        {
+          "text": "Distingue",
+          "start": 55.81,
+          "end": 56.39
+        },
+        {
+          "text": "entre",
+          "start": 56.39,
+          "end": 57.13
+        },
+        {
+          "text": "misterio",
+          "start": 57.13,
+          "end": 57.38
+        },
+        {
+          "text": "sano",
+          "start": 57.38,
+          "end": 57.63
+        },
+        {
+          "text": "y",
+          "start": 57.63,
+          "end": 57.74
+        },
+        {
+          "text": "falta",
+          "start": 57.74,
+          "end": 58.11
+        },
+        {
+          "text": "de",
+          "start": 58.11,
+          "end": 58.2
+        },
+        {
+          "text": "claridad.",
+          "start": 58.2,
+          "end": 59.06
+        },
+        {
+          "text": "Cierra",
+          "start": 59.06,
+          "end": 59.5
+        },
+        {
+          "text": "tus",
+          "start": 59.5,
+          "end": 59.71
+        },
+        {
+          "text": "pestañas",
+          "start": 59.71,
+          "end": 60.37
+        },
+        {
+          "text": "tóxicas…",
+          "start": 60.37,
+          "end": 60.84
+        },
+        {
+          "text": "y",
+          "start": 60.84,
+          "end": 60.89
+        },
+        {
+          "text": "termina",
+          "start": 60.89,
+          "end": 61.27
+        },
+        {
+          "text": "las",
+          "start": 61.27,
+          "end": 61.43
+        },
+        {
+          "text": "buenas",
+          "start": 61.43,
+          "end": 61.88
+        },
+        {
+          "text": "charlas",
+          "start": 61.88,
+          "end": 62.18
+        },
+        {
+          "text": "antes",
+          "start": 62.18,
+          "end": 62.42
+        },
+        {
+          "text": "de",
+          "start": 62.42,
+          "end": 62.53
+        },
+        {
+          "text": "que",
+          "start": 62.53,
+          "end": 62.69
+        },
+        {
+          "text": "se",
+          "start": 62.69,
+          "end": 62.8
+        },
+        {
+          "text": "apague",
+          "start": 62.8,
+          "end": 63.13
+        },
+        {
+          "text": "la",
+          "start": 63.13,
+          "end": 63.24
+        },
+        {
+          "text": "chispa.",
+          "start": 63.24,
+          "end": 63.72
+        }
+      ],
+      "whisper_sim": 0.936
+    },
+    {
+      "id": "e07",
+      "personaje": "diego",
+      "acto": "s04",
+      "voz": "Algenib",
+      "modelo": "gemini-3.8-flash-tts",
+      "locucion": "Mejor nos quedamos tres horas más hasta que ya no sepamos ni de qué hablar.",
+      "start": 64.06,
+      "end": 68.14,
+      "duration": 4.08,
+      "pausa_despues": 0.26,
+      "palabras_clave": [],
+      "words": [
+        {
+          "text": "Mejor",
+          "start": 64.06,
+          "end": 64.28
+        },
+        {
+          "text": "nos",
+          "start": 64.28,
+          "end": 64.48
+        },
+        {
+          "text": "quedamos",
+          "start": 64.48,
+          "end": 65.32
+        },
+        {
+          "text": "tres",
+          "start": 65.32,
+          "end": 65.36
+        },
+        {
+          "text": "horas",
+          "start": 65.36,
+          "end": 65.69
+        },
+        {
+          "text": "más",
+          "start": 65.69,
+          "end": 65.93
+        },
+        {
+          "text": "hasta",
+          "start": 65.93,
+          "end": 66.3
+        },
+        {
+          "text": "que",
+          "start": 66.3,
+          "end": 66.47
+        },
+        {
+          "text": "ya",
+          "start": 66.47,
+          "end": 66.61
+        },
+        {
+          "text": "no",
+          "start": 66.61,
+          "end": 66.75
+        },
+        {
+          "text": "sepamos",
+          "start": 66.75,
+          "end": 67.24
+        },
+        {
+          "text": "ni",
+          "start": 67.24,
+          "end": 67.38
+        },
+        {
+          "text": "de",
+          "start": 67.38,
+          "end": 67.55
+        },
+        {
+          "text": "qué",
+          "start": 67.55,
+          "end": 67.76
+        },
+        {
+          "text": "hablar.",
+          "start": 67.76,
+          "end": 68.24
+        }
+      ],
+      "whisper_sim": 0.968
+    },
+    {
+      "id": "e08",
+      "personaje": "mateo",
+      "acto": "s04",
+      "voz": "Achird",
+      "modelo": "gemini-3.8-flash-tts",
+      "locucion": "Me encantó esto. Te debo el final de esa historia el jueves a las seis.",
+      "start": 68.4,
+      "end": 73.07,
+      "duration": 4.67,
+      "pausa_despues": 0.26,
+      "palabras_clave": [],
+      "words": [
+        {
+          "text": "Me",
+          "start": 68.4,
+          "end": 68.51
+        },
+        {
+          "text": "encantó",
+          "start": 68.51,
+          "end": 69.66
+        },
+        {
+          "text": "esto.",
+          "start": 69.66,
+          "end": 70.11
+        },
+        {
+          "text": "Te",
+          "start": 70.11,
+          "end": 70.25
+        },
+        {
+          "text": "debo",
+          "start": 70.25,
+          "end": 70.507
+        },
+        {
+          "text": "el",
+          "start": 70.507,
+          "end": 70.763
+        },
+        {
+          "text": "final",
+          "start": 70.763,
+          "end": 71.02
+        },
+        {
+          "text": "de",
+          "start": 71.02,
+          "end": 71.15
+        },
+        {
+          "text": "esa",
+          "start": 71.15,
+          "end": 71.51
+        },
+        {
+          "text": "historia",
+          "start": 71.51,
+          "end": 71.93
+        },
+        {
+          "text": "el",
+          "start": 71.93,
+          "end": 72.11
+        },
+        {
+          "text": "jueves",
+          "start": 72.11,
+          "end": 72.48
+        },
+        {
+          "text": "a",
+          "start": 72.48,
+          "end": 72.56
+        },
+        {
+          "text": "las",
+          "start": 72.56,
+          "end": 72.77
+        },
+        {
+          "text": "seis.",
+          "start": 72.77,
+          "end": 73.07
+        }
+      ],
+      "whisper_sim": 0.759
+    },
+    {
+      "id": "e09",
+      "personaje": "sofia",
+      "acto": "s05",
+      "voz": "Sulafat",
+      "modelo": "gemini-3.8-flash-tts",
+      "locucion": "No se sintió como juego frío… me dejó con ganas de volver a escucharlo.",
+      "start": 73.33,
+      "end": 78.32,
+      "duration": 4.99,
+      "pausa_despues": 0.26,
+      "palabras_clave": [],
+      "words": [
+        {
+          "text": "No",
+          "start": 73.33,
+          "end": 73.41
+        },
+        {
+          "text": "se",
+          "start": 73.41,
+          "end": 73.61
+        },
+        {
+          "text": "sintió",
+          "start": 73.61,
+          "end": 74.6
+        },
+        {
+          "text": "como",
+          "start": 74.6,
+          "end": 74.64
+        },
+        {
+          "text": "juego",
+          "start": 74.64,
+          "end": 75.21
+        },
+        {
+          "text": "frío…",
+          "start": 75.21,
+          "end": 75.83
+        },
+        {
+          "text": "me",
+          "start": 75.83,
+          "end": 75.99
+        },
+        {
+          "text": "dejó",
+          "start": 75.99,
+          "end": 76.31
+        },
+        {
+          "text": "con",
+          "start": 76.31,
+          "end": 76.55
+        },
+        {
+          "text": "ganas",
+          "start": 76.55,
+          "end": 76.96
+        },
+        {
+          "text": "de",
+          "start": 76.96,
+          "end": 77.23
+        },
+        {
+          "text": "volver",
+          "start": 77.23,
+          "end": 77.59
+        },
+        {
+          "text": "a",
+          "start": 77.59,
+          "end": 77.67
+        },
+        {
+          "text": "escucharlo.",
+          "start": 77.67,
+          "end": 78.33
+        }
+      ],
+      "whisper_sim": 0.966
+    }
+  ],
+  "interactive_pause_added": true,
+  "whisper_engine": "whisper.cpp b5907 ggml-base.bin",
+  "avg_sim": 0.914
+}

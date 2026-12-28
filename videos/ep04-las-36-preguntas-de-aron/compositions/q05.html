@@ -1,0 +1,39 @@
+<template><style>
+      #root{position:absolute;inset:0;overflow:hidden;background:#f7f2e8;font-family:"Outfit",sans-serif;color:#0f172a;}
+      #ans{position:absolute;left:50%;top:78px;transform:translateX(-50%);padding:8px 26px;border-radius:999px;background:#fbbf24;color:#111827;font-size:28px;font-weight:900;z-index:8;}
+      #ttl{position:absolute;left:44px;right:44px;top:148px;text-align:center;font-size:34px;font-weight:900;z-index:8;}
+      .lbl{position:absolute;font-size:19px;font-weight:900;padding:7px 14px;border-radius:10px;box-shadow:0 8px 18px rgba(15,23,42,0.12);}
+    </style><div id="root" data-composition-id="q05" data-width="720" data-height="1280">
+      <div id="ans" data-layout-ignore>LA REGLA REAL</div>
+      <div id="ttl" data-layout-ignore>Ni muy brusco, ni plano</div>
+      <svg viewBox="0 0 720 720" width="720" height="720" style="position:absolute;top:138px;left:0;" data-layout-ignore>
+        <!-- Rejilla de papel milimetrado editorial -->
+        <g stroke="rgba(15,23,42,0.08)" stroke-width="2">
+          <line x1="80" y1="120" x2="640" y2="120"/><line x1="80" y1="220" x2="640" y2="220"/><line x1="80" y1="320" x2="640" y2="320"/><line x1="80" y1="420" x2="640" y2="420"/>
+          <line x1="210" y1="90" x2="210" y2="530"/><line x1="340" y1="90" x2="340" y2="530"/><line x1="470" y1="90" x2="470" y2="530"/><line x1="600" y1="90" x2="600" y2="530"/>
+        </g>
+        <!-- Área sombreada bajo la escalera dorada -->
+        <polygon id="g-fill" points="80,530 80,520 210,520 210,415 340,415 340,305 470,305 470,195 615,195 615,530" fill="rgba(217,119,6,0.14)" opacity="0"/>
+        <line x1="80" y1="90" x2="80" y2="530" stroke="#64748b" stroke-width="4"/>
+        <line x1="70" y1="530" x2="650" y2="530" stroke="#64748b" stroke-width="4"/>
+        <text x="646" y="562" fill="#475569" font-family="JetBrains Mono, monospace" font-size="16" font-weight="800" text-anchor="end">TIEMPO →</text>
+        <text x="66" y="114" fill="#475569" font-family="JetBrains Mono, monospace" font-size="14" font-weight="800" text-anchor="end">ALTO</text>
+        <path id="p-red" d="M80,520 L145,140 L215,150" fill="none" stroke="#ef4444" stroke-width="10" stroke-linecap="round" pathLength="100" stroke-dashoffset="100"/>
+        <path id="p-gry" d="M80,505 L620,492" fill="none" stroke="#94a3b8" stroke-width="8" stroke-dasharray="14 10" pathLength="100" stroke-dashoffset="100"/>
+        <path id="p-gld" d="M80,520 L210,520 L210,415 L340,415 L340,305 L470,305 L470,195 L615,195" fill="none" stroke="#d97706" stroke-width="12" stroke-linejoin="round" pathLength="100" stroke-dashoffset="100"/>
+        <circle id="dot1" cx="80" cy="520" r="14" fill="#0284c7" stroke="#fff" stroke-width="3"/>
+        <circle id="dot2" cx="105" cy="520" r="14" fill="#ec4899" stroke="#fff" stroke-width="3"/>
+      </svg>
+      <div class="lbl" style="left:195px;top:255px;background:#fee2e2;color:#b91c1c;border:2px solid #fca5a5;" data-layout-ignore>ESPANTA</div>
+      <div class="lbl" style="right:68px;top:582px;background:#e2e8f0;color:#475569;border:2px solid #cbd5e1;" data-layout-ignore>ABURRE</div>
+      <div class="lbl" style="right:68px;top:270px;background:#fef3c7;color:#92400e;border:2px solid #f59e0b;" data-layout-ignore>CONEXIÓN ▲</div>
+    </div><script>
+      const tl=gsap.timeline({paused:true});
+      tl.fromTo("#ans",{scale:2.0,opacity:0},{scale:1,opacity:1,duration:0.35,ease:"back.out(1.7)"},0.12);
+      tl.to("#p-red",{strokeDashoffset:0,duration:1.1,ease:"power2.out"},0.9);
+      tl.to("#p-gry",{strokeDashoffset:0,duration:1.2,ease:"none"},2.6);
+      tl.to("#p-gld",{strokeDashoffset:0,duration:2.6,ease:"power2.inOut"},4.2);
+      tl.to("#g-fill",{opacity:1,duration:1.6,ease:"power2.out"},5.2);
+      tl.to("#dot1,#dot2",{x:500,y:-325,duration:2.6,ease:"power2.inOut"},4.2);
+      window.__timelines["q05"]=tl;tl.seek(0);
+    </script></template>

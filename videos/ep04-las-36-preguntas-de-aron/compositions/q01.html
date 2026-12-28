@@ -1,0 +1,109 @@
+<template><style>
+      #root{position:absolute;inset:0;overflow:hidden;background:#0a101b;font-family:"Outfit",sans-serif;color:#f8fafc;}
+      #glass{position:absolute;left:355px;top:170px;width:10px;height:734px;border-radius:4px;background:linear-gradient(180deg,rgba(56,189,248,0.12),rgba(56,189,248,0.72),rgba(251,191,36,0.45),rgba(56,189,248,0.1));box-shadow:0 0 24px rgba(56,189,248,0.48);z-index:7;}
+      #timer{position:absolute;left:50%;top:72px;transform:translateX(-50%);padding:10px 26px;border-radius:16px;background:rgba(9,13,20,0.92);border:2.5px solid #38bdf8;font-family:"JetBrains Mono",monospace;font-size:38px;font-weight:900;color:#7dd3fc;letter-spacing:0.06em;z-index:9;display:flex;align-items:center;gap:12px;white-space:nowrap;box-shadow:0 12px 30px rgba(0,0,0,0.5);}
+      #ttl{position:absolute;left:42px;right:42px;top:158px;text-align:center;font-size:36px;font-weight:900;line-height:1.08;z-index:8;text-shadow:0 6px 20px rgba(0,0,0,0.6);}
+      #ttl em{font-family:"Playfair Display",serif;font-style:italic;color:#fbbf24;}
+      #cam{position:absolute;inset:0;transform-origin:50% 56%;}
+      #beam-svg{position:absolute;inset:0;z-index:8;pointer-events:none;}
+      #vig{position:absolute;inset:0;box-shadow:inset 0 0 140px rgba(0,0,0,0.64);pointer-events:none;z-index:9;}
+    </style><div id="root" data-composition-id="q01" data-width="720" data-height="1280">
+      <div id="timer" data-layout-ignore><img src="assets/stickers/stopwatch.png" width="38" height="38" alt=""/><span id="tm-v">00:00</span></div>
+      <div id="ttl" data-layout-ignore>¿Conexión en <em>menos de 1 hora</em>?</div>
+      <div id="cam">
+        <svg id="q1s" viewBox="0 0 720 1280" width="720" height="1280">
+          <defs>
+            <radialGradient id="q1-cl" cx="25%" cy="46%" r="48%"><stop offset="0%" stop-color="#38bdf8" stop-opacity="0.26"/><stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/></radialGradient>
+            <radialGradient id="q1-cr" cx="75%" cy="46%" r="48%"><stop offset="0%" stop-color="#fbbf24" stop-opacity="0.24"/><stop offset="100%" stop-color="#fbbf24" stop-opacity="0"/></radialGradient>
+          </defs>
+          <rect width="720" height="904" fill="#111a2b"/>
+          <rect width="720" height="904" fill="url(#q1-cl)"/>
+          <rect width="720" height="904" fill="url(#q1-cr)"/>
+          <g fill="rgba(255,255,255,0.035)">
+            <rect x="24" y="210" width="16" height="580"/><rect x="64" y="210" width="16" height="580"/><rect x="104" y="210" width="16" height="580"/><rect x="144" y="210" width="16" height="580"/><rect x="184" y="210" width="16" height="580"/><rect x="224" y="210" width="16" height="580"/><rect x="264" y="210" width="16" height="580"/>
+            <rect x="440" y="210" width="16" height="580"/><rect x="480" y="210" width="16" height="580"/><rect x="520" y="210" width="16" height="580"/><rect x="560" y="210" width="16" height="580"/><rect x="600" y="210" width="16" height="580"/><rect x="640" y="210" width="16" height="580"/><rect x="680" y="210" width="16" height="580"/>
+          </g>
+          <rect x="92" y="236" width="176" height="14" rx="7" fill="#bae6fd" opacity="0.52"/>
+          <rect x="452" y="236" width="176" height="14" rx="7" fill="#fde68a" opacity="0.52"/>
+          <rect x="0" y="790" width="720" height="114" fill="#0d1522"/>
+          <rect x="0" y="904" width="720" height="376" fill="#080d16"/>
+          <line x1="0" y1="904" x2="720" y2="904" stroke="#334155" stroke-width="4"/>
+          <ellipse cx="185" cy="908" rx="72" ry="13" fill="rgba(0,0,0,0.58)"/>
+          <ellipse cx="535" cy="908" rx="72" ry="13" fill="rgba(0,0,0,0.58)"/>
+          <rect x="275" y="655" width="76" height="12" rx="4" fill="#334155"/>
+          <rect x="292" y="638" width="42" height="17" rx="3" fill="#e2e8f0" opacity="0.72"/>
+          <rect x="369" y="655" width="76" height="12" rx="4" fill="#334155"/>
+          <rect x="386" y="638" width="42" height="17" rx="3" fill="#fef3c7" opacity="0.78"/>
+          <text x="185" y="328" fill="#7dd3fc" font-family="JetBrains Mono, monospace" font-size="16" font-weight="800" text-anchor="middle" opacity="0.78">SUJETO A</text>
+          <text x="535" y="328" fill="#fde68a" font-family="JetBrains Mono, monospace" font-size="16" font-weight="800" text-anchor="middle" opacity="0.78">SUJETO B</text>
+        </svg>
+        <!-- Rayo y haz de conexión creciente entre Mateo y Sofía a través del cristal -->
+        <svg id="beam-svg" viewBox="0 0 720 1280" width="720" height="1280" data-layout-ignore>
+          <defs>
+            <linearGradient id="beam-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#38bdf8"/>
+              <stop offset="50%" stop-color="#fde68a"/>
+              <stop offset="100%" stop-color="#fbbf24"/>
+            </linearGradient>
+            <radialGradient id="core-burst" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#fef3c7" stop-opacity="0.95"/>
+              <stop offset="45%" stop-color="#fbbf24" stop-opacity="0.52"/>
+              <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+            </radialGradient>
+            <filter id="bolt-blur" x="-30%" y="-80%" width="160%" height="260%"><feGaussianBlur stdDeviation="6"/></filter>
+          </defs>
+          <!-- Halo central donde se cruzan los pulsos -->
+          <circle id="mid-burst" cx="360" cy="610" r="88" fill="url(#core-burst)" opacity="0.08"/>
+          <!-- Haz difuso que engorda con el reloj -->
+          <line id="beam-glow" x1="214" y1="610" x2="506" y2="610" stroke="url(#beam-grad)" stroke-width="6" stroke-linecap="round" filter="url(#bolt-blur)" opacity="0.22"/>
+          <!-- Dos rayos zig-zag alternados (efecto chispa real sin Math.random) -->
+          <path id="bolt-a" d="M214,610 L256,596 L292,624 L334,588 L360,618 L392,584 L430,626 L468,596 L506,610" fill="none" stroke="#7dd3fc" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" opacity="0.35"/>
+          <path id="bolt-b" d="M214,610 L250,626 L288,590 L328,628 L360,592 L396,626 L438,590 L472,620 L506,610" fill="none" stroke="#fef3c7" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" opacity="0"/>
+          <!-- Chispas viajando de ida y vuelta -->
+          <circle id="sp1" cx="214" cy="610" r="6" fill="#7dd3fc" opacity="0"/>
+          <circle id="sp2" cx="506" cy="610" r="6" fill="#fde68a" opacity="0"/>
+          <circle id="sp3" cx="214" cy="610" r="8" fill="#fef3c7" opacity="0"/>
+          <circle id="sp4" cx="506" cy="610" r="8" fill="#fbbf24" opacity="0"/>
+        </svg>
+      </div>
+      <div id="glass" data-layout-ignore></div>
+      <div id="vig" data-layout-ignore></div>
+    </div><script>
+      const R=window.Rig;
+      document.getElementById("q1s").innerHTML+=
+        R.svgCharacter("q1m","mateo",{x:185,y:815,facing:1,scale:1.0})+
+        R.svgCharacter("q1sf","sofia",{x:535,y:815,facing:-1,scale:1.0});
+      const tl=gsap.timeline({paused:true});
+      const o={m:0},tv=document.getElementById("tm-v");
+      tl.to(o,{m:45,duration:12.6,ease:"power2.inOut",onUpdate:()=>{const mm=Math.floor(o.m),ss=Math.round((o.m-mm)*59);tv.textContent=String(mm).padStart(2,"0")+":"+String(ss).padStart(2,"0");}},0.2);
+      R.setMood(tl,"q1m",0.05,"calm");R.setMood(tl,"q1sf",0.05,"neutral");
+      R.setMood(tl,"q1m",5.2,"engaged");R.setMood(tl,"q1sf",5.8,"engaged");
+      R.setMood(tl,"q1m",10.2,"laughing");R.setMood(tl,"q1sf",10.6,"laughing");
+      R.addBreath(tl,"q1m",0,13.9,3.0,0.016);R.addBreath(tl,"q1sf",0,13.9,2.8,0.016);
+      R.addBlinks(tl,"q1m",[1.4,4.2,7.8,10.4]);R.addBlinks(tl,"q1sf",[2.0,5.2,8.8]);
+      tl.fromTo("#cam",{scale:1.0},{scale:1.09,duration:13.2,ease:"sine.inOut"},0);
+      // El rayo nace tenue y azul, se carga y termina en un haz dorado brillante al minuto 45
+      tl.to("#beam-glow",{attr:{"stroke-width":38},opacity:0.86,duration:12.2,ease:"power2.in"},0.3);
+      tl.to("#mid-burst",{scale:1.38,opacity:0.95,duration:12.0,ease:"power2.in",svgOrigin:"360 610"},0.4);
+      tl.to("#bolt-a",{stroke:"#fde68a",attr:{"stroke-width":6.5},duration:11.5,ease:"power2.in"},0.5);
+      tl.to("#bolt-b",{stroke:"#fbbf24",attr:{"stroke-width":5.5},duration:11.5,ease:"power2.in"},0.5);
+      tl.to("#timer",{borderColor:"#fbbf24",duration:8.0,ease:"power2.inOut"},4.5);
+      tl.to("#tm-v",{color:"#fde68a",duration:8.0,ease:"power2.inOut"},4.5);
+      tl.to("#glass",{opacity:0.12,duration:7.0,ease:"sine.inOut"},5.5);
+      // Alternancia eléctrica rápida (más intensa conforme sube el reloj)
+      [0.6,1.8,2.9,3.9,4.8,5.6,6.3,7.0,7.6,8.2,8.7,9.2,9.7,10.1,10.5,10.9,11.3,11.7,12.1,12.5,12.9].forEach((t,i)=>{
+        const hot = Math.min(1, 0.35 + i * 0.04);
+        tl.set("#bolt-a",{opacity:i%2===0 ? hot : 0.12},t);
+        tl.set("#bolt-b",{opacity:i%2===1 ? hot : 0.08},t);
+      });
+      // Pulsos viajando entre ambos
+      [1.0,3.2,5.4,7.4,9.2,10.8].forEach((t,i)=>{
+        tl.fromTo("#sp1",{x:0,opacity:1},{x:292,opacity:0.1,duration:Math.max(0.55,1.15-i*0.1),ease:"power2.inOut",immediateRender:false},t);
+        tl.fromTo("#sp2",{x:0,opacity:1},{x:-292,opacity:0.1,duration:Math.max(0.55,1.15-i*0.1),ease:"power2.inOut",immediateRender:false},t+0.35);
+      });
+      [6.8,8.6,10.2,11.6].forEach((t)=>{
+        tl.fromTo("#sp3",{x:0,opacity:1,scale:1.2},{x:292,opacity:0.2,scale:1.6,duration:0.62,ease:"power2.in",immediateRender:false},t);
+        tl.fromTo("#sp4",{x:0,opacity:1,scale:1.2},{x:-292,opacity:0.2,scale:1.6,duration:0.62,ease:"power2.in",immediateRender:false},t+0.25);
+      });
+      window.__timelines["q01"]=tl;tl.seek(0);
+    </script></template>

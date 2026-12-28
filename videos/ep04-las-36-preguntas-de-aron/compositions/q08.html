@@ -1,0 +1,53 @@
+<template><style>
+      #root{position:absolute;inset:0;overflow:hidden;background:#10111a;font-family:"Outfit",sans-serif;color:#fef3c7;}
+      .rp{position:absolute;left:330px;top:630px;border-radius:999px;border:3px solid rgba(251,191,36,0.45);transform:translate(-50%,-50%);pointer-events:none;z-index:4;}
+      #r1{width:280px;height:280px;}#r2{width:460px;height:460px;}
+      #vig{position:absolute;inset:0;box-shadow:inset 0 0 140px rgba(0,0,0,0.65);pointer-events:none;z-index:9;}
+    </style><div id="root" data-composition-id="q08" data-width="720" data-height="1280">
+      <!-- Sala íntima nocturna con ventana lluviosa, bokeh cálido de ciudad y suelo de madera -->
+      <svg viewBox="0 0 720 1280" width="720" height="1280" style="position:absolute;inset:0;z-index:1;" data-layout-ignore>
+        <defs>
+          <radialGradient id="q8-wg" cx="28%" cy="38%" r="55%"><stop offset="0%" stop-color="#fbbf24" stop-opacity="0.32"/><stop offset="100%" stop-color="#fbbf24" stop-opacity="0"/></radialGradient>
+        </defs>
+        <rect width="720" height="945" fill="#181622"/>
+        <rect width="720" height="945" fill="url(#q8-wg)"/>
+        <!-- Ventana amplia con lluvia diagonal y luces de ciudad cálidas -->
+        <rect x="430" y="136" width="236" height="390" rx="14" fill="#0d1728" stroke="#6b4426" stroke-width="10"/>
+        <circle cx="496" cy="404" r="22" fill="#fbbf24" opacity="0.32"/>
+        <circle cx="566" cy="368" r="30" fill="#fb7185" opacity="0.22"/>
+        <circle cx="614" cy="442" r="24" fill="#38bdf8" opacity="0.24"/>
+        <g stroke="rgba(186,230,253,0.45)" stroke-width="2.5" stroke-linecap="round">
+          <line x1="472" y1="168" x2="452" y2="230"/><line x1="538" y1="192" x2="518" y2="262"/><line x1="604" y1="158" x2="584" y2="220"/>
+          <line x1="498" y1="290" x2="478" y2="352"/><line x1="564" y1="312" x2="544" y2="380"/><line x1="628" y1="278" x2="608" y2="344"/>
+          <line x1="468" y1="422" x2="448" y2="486"/><line x1="590" y1="436" x2="570" y2="496"/>
+        </g>
+        <line x1="548" y1="136" x2="548" y2="526" stroke="#6b4426" stroke-width="6"/>
+        <line x1="430" y1="330" x2="666" y2="330" stroke="#6b4426" stroke-width="6"/>
+        <rect x="416" y="522" width="264" height="16" rx="4" fill="#785130"/>
+        <!-- Lámpara cálida a la izquierda -->
+        <rect x="78" y="320" width="90" height="58" rx="10" fill="#92400e" stroke="#fbbf24" stroke-width="3"/>
+        <rect x="118" y="378" width="10" height="148" fill="#4f311b"/>
+        <rect x="52" y="526" width="142" height="14" rx="4" fill="#6b4426"/>
+        <circle cx="123" cy="396" r="64" fill="rgba(251,191,36,0.22)"/>
+        <!-- Piso real (y=945) -->
+        <rect x="0" y="945" width="720" height="335" fill="#110e15"/>
+        <line x1="0" y1="945" x2="720" y2="945" stroke="#5c3b2a" stroke-width="4"/>
+        <ellipse cx="330" cy="949" rx="92" ry="15" fill="rgba(0,0,0,0.62)"/>
+      </svg>
+      <div id="r1" class="rp" data-layout-ignore></div>
+      <div id="r2" class="rp" data-layout-ignore></div>
+      <svg id="q8s" viewBox="0 0 720 1280" width="720" height="1280" style="position:absolute;inset:0;z-index:5;"></svg>
+      <div id="vig" data-layout-ignore></div>
+    </div><script>
+      const R=window.Rig;
+      document.getElementById("q8s").innerHTML=R.svgCharacter("q8m","mateo",{x:330,y:840,facing:1,scale:1.18});
+      const tl=gsap.timeline({paused:true});
+      R.setMood(tl,"q8m",0.05,"calm");
+      R.addBreath(tl,"q8m",0,6.8,3.2,0.015);
+      R.addBlinks(tl,"q8m",[1.6,4.6]);
+      R.addLipSync(tl,"q8m",[{"text": "Te", "start": 64.83, "end": 64.87}, {"text": "cambio", "start": 64.86, "end": 65.22}, {"text": "la", "start": 65.22, "end": 65.36}, {"text": "pregunta:", "start": 65.36, "end": 66.14}, {"text": "¿cuál", "start": 66.34, "end": 66.46}, {"text": "es", "start": 66.46, "end": 66.64}, {"text": "el", "start": 66.64, "end": 66.72}, {"text": "recuerdo", "start": 66.72, "end": 67.25}, {"text": "que", "start": 67.25, "end": 67.45}, {"text": "siempre", "start": 67.45, "end": 67.92}, {"text": "te", "start": 67.92, "end": 68.05}, {"text": "calma", "start": 68.05, "end": 68.39}, {"text": "cuando", "start": 68.39, "end": 68.78}, {"text": "tienes", "start": 68.78, "end": 69.18}, {"text": "un", "start": 69.18, "end": 69.34}, {"text": "día", "start": 69.34, "end": 69.52}, {"text": "pesado?", "start": 69.52, "end": 70.1}],64.830,"smile");
+      tl.fromTo("#r1",{scale:0.5,opacity:0.8},{scale:1.5,opacity:0,duration:2.6,ease:"power2.out",immediateRender:false},0.4);
+      tl.fromTo("#r2",{scale:0.4,opacity:0.65},{scale:1.4,opacity:0,duration:3.0,ease:"power2.out",immediateRender:false},2.6);
+      tl.to("#q8m-head",{rotation:-4,duration:0.8,ease:"sine.inOut",svgOrigin:"0 -168"},1.2);
+      window.__timelines["q08"]=tl;tl.seek(0);
+    </script></template>

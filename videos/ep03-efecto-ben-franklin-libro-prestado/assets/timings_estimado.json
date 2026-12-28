@@ -1,0 +1,1389 @@
+{
+  "titulo": "El truco del libro prestado (Ben Franklin)",
+  "formato": "9:16",
+  "fps": 24,
+  "estimado_sin_audio": true,
+  "total_duration": 98.393,
+  "escenas": [
+    {
+      "id": "e01",
+      "personaje": "narrador",
+      "acto": "s01",
+      "locucion": "Casi todos intentamos caer bien regalando cosas, elogiando sin parar o haciendo mil favores. Pero en pleno siglo dieciocho, Benjamin Franklin descubrió que el truco funciona justo al revés.",
+      "start": 0.0,
+      "end": 10.943,
+      "duration": 10.943,
+      "pausa_despues": 0.3,
+      "words": [
+        {
+          "text": "Casi",
+          "start": 0.0,
+          "end": 0.377
+        },
+        {
+          "text": "todos",
+          "start": 0.377,
+          "end": 0.755
+        },
+        {
+          "text": "intentamos",
+          "start": 0.755,
+          "end": 1.132
+        },
+        {
+          "text": "caer",
+          "start": 1.132,
+          "end": 1.509
+        },
+        {
+          "text": "bien",
+          "start": 1.509,
+          "end": 1.887
+        },
+        {
+          "text": "regalando",
+          "start": 1.887,
+          "end": 2.264
+        },
+        {
+          "text": "cosas,",
+          "start": 2.264,
+          "end": 2.641
+        },
+        {
+          "text": "elogiando",
+          "start": 2.641,
+          "end": 3.019
+        },
+        {
+          "text": "sin",
+          "start": 3.019,
+          "end": 3.396
+        },
+        {
+          "text": "parar",
+          "start": 3.396,
+          "end": 3.773
+        },
+        {
+          "text": "o",
+          "start": 3.773,
+          "end": 4.151
+        },
+        {
+          "text": "haciendo",
+          "start": 4.151,
+          "end": 4.528
+        },
+        {
+          "text": "mil",
+          "start": 4.528,
+          "end": 4.905
+        },
+        {
+          "text": "favores.",
+          "start": 4.905,
+          "end": 5.283
+        },
+        {
+          "text": "Pero",
+          "start": 5.283,
+          "end": 5.66
+        },
+        {
+          "text": "en",
+          "start": 5.66,
+          "end": 6.038
+        },
+        {
+          "text": "pleno",
+          "start": 6.038,
+          "end": 6.415
+        },
+        {
+          "text": "siglo",
+          "start": 6.415,
+          "end": 6.792
+        },
+        {
+          "text": "dieciocho,",
+          "start": 6.792,
+          "end": 7.17
+        },
+        {
+          "text": "Benjamin",
+          "start": 7.17,
+          "end": 7.547
+        },
+        {
+          "text": "Franklin",
+          "start": 7.547,
+          "end": 7.924
+        },
+        {
+          "text": "descubrió",
+          "start": 7.924,
+          "end": 8.302
+        },
+        {
+          "text": "que",
+          "start": 8.302,
+          "end": 8.679
+        },
+        {
+          "text": "el",
+          "start": 8.679,
+          "end": 9.056
+        },
+        {
+          "text": "truco",
+          "start": 9.056,
+          "end": 9.434
+        },
+        {
+          "text": "funciona",
+          "start": 9.434,
+          "end": 9.811
+        },
+        {
+          "text": "justo",
+          "start": 9.811,
+          "end": 10.188
+        },
+        {
+          "text": "al",
+          "start": 10.188,
+          "end": 10.566
+        },
+        {
+          "text": "revés.",
+          "start": 10.566,
+          "end": 10.943
+        }
+      ]
+    },
+    {
+      "id": "e02",
+      "personaje": "narrador",
+      "acto": "s01",
+      "locucion": "En su biblioteca y en la política de Filadelfia, un rival inteligente se oponía a él en público. Franklin no discutió ni le rogó amistad: hizo algo rarísimo.",
+      "start": 11.243,
+      "end": 21.809,
+      "duration": 10.566,
+      "pausa_despues": 0.3,
+      "words": [
+        {
+          "text": "En",
+          "start": 11.243,
+          "end": 11.62
+        },
+        {
+          "text": "su",
+          "start": 11.62,
+          "end": 11.998
+        },
+        {
+          "text": "biblioteca",
+          "start": 11.998,
+          "end": 12.375
+        },
+        {
+          "text": "y",
+          "start": 12.375,
+          "end": 12.752
+        },
+        {
+          "text": "en",
+          "start": 12.752,
+          "end": 13.13
+        },
+        {
+          "text": "la",
+          "start": 13.13,
+          "end": 13.507
+        },
+        {
+          "text": "política",
+          "start": 13.507,
+          "end": 13.885
+        },
+        {
+          "text": "de",
+          "start": 13.885,
+          "end": 14.262
+        },
+        {
+          "text": "Filadelfia,",
+          "start": 14.262,
+          "end": 14.639
+        },
+        {
+          "text": "un",
+          "start": 14.639,
+          "end": 15.017
+        },
+        {
+          "text": "rival",
+          "start": 15.017,
+          "end": 15.394
+        },
+        {
+          "text": "inteligente",
+          "start": 15.394,
+          "end": 15.771
+        },
+        {
+          "text": "se",
+          "start": 15.771,
+          "end": 16.149
+        },
+        {
+          "text": "oponía",
+          "start": 16.149,
+          "end": 16.526
+        },
+        {
+          "text": "a",
+          "start": 16.526,
+          "end": 16.903
+        },
+        {
+          "text": "él",
+          "start": 16.903,
+          "end": 17.281
+        },
+        {
+          "text": "en",
+          "start": 17.281,
+          "end": 17.658
+        },
+        {
+          "text": "público.",
+          "start": 17.658,
+          "end": 18.035
+        },
+        {
+          "text": "Franklin",
+          "start": 18.035,
+          "end": 18.413
+        },
+        {
+          "text": "no",
+          "start": 18.413,
+          "end": 18.79
+        },
+        {
+          "text": "discutió",
+          "start": 18.79,
+          "end": 19.168
+        },
+        {
+          "text": "ni",
+          "start": 19.168,
+          "end": 19.545
+        },
+        {
+          "text": "le",
+          "start": 19.545,
+          "end": 19.922
+        },
+        {
+          "text": "rogó",
+          "start": 19.922,
+          "end": 20.3
+        },
+        {
+          "text": "amistad:",
+          "start": 20.3,
+          "end": 20.677
+        },
+        {
+          "text": "hizo",
+          "start": 20.677,
+          "end": 21.054
+        },
+        {
+          "text": "algo",
+          "start": 21.054,
+          "end": 21.432
+        },
+        {
+          "text": "rarísimo.",
+          "start": 21.432,
+          "end": 21.809
+        }
+      ]
+    },
+    {
+      "id": "e03",
+      "personaje": "narrador",
+      "acto": "s02",
+      "locucion": "Sabiendo que ese hombre tenía un libro muy raro, le escribió una nota respetuosa pidiéndoselo prestado unos días. El rival aceptó… y al devolverlo con agradecimiento, se volvieron amigos de por vida.",
+      "start": 22.109,
+      "end": 34.184,
+      "duration": 12.075,
+      "pausa_despues": 0.3,
+      "words": [
+        {
+          "text": "Sabiendo",
+          "start": 22.109,
+          "end": 22.486
+        },
+        {
+          "text": "que",
+          "start": 22.486,
+          "end": 22.864
+        },
+        {
+          "text": "ese",
+          "start": 22.864,
+          "end": 23.241
+        },
+        {
+          "text": "hombre",
+          "start": 23.241,
+          "end": 23.618
+        },
+        {
+          "text": "tenía",
+          "start": 23.618,
+          "end": 23.996
+        },
+        {
+          "text": "un",
+          "start": 23.996,
+          "end": 24.373
+        },
+        {
+          "text": "libro",
+          "start": 24.373,
+          "end": 24.75
+        },
+        {
+          "text": "muy",
+          "start": 24.75,
+          "end": 25.128
+        },
+        {
+          "text": "raro,",
+          "start": 25.128,
+          "end": 25.505
+        },
+        {
+          "text": "le",
+          "start": 25.505,
+          "end": 25.882
+        },
+        {
+          "text": "escribió",
+          "start": 25.882,
+          "end": 26.26
+        },
+        {
+          "text": "una",
+          "start": 26.26,
+          "end": 26.637
+        },
+        {
+          "text": "nota",
+          "start": 26.637,
+          "end": 27.014
+        },
+        {
+          "text": "respetuosa",
+          "start": 27.014,
+          "end": 27.392
+        },
+        {
+          "text": "pidiéndoselo",
+          "start": 27.392,
+          "end": 27.769
+        },
+        {
+          "text": "prestado",
+          "start": 27.769,
+          "end": 28.147
+        },
+        {
+          "text": "unos",
+          "start": 28.147,
+          "end": 28.524
+        },
+        {
+          "text": "días.",
+          "start": 28.524,
+          "end": 28.901
+        },
+        {
+          "text": "El",
+          "start": 28.901,
+          "end": 29.279
+        },
+        {
+          "text": "rival",
+          "start": 29.279,
+          "end": 29.656
+        },
+        {
+          "text": "aceptó…",
+          "start": 29.656,
+          "end": 30.033
+        },
+        {
+          "text": "y",
+          "start": 30.033,
+          "end": 30.411
+        },
+        {
+          "text": "al",
+          "start": 30.411,
+          "end": 30.788
+        },
+        {
+          "text": "devolverlo",
+          "start": 30.788,
+          "end": 31.165
+        },
+        {
+          "text": "con",
+          "start": 31.165,
+          "end": 31.543
+        },
+        {
+          "text": "agradecimiento,",
+          "start": 31.543,
+          "end": 31.92
+        },
+        {
+          "text": "se",
+          "start": 31.92,
+          "end": 32.297
+        },
+        {
+          "text": "volvieron",
+          "start": 32.297,
+          "end": 32.675
+        },
+        {
+          "text": "amigos",
+          "start": 32.675,
+          "end": 33.052
+        },
+        {
+          "text": "de",
+          "start": 33.052,
+          "end": 33.429
+        },
+        {
+          "text": "por",
+          "start": 33.429,
+          "end": 33.807
+        },
+        {
+          "text": "vida.",
+          "start": 33.807,
+          "end": 34.184
+        }
+      ]
+    },
+    {
+      "id": "e04",
+      "personaje": "narrador",
+      "acto": "s02",
+      "locucion": "En 1969, Jecker y Landy llevaron esto al laboratorio con un premio en dinero. ¿Qué grupo terminó valorando más al investigador? ¿A, quien se quedó todo, o B, quien le hizo un favor personal?",
+      "start": 34.484,
+      "end": 47.314,
+      "duration": 12.83,
+      "pausa_despues": 0.3,
+      "words": [
+        {
+          "text": "En",
+          "start": 34.484,
+          "end": 34.861
+        },
+        {
+          "text": "1969,",
+          "start": 34.861,
+          "end": 35.239
+        },
+        {
+          "text": "Jecker",
+          "start": 35.239,
+          "end": 35.616
+        },
+        {
+          "text": "y",
+          "start": 35.616,
+          "end": 35.993
+        },
+        {
+          "text": "Landy",
+          "start": 35.993,
+          "end": 36.371
+        },
+        {
+          "text": "llevaron",
+          "start": 36.371,
+          "end": 36.748
+        },
+        {
+          "text": "esto",
+          "start": 36.748,
+          "end": 37.125
+        },
+        {
+          "text": "al",
+          "start": 37.125,
+          "end": 37.503
+        },
+        {
+          "text": "laboratorio",
+          "start": 37.503,
+          "end": 37.88
+        },
+        {
+          "text": "con",
+          "start": 37.88,
+          "end": 38.258
+        },
+        {
+          "text": "un",
+          "start": 38.258,
+          "end": 38.635
+        },
+        {
+          "text": "premio",
+          "start": 38.635,
+          "end": 39.012
+        },
+        {
+          "text": "en",
+          "start": 39.012,
+          "end": 39.39
+        },
+        {
+          "text": "dinero.",
+          "start": 39.39,
+          "end": 39.767
+        },
+        {
+          "text": "¿Qué",
+          "start": 39.767,
+          "end": 40.144
+        },
+        {
+          "text": "grupo",
+          "start": 40.144,
+          "end": 40.522
+        },
+        {
+          "text": "terminó",
+          "start": 40.522,
+          "end": 40.899
+        },
+        {
+          "text": "valorando",
+          "start": 40.899,
+          "end": 41.276
+        },
+        {
+          "text": "más",
+          "start": 41.276,
+          "end": 41.654
+        },
+        {
+          "text": "al",
+          "start": 41.654,
+          "end": 42.031
+        },
+        {
+          "text": "investigador?",
+          "start": 42.031,
+          "end": 42.408
+        },
+        {
+          "text": "¿A,",
+          "start": 42.408,
+          "end": 42.786
+        },
+        {
+          "text": "quien",
+          "start": 42.786,
+          "end": 43.163
+        },
+        {
+          "text": "se",
+          "start": 43.163,
+          "end": 43.54
+        },
+        {
+          "text": "quedó",
+          "start": 43.54,
+          "end": 43.918
+        },
+        {
+          "text": "todo,",
+          "start": 43.918,
+          "end": 44.295
+        },
+        {
+          "text": "o",
+          "start": 44.295,
+          "end": 44.673
+        },
+        {
+          "text": "B,",
+          "start": 44.673,
+          "end": 45.05
+        },
+        {
+          "text": "quien",
+          "start": 45.05,
+          "end": 45.427
+        },
+        {
+          "text": "le",
+          "start": 45.427,
+          "end": 45.805
+        },
+        {
+          "text": "hizo",
+          "start": 45.805,
+          "end": 46.182
+        },
+        {
+          "text": "un",
+          "start": 46.182,
+          "end": 46.559
+        },
+        {
+          "text": "favor",
+          "start": 46.559,
+          "end": 46.937
+        },
+        {
+          "text": "personal?",
+          "start": 46.937,
+          "end": 47.314
+        }
+      ]
+    },
+    {
+      "id": "e05",
+      "personaje": "narrador",
+      "acto": "s03",
+      "locucion": "Fue la B. El cerebro humano detesta las contradicciones internas. Si haces un favor a alguien, tu mente busca sentido y concluye: si lo ayudé por voluntad propia, seguro me agrada.",
+      "start": 47.614,
+      "end": 59.312,
+      "duration": 11.698,
+      "pausa_despues": 0.3,
+      "words": [
+        {
+          "text": "Fue",
+          "start": 47.614,
+          "end": 47.991
+        },
+        {
+          "text": "la",
+          "start": 47.991,
+          "end": 48.369
+        },
+        {
+          "text": "B.",
+          "start": 48.369,
+          "end": 48.746
+        },
+        {
+          "text": "El",
+          "start": 48.746,
+          "end": 49.123
+        },
+        {
+          "text": "cerebro",
+          "start": 49.123,
+          "end": 49.501
+        },
+        {
+          "text": "humano",
+          "start": 49.501,
+          "end": 49.878
+        },
+        {
+          "text": "detesta",
+          "start": 49.878,
+          "end": 50.255
+        },
+        {
+          "text": "las",
+          "start": 50.255,
+          "end": 50.633
+        },
+        {
+          "text": "contradicciones",
+          "start": 50.633,
+          "end": 51.01
+        },
+        {
+          "text": "internas.",
+          "start": 51.01,
+          "end": 51.388
+        },
+        {
+          "text": "Si",
+          "start": 51.388,
+          "end": 51.765
+        },
+        {
+          "text": "haces",
+          "start": 51.765,
+          "end": 52.142
+        },
+        {
+          "text": "un",
+          "start": 52.142,
+          "end": 52.52
+        },
+        {
+          "text": "favor",
+          "start": 52.52,
+          "end": 52.897
+        },
+        {
+          "text": "a",
+          "start": 52.897,
+          "end": 53.274
+        },
+        {
+          "text": "alguien,",
+          "start": 53.274,
+          "end": 53.652
+        },
+        {
+          "text": "tu",
+          "start": 53.652,
+          "end": 54.029
+        },
+        {
+          "text": "mente",
+          "start": 54.029,
+          "end": 54.406
+        },
+        {
+          "text": "busca",
+          "start": 54.406,
+          "end": 54.784
+        },
+        {
+          "text": "sentido",
+          "start": 54.784,
+          "end": 55.161
+        },
+        {
+          "text": "y",
+          "start": 55.161,
+          "end": 55.538
+        },
+        {
+          "text": "concluye:",
+          "start": 55.538,
+          "end": 55.916
+        },
+        {
+          "text": "si",
+          "start": 55.916,
+          "end": 56.293
+        },
+        {
+          "text": "lo",
+          "start": 56.293,
+          "end": 56.671
+        },
+        {
+          "text": "ayudé",
+          "start": 56.671,
+          "end": 57.048
+        },
+        {
+          "text": "por",
+          "start": 57.048,
+          "end": 57.425
+        },
+        {
+          "text": "voluntad",
+          "start": 57.425,
+          "end": 57.803
+        },
+        {
+          "text": "propia,",
+          "start": 57.803,
+          "end": 58.18
+        },
+        {
+          "text": "seguro",
+          "start": 58.18,
+          "end": 58.557
+        },
+        {
+          "text": "me",
+          "start": 58.557,
+          "end": 58.935
+        },
+        {
+          "text": "agrada.",
+          "start": 58.935,
+          "end": 59.312
+        }
+      ]
+    },
+    {
+      "id": "e06",
+      "personaje": "narrador",
+      "acto": "s03",
+      "locucion": "Por eso dar demasiado desde el minuto uno agota la química. Permitir que la otra persona también aporte una opinión o un detalle pequeño crea reciprocidad real.",
+      "start": 59.612,
+      "end": 69.801,
+      "duration": 10.189,
+      "pausa_despues": 0.3,
+      "words": [
+        {
+          "text": "Por",
+          "start": 59.612,
+          "end": 59.989
+        },
+        {
+          "text": "eso",
+          "start": 59.989,
+          "end": 60.367
+        },
+        {
+          "text": "dar",
+          "start": 60.367,
+          "end": 60.744
+        },
+        {
+          "text": "demasiado",
+          "start": 60.744,
+          "end": 61.121
+        },
+        {
+          "text": "desde",
+          "start": 61.121,
+          "end": 61.499
+        },
+        {
+          "text": "el",
+          "start": 61.499,
+          "end": 61.876
+        },
+        {
+          "text": "minuto",
+          "start": 61.876,
+          "end": 62.254
+        },
+        {
+          "text": "uno",
+          "start": 62.254,
+          "end": 62.631
+        },
+        {
+          "text": "agota",
+          "start": 62.631,
+          "end": 63.008
+        },
+        {
+          "text": "la",
+          "start": 63.008,
+          "end": 63.386
+        },
+        {
+          "text": "química.",
+          "start": 63.386,
+          "end": 63.763
+        },
+        {
+          "text": "Permitir",
+          "start": 63.763,
+          "end": 64.14
+        },
+        {
+          "text": "que",
+          "start": 64.14,
+          "end": 64.518
+        },
+        {
+          "text": "la",
+          "start": 64.518,
+          "end": 64.895
+        },
+        {
+          "text": "otra",
+          "start": 64.895,
+          "end": 65.273
+        },
+        {
+          "text": "persona",
+          "start": 65.273,
+          "end": 65.65
+        },
+        {
+          "text": "también",
+          "start": 65.65,
+          "end": 66.027
+        },
+        {
+          "text": "aporte",
+          "start": 66.027,
+          "end": 66.405
+        },
+        {
+          "text": "una",
+          "start": 66.405,
+          "end": 66.782
+        },
+        {
+          "text": "opinión",
+          "start": 66.782,
+          "end": 67.159
+        },
+        {
+          "text": "o",
+          "start": 67.159,
+          "end": 67.537
+        },
+        {
+          "text": "un",
+          "start": 67.537,
+          "end": 67.914
+        },
+        {
+          "text": "detalle",
+          "start": 67.914,
+          "end": 68.292
+        },
+        {
+          "text": "pequeño",
+          "start": 68.292,
+          "end": 68.669
+        },
+        {
+          "text": "crea",
+          "start": 68.669,
+          "end": 69.046
+        },
+        {
+          "text": "reciprocidad",
+          "start": 69.046,
+          "end": 69.424
+        },
+        {
+          "text": "real.",
+          "start": 69.424,
+          "end": 69.801
+        }
+      ]
+    },
+    {
+      "id": "e07",
+      "personaje": "diego",
+      "acto": "s04",
+      "locucion": "No te preocupes, yo hago todo, yo pago todo, yo elijo todo, tú no muevas ni un dedo.",
+      "start": 70.101,
+      "end": 76.893,
+      "duration": 6.792,
+      "pausa_despues": 0.3,
+      "words": [
+        {
+          "text": "No",
+          "start": 70.101,
+          "end": 70.478
+        },
+        {
+          "text": "te",
+          "start": 70.478,
+          "end": 70.856
+        },
+        {
+          "text": "preocupes,",
+          "start": 70.856,
+          "end": 71.233
+        },
+        {
+          "text": "yo",
+          "start": 71.233,
+          "end": 71.61
+        },
+        {
+          "text": "hago",
+          "start": 71.61,
+          "end": 71.988
+        },
+        {
+          "text": "todo,",
+          "start": 71.988,
+          "end": 72.365
+        },
+        {
+          "text": "yo",
+          "start": 72.365,
+          "end": 72.742
+        },
+        {
+          "text": "pago",
+          "start": 72.742,
+          "end": 73.12
+        },
+        {
+          "text": "todo,",
+          "start": 73.12,
+          "end": 73.497
+        },
+        {
+          "text": "yo",
+          "start": 73.497,
+          "end": 73.874
+        },
+        {
+          "text": "elijo",
+          "start": 73.874,
+          "end": 74.252
+        },
+        {
+          "text": "todo,",
+          "start": 74.252,
+          "end": 74.629
+        },
+        {
+          "text": "tú",
+          "start": 74.629,
+          "end": 75.006
+        },
+        {
+          "text": "no",
+          "start": 75.006,
+          "end": 75.384
+        },
+        {
+          "text": "muevas",
+          "start": 75.384,
+          "end": 75.761
+        },
+        {
+          "text": "ni",
+          "start": 75.761,
+          "end": 76.138
+        },
+        {
+          "text": "un",
+          "start": 76.138,
+          "end": 76.516
+        },
+        {
+          "text": "dedo.",
+          "start": 76.516,
+          "end": 76.893
+        }
+      ]
+    },
+    {
+      "id": "e08",
+      "personaje": "mateo",
+      "acto": "s04",
+      "locucion": "Oye, dame tu criterio: entre estas dos canciones, ¿cuál pondrías para empezar la noche?",
+      "start": 77.193,
+      "end": 82.476,
+      "duration": 5.283,
+      "pausa_despues": 0.3,
+      "words": [
+        {
+          "text": "Oye,",
+          "start": 77.193,
+          "end": 77.57
+        },
+        {
+          "text": "dame",
+          "start": 77.57,
+          "end": 77.948
+        },
+        {
+          "text": "tu",
+          "start": 77.948,
+          "end": 78.325
+        },
+        {
+          "text": "criterio:",
+          "start": 78.325,
+          "end": 78.702
+        },
+        {
+          "text": "entre",
+          "start": 78.702,
+          "end": 79.08
+        },
+        {
+          "text": "estas",
+          "start": 79.08,
+          "end": 79.457
+        },
+        {
+          "text": "dos",
+          "start": 79.457,
+          "end": 79.834
+        },
+        {
+          "text": "canciones,",
+          "start": 79.834,
+          "end": 80.212
+        },
+        {
+          "text": "¿cuál",
+          "start": 80.212,
+          "end": 80.589
+        },
+        {
+          "text": "pondrías",
+          "start": 80.589,
+          "end": 80.967
+        },
+        {
+          "text": "para",
+          "start": 80.967,
+          "end": 81.344
+        },
+        {
+          "text": "empezar",
+          "start": 81.344,
+          "end": 81.721
+        },
+        {
+          "text": "la",
+          "start": 81.721,
+          "end": 82.099
+        },
+        {
+          "text": "noche?",
+          "start": 82.099,
+          "end": 82.476
+        }
+      ]
+    },
+    {
+      "id": "e09",
+      "personaje": "sofia",
+      "acto": "s05",
+      "locucion": "Cuando te piden algo pequeño y valoran tu gusto, sientes que ya estás dentro de la historia.",
+      "start": 82.776,
+      "end": 89.191,
+      "duration": 6.415,
+      "pausa_despues": 0.3,
+      "words": [
+        {
+          "text": "Cuando",
+          "start": 82.776,
+          "end": 83.153
+        },
+        {
+          "text": "te",
+          "start": 83.153,
+          "end": 83.531
+        },
+        {
+          "text": "piden",
+          "start": 83.531,
+          "end": 83.908
+        },
+        {
+          "text": "algo",
+          "start": 83.908,
+          "end": 84.285
+        },
+        {
+          "text": "pequeño",
+          "start": 84.285,
+          "end": 84.663
+        },
+        {
+          "text": "y",
+          "start": 84.663,
+          "end": 85.04
+        },
+        {
+          "text": "valoran",
+          "start": 85.04,
+          "end": 85.417
+        },
+        {
+          "text": "tu",
+          "start": 85.417,
+          "end": 85.795
+        },
+        {
+          "text": "gusto,",
+          "start": 85.795,
+          "end": 86.172
+        },
+        {
+          "text": "sientes",
+          "start": 86.172,
+          "end": 86.55
+        },
+        {
+          "text": "que",
+          "start": 86.55,
+          "end": 86.927
+        },
+        {
+          "text": "ya",
+          "start": 86.927,
+          "end": 87.304
+        },
+        {
+          "text": "estás",
+          "start": 87.304,
+          "end": 87.682
+        },
+        {
+          "text": "dentro",
+          "start": 87.682,
+          "end": 88.059
+        },
+        {
+          "text": "de",
+          "start": 88.059,
+          "end": 88.436
+        },
+        {
+          "text": "la",
+          "start": 88.436,
+          "end": 88.814
+        },
+        {
+          "text": "historia.",
+          "start": 88.814,
+          "end": 89.191
+        }
+      ]
+    },
+    {
+      "id": "e10",
+      "personaje": "narrador",
+      "acto": "s06",
+      "locucion": "No compres afecto dando de más. Haz espacio para pequeños aportes mutuos… porque la gente valora aquello en lo que también invierte.",
+      "start": 89.491,
+      "end": 97.793,
+      "duration": 8.302,
+      "pausa_despues": 0.6,
+      "words": [
+        {
+          "text": "No",
+          "start": 89.491,
+          "end": 89.868
+        },
+        {
+          "text": "compres",
+          "start": 89.868,
+          "end": 90.246
+        },
+        {
+          "text": "afecto",
+          "start": 90.246,
+          "end": 90.623
+        },
+        {
+          "text": "dando",
+          "start": 90.623,
+          "end": 91.0
+        },
+        {
+          "text": "de",
+          "start": 91.0,
+          "end": 91.378
+        },
+        {
+          "text": "más.",
+          "start": 91.378,
+          "end": 91.755
+        },
+        {
+          "text": "Haz",
+          "start": 91.755,
+          "end": 92.133
+        },
+        {
+          "text": "espacio",
+          "start": 92.133,
+          "end": 92.51
+        },
+        {
+          "text": "para",
+          "start": 92.51,
+          "end": 92.887
+        },
+        {
+          "text": "pequeños",
+          "start": 92.887,
+          "end": 93.265
+        },
+        {
+          "text": "aportes",
+          "start": 93.265,
+          "end": 93.642
+        },
+        {
+          "text": "mutuos…",
+          "start": 93.642,
+          "end": 94.019
+        },
+        {
+          "text": "porque",
+          "start": 94.019,
+          "end": 94.397
+        },
+        {
+          "text": "la",
+          "start": 94.397,
+          "end": 94.774
+        },
+        {
+          "text": "gente",
+          "start": 94.774,
+          "end": 95.151
+        },
+        {
+          "text": "valora",
+          "start": 95.151,
+          "end": 95.529
+        },
+        {
+          "text": "aquello",
+          "start": 95.529,
+          "end": 95.906
+        },
+        {
+          "text": "en",
+          "start": 95.906,
+          "end": 96.284
+        },
+        {
+          "text": "lo",
+          "start": 96.284,
+          "end": 96.661
+        },
+        {
+          "text": "que",
+          "start": 96.661,
+          "end": 97.038
+        },
+        {
+          "text": "también",
+          "start": 97.038,
+          "end": 97.416
+        },
+        {
+          "text": "invierte.",
+          "start": 97.416,
+          "end": 97.793
+        }
+      ]
+    }
+  ]
+}

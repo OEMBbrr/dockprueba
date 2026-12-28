@@ -1,0 +1,34 @@
+<template><style>
+      #root{position:absolute;inset:0;overflow:hidden;background:#f7f0e4;font-family:"Outfit",sans-serif;color:#1c120d;}
+      #ans{position:absolute;left:50%;top:78px;transform:translateX(-50%);padding:8px 26px;border-radius:999px;background:#fbbf24;color:#111827;font-size:28px;font-weight:900;z-index:8;}
+      #sin{position:absolute;left:50%;top:148px;transform:translateX(-50%);font-family:"JetBrains Mono",monospace;font-size:18px;font-weight:900;letter-spacing:0.14em;color:#9f1239;opacity:0.78;}
+      #pct{position:absolute;left:0;right:0;top:368px;text-align:center;font-family:"JetBrains Mono",monospace;font-size:74px;font-weight:900;color:#be123c;}
+      #chips{position:absolute;left:46px;right:46px;top:605px;display:flex;justify-content:center;gap:14px;}
+      .cp{padding:12px 22px;border-radius:14px;font-size:22px;font-weight:900;opacity:0;box-shadow:0 10px 22px rgba(28,18,13,0.12);}
+    </style><div id="root" data-composition-id="z05" data-width="720" data-height="1280">
+      <!-- Líneas editoriales sutiles -->
+      <svg viewBox="0 0 720 1280" width="720" height="1280" style="position:absolute;inset:0;" data-layout-ignore>
+        <g stroke="rgba(28,18,13,0.06)" stroke-width="2">
+          <line x1="0" y1="220" x2="720" y2="220"/><line x1="0" y1="410" x2="720" y2="410"/><line x1="0" y1="590" x2="720" y2="590"/>
+        </g>
+        <circle cx="360" cy="408" r="192" fill="none" stroke="rgba(190,18,60,0.16)" stroke-width="3" stroke-dasharray="10 10"/>
+      </svg>
+      <div id="ans" data-layout-ignore>EXACTO: LA B</div>
+      <div id="sin" data-layout-ignore>SIN FINAL · EN BUCLE</div>
+      <svg viewBox="0 0 720 620" width="720" height="620" style="position:absolute;top:90px;left:0;" data-layout-ignore>
+        <circle cx="360" cy="318" r="148" fill="none" stroke="rgba(28,18,13,0.12)" stroke-width="26"/>
+        <circle id="ring" cx="360" cy="318" r="148" fill="none" stroke="#e11d48" stroke-width="26" stroke-linecap="round" pathLength="100" stroke-dasharray="72 100" transform="rotate(-90 360 318)"/>
+      </svg>
+      <div id="pct" data-layout-ignore>72%</div>
+      <div id="chips" data-layout-ignore>
+        <div id="c1" class="cp" style="background:#fee2e2;color:#991b1b;border:2px solid #fca5a5;">NO ES AMOR</div>
+        <div id="c2" class="cp" style="background:#1c120d;color:#fde68a;border:2px solid #fbbf24;">ES INCONCLUSO</div>
+      </div>
+    </div><script>
+      const tl=gsap.timeline({paused:true});
+      tl.fromTo("#ans",{scale:2.0,opacity:0},{scale:1,opacity:1,duration:0.35,ease:"back.out(1.7)"},0.12);
+      tl.to("#ring",{rotation:270,duration:9.0,ease:"none",svgOrigin:"360 318"},0.2);
+      tl.fromTo("#c1",{y:24,opacity:0},{y:0,opacity:1,duration:0.45,ease:"back.out(1.6)",immediateRender:false},3.4);
+      tl.fromTo("#c2",{y:24,opacity:0},{y:0,opacity:1,duration:0.45,ease:"back.out(1.6)",immediateRender:false},5.2);
+      window.__timelines["z05"]=tl;tl.seek(0);
+    </script></template>

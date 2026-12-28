@@ -1,0 +1,29 @@
+<template><style>
+      #root{position:absolute;inset:0;overflow:hidden;background:radial-gradient(circle at 50% 38%,#3d2614 0%,#120b07 76%);font-family:"Outfit",sans-serif;color:#f5ece0;}
+      #glow{position:absolute;left:50%;top:160px;margin-left:-165px;width:330px;height:330px;border-radius:999px;background:radial-gradient(circle,rgba(251,191,36,0.42),rgba(251,191,36,0) 70%);z-index:2;}
+      #bk{position:absolute;left:50%;top:230px;margin-left:-72px;z-index:6;}
+      #ln{position:absolute;left:46px;right:46px;top:465px;text-align:center;font-size:44px;font-weight:900;line-height:1.12;z-index:8;text-shadow:0 8px 24px rgba(0,0,0,0.6);}
+      #ln em{font-family:"Playfair Display",serif;font-style:italic;color:#fbbf24;}
+      #vig{position:absolute;inset:0;box-shadow:inset 0 0 150px rgba(0,0,0,0.68);pointer-events:none;z-index:9;}
+    </style><div id="root" data-composition-id="f10" data-width="720" data-height="1280">
+      <svg viewBox="0 0 720 1280" width="720" height="1280" style="position:absolute;inset:0;z-index:1;" data-layout-ignore>
+        <!-- Mesa de roble + vela lateral + motas cálidas -->
+        <rect x="0" y="382" width="720" height="898" fill="#1b110b"/>
+        <line x1="0" y1="382" x2="720" y2="382" stroke="#6b4426" stroke-width="4"/>
+        <rect x="132" y="290" width="22" height="92" rx="4" fill="#f5ece0"/>
+        <ellipse cx="143" cy="276" rx="9" ry="16" fill="#fde68a"/>
+        <circle cx="143" cy="276" r="44" fill="rgba(251,191,36,0.22)"/>
+        <ellipse cx="360" cy="382" rx="124" ry="18" fill="rgba(0,0,0,0.58)"/>
+        <circle cx="245" cy="220" r="4" fill="#fde68a" opacity="0.55"/><circle cx="490" cy="240" r="5" fill="#fbbf24" opacity="0.48"/><circle cx="520" cy="340" r="3" fill="#fde68a" opacity="0.5"/><circle cx="215" cy="345" r="3.5" fill="#fbbf24" opacity="0.45"/>
+      </svg>
+      <div id="glow" data-layout-ignore></div>
+      <div id="bk" data-layout-ignore><img src="assets/stickers/books.png" width="144" height="144" alt="" style="filter:drop-shadow(0 18px 34px rgba(0,0,0,0.58));"/></div>
+      <div id="ln" data-layout-ignore>Quien invierte un poco…<br/>valora el <em>doble</em>.</div>
+      <div id="vig" data-layout-ignore></div>
+    </div><script>
+      const tl=gsap.timeline({paused:true});
+      tl.fromTo("#bk",{scale:0.75,opacity:0,y:24},{scale:1,opacity:1,y:0,duration:0.7,ease:"expo.out"},0.15);
+      tl.fromTo("#ln",{opacity:0,y:24},{opacity:1,y:0,duration:0.75,ease:"expo.out"},0.7);
+      tl.to("#glow",{scale:1.18,opacity:0.85,duration:6.0,ease:"sine.inOut"},0);
+      window.__timelines["f10"]=tl;tl.seek(0);
+    </script></template>

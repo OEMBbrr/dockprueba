@@ -1,0 +1,35 @@
+<template><style>
+      #root{position:absolute;inset:0;overflow:hidden;background:#f7f2e8;font-family:"Outfit",sans-serif;color:#0f172a;}
+      #yr{position:absolute;left:0;right:0;top:76px;text-align:center;font-family:"JetBrains Mono",monospace;font-size:22px;font-weight:800;color:#7e22ce;letter-spacing:0.12em;}
+      #q{position:absolute;left:44px;right:44px;top:116px;text-align:center;font-size:35px;font-weight:900;line-height:1.1;}
+      #stack{position:absolute;left:48px;right:48px;top:245px;display:flex;flex-direction:column;gap:22px;}
+      .opt{border-radius:24px;padding:24px 26px;display:flex;align-items:center;gap:20px;box-shadow:0 16px 32px rgba(15,23,42,0.12);}
+      #oa{background:#e2e8f0;border:3px solid #64748b;}
+      #ob{background:#fef3c7;border:3.5px solid #d97706;}
+      .ltr{font-size:64px;font-weight:900;line-height:1;}
+      .dsc{font-size:26px;font-weight:800;line-height:1.18;}
+      #cd{position:absolute;left:50%;top:575px;margin-left:-44px;width:88px;height:88px;border-radius:999px;background:#0f172a;border:4px solid #fbbf24;display:flex;align-items:center;justify-content:center;font-family:"JetBrains Mono",monospace;font-size:44px;font-weight:900;color:#fde68a;opacity:0;z-index:9;}
+      #cta{position:absolute;left:50%;top:688px;transform:translateX(-50%);padding:11px 28px;border-radius:999px;background:#0f172a;color:#fde68a;font-size:22px;font-weight:900;letter-spacing:0.06em;white-space:nowrap;}
+    </style><div id="root" data-composition-id="q04" data-width="720" data-height="1280">
+      <div id="yr" data-layout-ignore>ARTHUR ARON · 1997</div>
+      <div id="q" data-layout-ignore>¿Qué produjo tanta cercanía?</div>
+      <div id="stack" data-layout-ignore>
+        <div id="oa" class="opt"><span class="ltr" style="color:#475569;">A</span><img src="assets/stickers/memo.png" width="66" height="66" alt=""/><span class="dsc">El tema exacto<br/>de las preguntas</span></div>
+        <div id="ob" class="opt"><span class="ltr" style="color:#b45309;">B</span><img src="assets/stickers/spark.png" width="66" height="66" alt=""/><span class="dsc">La escalera gradual<br/>de vulnerabilidad</span></div>
+      </div>
+      <div id="cd" data-layout-ignore>3</div>
+      <div id="cta" data-layout-ignore>COMENTA: ¿A o B?</div>
+    </div><script>
+      const tl=gsap.timeline({paused:true});
+      const cd=document.getElementById("cd");
+      tl.fromTo("#oa",{x:-70,opacity:0},{x:0,opacity:1,duration:0.5,ease:"expo.out"},0.25);
+      tl.fromTo("#ob",{x:70,opacity:0},{x:0,opacity:1,duration:0.5,ease:"expo.out"},0.9);
+      tl.fromTo("#cta",{scale:0.7,opacity:0},{scale:1,opacity:1,duration:0.4,ease:"back.out(1.6)"},1.6);
+      // __COUNTDOWN__
+      [[12.34,"3"],[12.94,"2"],[13.54,"1"]].forEach(([t,n])=>{
+        tl.set(cd,{textContent:n},t);
+        tl.fromTo("#cd",{scale:1.4,opacity:0},{scale:1,opacity:1,duration:0.28,ease:"back.out(1.8)",immediateRender:false},t);
+        tl.to("#cta",{scale:1.08,duration:0.22,yoyo:true,repeat:1,ease:"sine.inOut"},t);
+      });
+      window.__timelines["q04"]=tl;tl.seek(0);
+    </script></template>

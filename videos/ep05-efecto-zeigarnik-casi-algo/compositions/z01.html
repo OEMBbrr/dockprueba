@@ -1,0 +1,65 @@
+<template><style>
+      #root{position:absolute;inset:0;overflow:hidden;background:#080c17;font-family:"Outfit",sans-serif;color:#f8fafc;}
+      #ttl{position:absolute;left:42px;right:42px;top:76px;text-align:center;font-size:36px;font-weight:900;line-height:1.08;z-index:9;text-shadow:0 8px 24px rgba(0,0,0,0.65);}
+      #ttl em{font-family:"Playfair Display",serif;font-style:italic;color:#fb7185;}
+      .tab{position:absolute;padding:9px 16px;border-radius:12px;background:#1e293b;border:2px solid #fb7185;font-family:"JetBrains Mono",monospace;font-size:18px;font-weight:800;color:#fecdd3;box-shadow:0 12px 26px rgba(0,0,0,0.52);z-index:7;}
+      #tb1{left:36px;top:248px;}#tb2{right:36px;top:292px;}#tb3{left:46px;top:408px;border-color:#38bdf8;color:#bae6fd;}
+      #tb-old{position:absolute;right:48px;top:430px;padding:7px 14px;border-radius:10px;background:rgba(15,23,42,0.55);border:2px dashed #475569;font-family:"JetBrains Mono",monospace;font-size:15px;font-weight:700;color:#64748b;z-index:4;opacity:0.65;}
+      #cam{position:absolute;inset:0;transform-origin:50% 54%;}
+      #vig{position:absolute;inset:0;box-shadow:inset 0 0 150px rgba(0,0,0,0.7);pointer-events:none;z-index:9;}
+    </style><div id="root" data-composition-id="z01" data-width="720" data-height="1280">
+      <div id="ttl" data-layout-ignore>¿Por qué duele más<br/>un <em>casi algo</em>?</div>
+      <div id="cam">
+        <!-- Habitación nocturna: ventana con luna, luces lejanas, estante con planta y resplandor azul -->
+        <svg viewBox="0 0 720 1280" width="720" height="1280" style="position:absolute;inset:0;z-index:1;" data-layout-ignore>
+          <defs>
+            <radialGradient id="z1-rg" cx="50%" cy="56%" r="54%"><stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22"/><stop offset="55%" stop-color="#fb7185" stop-opacity="0.12"/><stop offset="100%" stop-color="#06080f" stop-opacity="0"/></radialGradient>
+          </defs>
+          <rect width="720" height="997" fill="#0f1526"/>
+          <rect width="720" height="997" fill="url(#z1-rg)"/>
+          <!-- Ventana de cuarto nocturno -->
+          <rect x="442" y="196" width="212" height="310" rx="14" fill="#0a1020" stroke="#334155" stroke-width="8"/>
+          <circle cx="590" cy="256" r="24" fill="#fef3c7" opacity="0.82"/>
+          <circle cx="600" cy="250" r="20" fill="#0a1020"/>
+          <rect x="466" y="424" width="38" height="82" fill="#1e293b"/>
+          <rect x="514" y="392" width="44" height="114" fill="#1e293b"/>
+          <rect x="568" y="438" width="52" height="68" fill="#1e293b"/>
+          <circle cx="482" cy="450" r="3" fill="#fbbf24" opacity="0.8"/><circle cx="534" cy="422" r="3" fill="#fbbf24" opacity="0.85"/><circle cx="592" cy="466" r="3" fill="#fde68a" opacity="0.7"/>
+          <line x1="548" y1="196" x2="548" y2="506" stroke="#334155" stroke-width="5"/>
+          <line x1="442" y1="360" x2="654" y2="360" stroke="#334155" stroke-width="5"/>
+          <!-- Estante con maceta y libros izquierda -->
+          <rect x="42" y="360" width="166" height="10" rx="4" fill="#334155"/>
+          <rect x="64" y="294" width="20" height="66" rx="3" fill="#475569"/><rect x="88" y="306" width="18" height="54" rx="3" fill="#334155"/>
+          <rect x="138" y="324" width="38" height="36" rx="5" fill="#7c2d12"/>
+          <path d="M157,324 Q138,296 144,280 Q158,294 157,324 Z" fill="#15803d"/><path d="M157,324 Q178,292 172,276 Q158,296 157,324 Z" fill="#22c55e"/>
+          <!-- Suelo real (y=997) -->
+          <rect x="0" y="997" width="720" height="283" fill="#090d18"/>
+          <line x1="0" y1="997" x2="720" y2="997" stroke="#334155" stroke-width="4"/>
+          <ellipse cx="360" cy="1001" rx="135" ry="20" fill="rgba(0,0,0,0.65)"/>
+        </svg>
+        <div id="tb1" class="tab" data-layout-ignore>¿Y si…? ×</div>
+        <div id="tb2" class="tab" data-layout-ignore>Sin final ×</div>
+        <div id="tb3" class="tab" data-layout-ignore>72%… ×</div>
+        <div id="tb-old" data-layout-ignore>Cerrada ✓</div>
+        <svg id="z1s" viewBox="0 0 720 1280" width="720" height="1280" style="position:absolute;inset:0;z-index:5;"></svg>
+      </div>
+      <div id="vig" data-layout-ignore></div>
+    </div><script>
+      const R=window.Rig;
+      document.getElementById("z1s").innerHTML=R.svgCharacter("z1sf","sofia",{x:360,y:865,facing:-1,scale:1.48});
+      const tl=gsap.timeline({paused:true});
+      R.setMood(tl,"z1sf",0.05,"nervous");
+      R.addBreath(tl,"z1sf",0,10.0,2.2,0.018);
+      R.addBlinks(tl,"z1sf",[1.5,4.1,6.8]);
+      [["#tb1",0.3,-10],["#tb2",1.2,10],["#tb3",2.1,-6]].forEach(([s,t,r])=>{
+        tl.fromTo(s,{scale:0.4,opacity:0,rotation:r},{scale:1,opacity:1,rotation:r/2,duration:0.4,ease:"back.out(1.7)",immediateRender:false},t);
+      });
+      [0.6,2.0,3.4,4.8,6.2,7.6].forEach((t,i)=>{
+        tl.to("#cam",{scale:1.05,duration:0.14,ease:"power2.out",overwrite:"auto"},t);
+        tl.to("#cam",{scale:1.0,duration:0.35,ease:"power2.out",overwrite:"auto"},t+0.14);
+        tl.to("#tb1,#tb2",{y:i%2?-10:10,duration:0.55,ease:"sine.inOut"},t);
+      });
+      tl.to("#z1sf-head",{rotation:6,duration:0.6,ease:"sine.inOut",svgOrigin:"0 -168"},3.0);
+      tl.to("#z1sf-head",{rotation:-5,duration:0.6,ease:"sine.inOut",svgOrigin:"0 -168"},5.6);
+      window.__timelines["z01"]=tl;tl.seek(0);
+    </script></template>

@@ -13,6 +13,9 @@ on:
           - dos-sillas-v2
           - ep01-el-puente-de-capilano
           - ep02-efecto-pratfall-cafe-derramado
+          - ep03-efecto-ben-franklin-libro-prestado
+          - ep04-las-36-preguntas-de-aron
+          - ep05-efecto-zeigarnik-casi-algo
       resolution:
         description: "Resolución vertical"
         required: true
@@ -53,11 +56,22 @@ jobs:
       matrix: ${{ steps.set.outputs.matrix }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
       - id: set
         shell: bash
         run: |
-          EP="${{ github.event.inputs.episode || 'all' }}"
-          if [ "$EP" = "all" ]; then
+          EP="${{ github.event.inputs.episode || 'auto' }}"
+          if [ "$EP" = "auto" ]; then
+            CHANGED=$(git diff --name-only HEAD~1 HEAD -- videos/ | awk -F/ 'NF>=2{print $2}' | sort -u)
+            ITEMS=""
+            for d in $CHANGED; do
+              [ -d "videos/$d" ] && ITEMS="${ITEMS}\"${d}\","
+            done
+            ITEMS=$(echo "$ITEMS" | sed 's/,$//')
+            [ -z "$ITEMS" ] && ITEMS=$(find videos -mindepth 1 -maxdepth 1 -type d -printf '"%f",' | sed 's/,$//')
+            echo "matrix=[$ITEMS]" >> "$GITHUB_OUTPUT"
+          elif [ "$EP" = "all" ]; then
             ITEMS=$(find videos -mindepth 1 -maxdepth 1 -type d -printf '"%f",' | sed 's/,$//')
             echo "matrix=[$ITEMS]" >> "$GITHUB_OUTPUT"
           else
